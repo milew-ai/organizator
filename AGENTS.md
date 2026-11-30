@@ -8,3 +8,10 @@
 - Treść strony po polsku; w liczbach dziesiętnych przecinek.
 - Kupione bilety, daty i godziny przejazdów są sztywne — nie proponuj ich zmian.
 - Zdjęcia: hotlinki z Wikimedia Commons (dozwolone rozmiary miniatur, np. 500px; nie 640px).
+
+## Środowisko: agent zdalny, użytkownik na miejscu
+
+- **Agent działa z Polski (zdalnie), użytkownik jest na trasie w Meksyku/Gwatemali (UTC−6).** „Dziś”, „jutro”, „teraz”, „o której” w poleceniach użytkownika oznaczają **jego czas lokalny**, nie datę systemową agenta.
+- **Datę systemową traktuj jako podpowiedź, nie jako prawdę.** Jeśli użytkownik poda dzień i godzinę (np. „jutro jest 30 listopada, teraz 19:10”), to jest nadrzędne — nie poprawiaj tego i nie przeliczaj na czas Polski.
+- **Przed każdą zmianą sprawdź spójność:** dzień tygodnia ↔ data ↔ etap podróży (plan w `index.html`, `czasowka.html`, `kronika.html`). Jeśli coś się nie zgadza — pytaj, nie zgaduj.
+- **Godziny w treści strony podawaj w czasie lokalnym miejsca** (Meksyk i Gwatemala: UTC−6). Nie dopisuj „czasu polskiego” do planów dnia.
