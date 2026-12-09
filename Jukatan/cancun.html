@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cancún — mapa transportu i plaż · Jukatan 2026</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>
+.map-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.map-actions button,.point-button{font:inherit;cursor:pointer;background:white;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 12px}.map-actions button:focus-visible,.point-button:focus-visible{outline:3px solid #166ea0}.point-button{text-align:left;width:100%;font-weight:600}.point{padding:10px 0;border-bottom:1px solid var(--line)}.point p{margin:5px 0}.point small{display:block;color:var(--muted)}#map-status{margin:8px 0}.pin{font-size:12px}.leaflet-popup-content{font-size:14px;line-height:1.5}.leaflet-popup-content a{display:inline-block;margin-top:8px}
+</style>
+</head>
+<body><main class="wrap">
+<header><h1>🗺️ Cancún — transport i plaże</h1><p class="sub">9–10 grudnia 2026 · dwie osoby · lotnisko, ADO i Mierzeja Hotelowa</p></header>
+<p><a href="index.html">Plan wyjazdu</a> · <a href="czasowka.html#d9-12">Czasówka 9–10.12</a> · <a href="transport.html">Transport</a></p>
+<p class="lead">Przylot <strong>środa 9.12 o 17:27</strong>. Wylot <strong>czwartek 10.12 o 22:25</strong>; cel: na właściwym terminalu około <strong>19:25</strong>. Godziny lokalne Cancún, zgodne z biletami. Nocleg pozostaje do wyboru; mapa obejmuje transport i plaże.</p>
+
+<section aria-labelledby="map-title"><h2 id="map-title">Pinezki — dotknij punktu, aby otworzyć opis</h2>
+<div class="map-actions"><button type="button" data-view="all">Wszystkie punkty</button><button type="button" data-view="center">Dworzec i przesiadka R‑1</button><button type="button" data-view="beach">Plaże i mierzeja</button><button type="button" data-view="airport">Terminale lotniska</button></div>
+<p class="legend"><span><i style="background:#166ea0"></i>transport</span><span><i style="background:#287b49"></i>plaże</span><span><i style="background:#8c4ba2"></i>punkty ADO na mierzei do potwierdzenia</span></p>
+<div id="plan" role="region" aria-label="Interaktywna mapa Cancún"></div>
+<p id="map-status" class="caption" role="status">Ładowanie mapy. Poniżej jest także lista punktów z linkami do nawigacji.</p>
+<p class="caption">Pinezki terminali wskazują budynki, a przystanków miejskich — okolice wejść i skrzyżowań. Dokładne miejsce zatrzymania i stronę jezdni potwierdźcie na miejscu. Mapa nie wyznacza przebiegu tras autobusów.</p>
+</section>
+
+<section id="dojazd"><h2>Lotnisko → centrum → Playa Delfines</h2>
+<ol class="tight">
+<li><strong>Po przylocie:</strong> po kontroli granicznej idźcie do oficjalnej kasy ADO. Kupcie <strong>„Cancún Centro”</strong>. ADO podaje stanowiska w strefie transportu autoryzowanego przy terminalach 2, 3 i 4. Numer terminalu sprawdźcie na karcie pokładowej i tablicach.</li>
+<li><strong>ADO → dworzec centrum (punkt 1):</strong> oficjalna strona pokazuje <strong>145 MXN/os.</strong>, czyli <strong>290 MXN za dwoje</strong>. Cenę i najbliższy kurs sprawdźcie w kasie. Przyjmijcie orientacyjnie <strong>45–65 min samej jazdy</strong> plus oczekiwanie; nie umawiajcie sztywnej godziny zameldowania tuż po przylocie.</li>
+<li><strong>Przesiadka na R‑1 (punkt 2):</strong> z dworca przejdźcie w okolice Av. Tulum przy Av. Uxmal. Szukajcie autobusu <strong>R‑1 / Zona Hotelera</strong>; przed wejściem zapytajcie: <em>„¿Va hasta Playa Delfines?”</em> — „Czy jedzie aż do Delfines?”. Nie każdy wariant kończy w tym samym miejscu. R‑2 obsługuje inne ulice w centrum; przy ADO wybierajcie R‑1.</li>
+<li><strong>R‑1 → Delfines (punkty 5–6):</strong> poproście kierowcę: <em>„Avíseme en Playa Delfines, por favor”</em>. Budżet orientacyjny <strong>12 MXN/os.</strong>, drobna gotówka u kierowcy; aktualną taryfę potwierdźcie przy wejściu. Liczcie około <strong>45–60 min z centrum</strong>, zależnie od korków.</li>
+</ol>
+<p class="variant"><strong>Budżet za dwie osoby w jedną stronę:</strong> około <strong>314 MXN</strong> (ADO 290 + R‑1 około 24). Całość przez centrum to objazd; z oczekiwaniem przyjmijcie <strong>2–3 h od wyjścia z terminalu</strong>. Wieczorem 9.12 to przede wszystkim dojazd; plażę wygodniej zaplanować na 10.12.</p>
+</section>
+
+<section id="powrot"><h2>10.12 — plaża → lotnisko na lot o 22:25</h2>
+<ol class="tight">
+<li><strong>Przed plażą:</strong> ustalcie przechowanie bagażu po wymeldowaniu. Nie zakładajcie, że pokój jest dostępny do wieczora. Dworzec ADO wymienia płatną przechowalnię; cennik i godziny trzeba sprawdzić w kasie.</li>
+<li><strong>Około 16:00:</strong> zakończcie plażowanie w Delfines, odbierzcie bagaże i ruszcie <strong>R‑1 / Centro / ADO</strong> w stronę centrum (punkt 7, przeciwna strona bulwaru niż przy dojeździe z centrum). Powiedzcie: <em>„¿Va a la terminal ADO del centro?”</em>.</li>
+<li><strong>Na dworcu:</strong> wybierzcie ADO na <strong>właściwy terminal lotniska</strong>. Celujcie w odjazd <strong>około 17:30–18:00</strong>, z przyjazdem około 19:00–19:25. To zalecane okno, nie potwierdzony rozkład — bilet na konkretny kurs kupcie wcześniej.</li>
+<li><strong>Jeśli połączenie nie daje zapasu:</strong> uzgodnijcie wcześniej bezpośrednią taksówkę/transfer z mierzei do terminalu, z ceną za cały kurs dla dwóch osób i bagażu. Nie jedźcie do centrum tylko po to, aby później wracać taksówką na lotnisko.</li>
+</ol>
+<details><summary>ADO bezpośrednio z mierzei — krótszy wariant do sprawdzenia</summary>
+<p>Oficjalna strona ADO wymienia również połączenia na lotnisko z <strong>Playa Tortugas, Plaza La Fiesta, Plaza La Isla, Aquaworld i Museo Maya</strong>, po <strong>170 MXN/os.</strong>. Na mapie zaznaczone są punkty orientacyjne przy Plaza La Fiesta (11) i Museo Maya (12). Nie mam potwierdzonej godziny kursu ani dokładnego stanowiska na 10.12. Przed wyborem tego wariantu potwierdźcie w ADO datę, godzinę, terminal i miejsce zbiórki; pinezka centrum handlowego/muzeum nie oznacza potwierdzonego peronu.</p>
+</details>
+</section>
+
+<section><h2>Punkty i nawigacja</h2><div id="points"></div><noscript><p>Do pokazania interaktywnych pinezek włącz JavaScript. <a href="https://www.google.com/maps/search/?api=1&amp;query=ADO+Cancun+Centro">Dworzec ADO</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Playa+Delfines+Cancun">Playa Delfines</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Cancun+International+Airport">Lotnisko</a>.</p></noscript></section>
+<section><h2>Źródła i dokładność</h2><p>Sprawdzone 9.12.2026: <a href="https://contenido.ado.com.mx/marca-ado-aeropuerto">ADO — trasy lotniskowe i ceny</a>, <a href="https://contenido.ado.com.mx/terminales/cancun">ADO — dworzec centrum i usługi</a>, <a href="https://www.turicun.com/rutas">Turicun — R‑1 i R‑2</a>. Lokalizacje obiektów: OpenStreetMap / <a href="https://mapcarta.com/es/37318328">Delfines</a>, <a href="https://mapcarta.com/es/37318320">Langosta</a>, <a href="https://mapcarta.com/es/W31696740">T3</a>, <a href="https://mapcarta.com/es/W577144640">T4</a>, <a href="https://mapcarta.com/es/32803128">Museo Maya</a>. Kwota 12 MXN i czasy przejazdów są orientacyjne, nie stanowią rozkładu ani gwarantowanej taryfy.</p></section>
+<footer>Cancún · mapa transportu na powrót · <a href="index.html">plan wyjazdu</a></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+'use strict';
+const points=[
+[1,'transport',21.16433,-86.82664,'ADO Cancún Centro','Dworzec przy Av. Uxmal i Av. Tulum. Tu kupujecie ADO na lotnisko; pytajcie o przechowalnię i jej godziny.'],
+[2,'transport',21.1641,-86.8257,'R‑1 → Zona Hotelera — okolice ADO','Orientacyjny rejon przesiadki na Av. Tulum przy Uxmal. Potwierdźcie stronę i miejsce postoju. Zapytajcie: ¿Va hasta Playa Delfines?'],
+[3,'transport',21.1637,-86.8261,'R‑1 → Centro — dojście do ADO','Orientacyjny rejon wysiadki przy dworcu. Poproście kierowcę o Terminal ADO del centro.'],
+[4,'beach',21.1451,-86.78256,'Playa Langosta','Publiczna plaża na północnym odcinku mierzei. Bliżej centrum niż Delfines. Wejście od bulwaru; R‑1 wzdłuż Kukulcán.'],
+[5,'beach',21.06196,-86.77858,'Playa Delfines','Publiczna plaża, wstęp wolny. Wejście od bulwaru przy punkcie widokowym. Nie ma obowiązku wynajmowania leżaków.'],
+[6,'transport',21.0613,-86.7792,'Delfines — okolice wysiadki z centrum','Orientacyjny punkt przy wejściu od bulwaru, nie numerowane stanowisko. Poproście kierowcę o Playa Delfines i sprawdźcie oznakowane przejście.'],
+[7,'transport',21.0611,-86.7795,'Delfines — R‑1 w stronę centrum','Orientacyjny rejon po stronie kierunku Centro. Miejsce zatrzymania wskaże obsługa plaży lub kierowca. Wracajcie R‑1 do ADO.'],
+[8,'transport',21.0406,-86.8735,'Lotnisko CUN — terminal 2 (orientacyjnie)','Pinezka budynku/rejonu terminalu. ADO przy wyjściu w strefie transportu autoryzowanego; stanowisko zgodnie z oznaczeniami lotniska.'],
+[9,'transport',21.03716,-86.86879,'Lotnisko CUN — terminal 3','Pinezka terminalu, nie peronu. Kupując ADO, podajcie numer terminalu z karty pokładowej.'],
+[10,'transport',21.04594,-86.88171,'Lotnisko CUN — terminal 4','Pinezka terminalu, nie stanowiska ADO. Numer terminalu przylotu i wylotu sprawdźcie oddzielnie.'],
+[11,'optional',21.134966,-86.74811,'Plaza La Fiesta — punkt orientacyjny ADO','ADO wymienia połączenie na lotnisko. Pinezka sklepu, nie potwierdzony przystanek. Ustalcie w ADO dokładne stanowisko i kurs na 10.12.'],
+[12,'optional',21.07383,-86.77717,'Museo Maya — punkt orientacyjny ADO','ADO wymienia połączenie na lotnisko. Pinezka muzeum; dokładne miejsce zbiórki i rozkład wymagają potwierdzenia.']
+];
+const colors={transport:'#166ea0',beach:'#287b49',optional:'#8c4ba2'};
+const list=document.getElementById('points');const markers={};let map;
+const nav=p=>'https://www.google.com/maps/search/?api=1&query='+p[2]+','+p[3];
+points.forEach(p=>{const el=document.createElement('article');el.className='point';el.id='punkt-'+p[0];const btn=document.createElement('button');btn.type='button';btn.className='point-button';btn.textContent=p[0]+'. '+p[4];btn.addEventListener('click',()=>{if(map){map.setView([p[2],p[3]],16);markers[p[0]].openPopup();document.getElementById('plan').scrollIntoView({behavior:'smooth',block:'center'});}});const desc=document.createElement('p');desc.textContent=p[5];const link=document.createElement('a');link.href=nav(p);link.target='_blank';link.rel='noopener';link.textContent='📍 Otwórz pinezkę w Google Maps';el.append(btn,desc,link);list.append(el);});
+const status=document.getElementById('map-status');
+if(!window.L){status.textContent='Mapa nie załadowała się. Korzystajcie z listy pinezek i linków do Google Maps poniżej.';return;}
+map=L.map('plan',{scrollWheelZoom:false});
+const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+const sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles © Esri'});
+L.control.layers({'Mapa ulic':osm,'Satelita':sat}).addTo(map);L.control.scale({imperial:false}).addTo(map);
+points.forEach(p=>{const icon=L.divIcon({className:'',html:'<div class="pin" style="background:'+colors[p[1]]+'">'+p[0]+'</div>',iconSize:[26,26],iconAnchor:[13,13]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[4]}).addTo(map).bindTooltip(p[0]+'. '+p[4]).bindPopup('<strong>'+p[0]+'. '+p[4]+'</strong><p>'+p[5]+'</p><a target="_blank" rel="noopener" href="'+nav(p)+'">📍 Google Maps</a>');});
+const views={all:points,center:points.filter(p=>p[0]<=3),beach:points.filter(p=>[4,5,6,7,11,12].includes(p[0])),airport:points.filter(p=>[8,9,10].includes(p[0]))};
+function show(name){map.fitBounds(L.latLngBounds(views[name].map(p=>[p[2],p[3]])).pad(0.18),{maxZoom:16});}
+document.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>show(btn.dataset.view)));show('all');
+status.textContent='12 pinezek. Przybliż mapę lub wybierz widok dworca, mierzei albo lotniska.';
+osm.on('tileerror',()=>{status.textContent='Niektóre kafelki mapy nie załadowały się. Przełącz na satelitę lub otwórz pinezki w Google Maps.';});
+})();
+</script></body></html>
