@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Madryt — 11–12 grudnia 2026 · Jukatan 2026</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.css">
+<style>
+.map-actions{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.map-actions button,.point-button{font:inherit;cursor:pointer;background:white;color:var(--ink);border:1px solid var(--line);border-radius:8px;padding:8px 12px}.map-actions button:focus-visible,.point-button:focus-visible{outline:3px solid #166ea0}.point-button{text-align:left;width:100%;font-weight:600}.point{padding:10px 0;border-bottom:1px solid var(--line)}.point p{margin:5px 0}.point small{display:block;color:var(--muted)}#map-status{margin:8px 0}.pin{font-size:12px}.leaflet-popup-content{font-size:14px;line-height:1.5}.leaflet-popup-content a{display:inline-block;margin-top:8px}.tw{overflow-x:auto;-webkit-overflow-scrolling:touch;margin:8px 0}.tw table.mini{margin:0}@media(max-width:640px){.tw table.mini{min-width:560px}}
+</style>
+</head>
+<body><main class="wrap">
+<header><h1>🏙️ Madryt — 11–12 grudnia 2026</h1><p class="sub">przesiadka 30 godzin · dwie osoby · prywatna łazienka, bez dormitorium</p></header>
+<p><a href="index.html">Plan wyjazdu</a> · <a href="czasowka.html">Czasówka</a> · <a href="cancun.html">Cancún</a> · <a href="transport.html">Transport</a></p>
+
+<p class="lead">Przylot <strong>piątek 11.12 o 13:25</strong> na <strong>T1</strong> (Air Europa z Cancún). Wylot <strong>sobota 12.12 o 19:15</strong> do Warszawy. W mieście realnie: <strong>11.12 od 15:30 do nocy</strong> i <strong>12.12 od rana do 15:30</strong>. Hiszpania to <strong>UTC+1</strong> — po przylocie zegarek skacze <strong>+6 h</strong> względem Cancún.</p>
+
+<div class="hl"><strong>Pięć liczb, które wystarczą:</strong> metro z lotniska <strong>4,50 €/os.</strong> · karta + 10 przejazdów <strong>9,80 €</strong> · nocleg z łazienką <strong>od 70 €</strong> · Prado gratis <strong>18:00–20:00</strong> · na lotnisku 12.12 o <strong>16:00</strong>.</div>
+
+<section id="terminale"><h2>Terminale — gdzie wysiadacie i skąd lecicie</h2>
+<div class="tw"><table class="mini">
+<thead><tr><th>Etap</th><th>Terminal</th><th>Co to znaczy w praktyce</th></tr></thead>
+<tbody>
+<tr><td>Przylot z Cancún (11.12)</td><td><strong>T1</strong>, poziom 0</td><td>Lot poza Schengen — kontrola paszportowa i wyjście na parterze. Bez bagażu rejestrowanego wychodzicie w ~20–30 min.</td></tr>
+<tr><td>Odlot do Warszawy (12.12)</td><td><strong>T2</strong> (zwykle)</td><td>Lot w Schengen, więc kasa Wizz/LOT jest w T2. <strong>Sprawdźcie kartę pokładową</strong> — to jedna z rzeczy, która najczęściej się zmienia.</td></tr>
+</tbody></table></div>
+<p class="caption">T1, T2 i T3 to jeden budynek — przejście pieszo zajmuje 5–10 min, więc pomyłka nie kosztuje lotu. T4 jest osobnym budynkiem 2 km dalej i tam was nie dotyczy.</p>
+<p><strong>Odprawa online:</strong> zróbcie ją wieczorem 11.12 z hotelowego wi-fi. Tanie linie zamykają odprawę online zwykle 3 h przed odlotem, a kasa na lotnisku liczy 40–55 €.</p>
+</section>
+
+<section id="dojazd"><h2>Lotnisko → miasto</h2>
+<div class="tw"><table class="mini">
+<thead><tr><th>Środek</th><th>Czas do centrum</th><th>Koszt</th><th>Kiedy wybrać</th></tr></thead>
+<tbody>
+<tr><td><strong>Metro L8 + 1 przesiadka</strong> ⭐</td><td>40–45 min</td><td><strong>4,50 €/os.</strong> (1,50 bilet + 3,00 dopłata lotniskowa)</td><td>Domyślny wybór — jedzie od razu w stronę Sol</td></tr>
+<tr><td>Bus 203 „Exprés Aeropuerto”</td><td>40–55 min, do Atocha</td><td>5,00 €/os., płatne u kierowcy</td><td>Tylko gdy nocleg jest przy Atocha</td></tr>
+<tr><td>Taxi</td><td>25–35 min</td><td>33 € stała taryfa do wnętrza M-30</td><td>Gdy są zmęczeni i chcą mieć to z głowy</td></tr>
+</tbody></table></div>
+<p><strong>Trasa metrem:</strong> stacja <em>Aeropuerto T1-T2-T3</em> (windą w dół, jest w budynku T2) → <strong>L8</strong> do <em>Nuevos Ministerios</em> → <strong>L10</strong> w kierunku <em>Puerta del Sur</em> → <em>Tribunal</em> → 10 min pieszo do Sol / Fuencarral. Jedna przesiadka, bez wychodzenia na ulicę. Wariant dla hostalu przy Fuencarral: wysiądźcie stację wcześniej na <em>Alonso Martínez</em> i przejedźcie dwie stacje <strong>L5</strong> do <em>Gran Vía</em> (250 m od drzwi).</p>
+<p class="caption">Bilet jednorazowy obejmuje całą strefę A niezależnie od liczby przesiadek w metrze, ale <strong>nie</strong> obejmuje Cercanías. Dopłatę lotniskową 3 € kupujecie osobno, na tej samej maszynie — bez niej bramka was nie wpuści.</p>
+</section>
+
+<section id="bilety"><h2>Bilety komunikacji — co kupić</h2>
+<div class="tw"><table class="mini">
+<thead><tr><th>Tytuł</th><th>Cena</th><th>Uwagi</th></tr></thead>
+<tbody>
+<tr><td>Tarjeta Multi (karta)</td><td>2,50 €</td><td>Kupujecie raz, doładowujecie. Jedna wystarczy na dwoje.</td></tr>
+<tr><td><strong>10 przejazdów</strong> (metro strefa A + autobusy EMT)</td><td><strong>7,30 €</strong></td><td>Można używać we dwójkę — jeden przykłada, przekazuje kartę drugiemu.</td></tr>
+<tr><td>Dopłata lotniskowa</td><td>3,00 € /os. /przejazd</td><td>Przy każdym wjeździe i wyjeździe ze stacji lotniskowej.</td></tr>
+<tr><td>Bilet turystyczny 1 dzień</td><td>10,30 € /os.</td><td>Bez limitu, <strong>bez dopłaty lotniskowej</strong>.</td></tr>
+<tr><td>Bilet turystyczny 2 dni</td><td>17,50 € /os.</td><td>Opłaca się dopiero przy 6+ przejazdach dziennie.</td></tr>
+</tbody></table></div>
+<p class="variant"><strong>Nasz wariant: karta 2,50 € + 10 przejazdów 7,30 € + 4 dopłaty lotniskowe 12 € = 21,80 € za dwoje.</strong> Bilet turystyczny dla dwóch osób na 2 dni to 35 € — czyli 13 € więcej za coś, czego nie wykorzystacie, bo centrum Madrytu przechodzi się pieszo. Kupujecie na maszynie na stacji lotniskowej, płatność kartą.</p>
+</section>
+
+<section id="nocleg"><h2>Nocleg — tani, prywatna łazienka, nie dormitorium</h2>
+<p>Szukajcie w trójkącie <strong>Sol – Gran Vía – Plaza Mayor</strong>. To znaczy: wszędzie pieszo, a rano nie tracicie czasu na dojazdy. Grudzień to szczyt sezonu (most grudniowy), więc <strong>rezerwujcie dziś, z telefonu na lotnisku</strong> — ceny rosną z godziny na godzinę.</p>
+<div class="tw"><table class="mini">
+<thead><tr><th>Obiekt</th><th>Adres</th><th>Cena orientacyjna</th><th>Dlaczego</th></tr></thead>
+<tbody>
+<tr><td><strong>Hostal María Cristina</strong> ⭐</td><td>Fuencarral 20, 1º</td><td><strong>od 70 €</strong> (ich kalendarz na 11.12)</td><td>Wszystkie pokoje z łazienką, recepcja 24 h, <strong>przechowalnia bagażu</strong>, 500 m od Sol, metro Gran Vía. Booking 8,9/10, lokalizacja 9,8.</td></tr>
+<tr><td>Inter Plaza Mayor</td><td>Zaragoza 6</td><td>70–90 €</td><td>200 m od Plaza Mayor, łazienka w każdym pokoju, auto check-in 24 h, consigna.</td></tr>
+<tr><td>Hostal Persal</td><td>Plaza del Ángel 12</td><td>75–90 €</td><td>Huertas, wszystkie pokoje en-suite, recepcja 24 h, blisko Prado.</td></tr>
+</tbody></table></div>
+<p><strong>Hostal María Cristina:</strong> tel. <a href="tel:+34915316300">+34 915 31 63 00</a>, <a href="mailto:info@hmcristina.es">info@hmcristina.es</a>, <a href="https://hmcristina.es/es/hostal-madrid">rezerwacja na ich stronie</a>. Zameldowanie od 12:00, wymeldowanie do 11:00.</p>
+<p><a href="https://www.booking.com/searchresults.html?ss=Madrid&amp;checkin=2026-12-11&amp;checkout=2026-12-12&amp;group_adults=2&amp;no_rooms=1&amp;group_children=0&amp;order=price">🔎 Booking: Madryt 11–12.12, 2 osoby, od najtańszych</a> — na liście odfiltrujcie „własna łazienka” i odrzuście wszystko, co ma „łóżko w pokoju wieloosobowym”.</p>
+<p class="caption">Ceny orientacyjne, sprawdzone 10.12.2026 na stronach obiektów i w wyszukiwarce. Nie są gwarancją — potwierdźcie przy rezerwacji. Madryt nie ma opłaty miejskiej od turystów (stan na 10.2026).</p>
+</section>
+
+<section id="plan1"><h2>Piątek 11.12 — pierwsze popołudnie</h2>
+<div class="tw"><table class="mini">
+<thead><tr><th>Godzina</th><th>Co</th><th>Uwagi</th></tr></thead>
+<tbody>
+<tr><td>13:25</td><td>przylot T1, kontrola, wyjście</td><td>Bez bagażu rejestrowanego → szybko.</td></tr>
+<tr><td>14:00–14:45</td><td>metro na Sol, zameldowanie</td><td>Bilet + dopłata z maszyny na stacji.</td></tr>
+<tr><td>15:30</td><td>wyjście w miasto</td><td>Zostawcie plecaki w pokoju, weźcie tylko dniówkę.</td></tr>
+<tr><td>16:00</td><td>Puerta del Sol → Plaza Mayor</td><td>Jarmark bożonarodzeniowy na Plaza Mayor trwa do końca grudnia.</td></tr>
+<tr><td>17:00</td><td>Mercado de San Miguel, katedra Almudena, Pałac Królewski z zewnątrz</td><td>Wszystko w promieniu 800 m.</td></tr>
+<tr><td>18:00</td><td><strong>Prado gratis</strong> (18:00–20:00, wejście do 19:30)</td><td>Wejście od strony Goya, bilety tylko w kasie, kolejka potrafi mieć kilkaset osób. Realnie: 1,5 h zwiedzania.</td></tr>
+<tr><td>20:00</td><td>kolacja: La Latina albo Huertas</td><td>Menu del día to obiad; wieczorem pintxos i raciones.</td></tr>
+<tr><td>21:30</td><td>Gran Vía — iluminacja świąteczna</td><td>Najlepiej od Callao w stronę Alcalá.</td></tr>
+</tbody></table></div>
+<p class="caption">Jeśli kolejka do Prado będzie długa — odpuśćcie i idźcie na zachód słońca do <strong>Templo de Debod</strong> (wstęp wolny, ok. 20 min pieszo od Pałacu Królewskiego). Prado zostawcie na sobotę rano, za 15 € i bez tłumu.</p>
+</section>
+
+<section id="plan2"><h2>Sobota 12.12 — poranek i wylot</h2>
+<div class="tw"><table class="mini">
+<thead><tr><th>Godzina</th><th>Co</th><th>Uwagi</th></tr></thead>
+<tbody>
+<tr><td>8:30–9:30</td><td>śniadanie, spacer po Retiro</td><td>Park otwarty od 6:00, wstęp wolny.</td></tr>
+<tr><td>10:00</td><td>wymeldowanie, plecaki do przechowalni</td><td>Poproście o przechowanie — w hostalach to standard.</td></tr>
+<tr><td>10:30–13:00</td><td>Prado (15 €) albo Reina Sofía, albo Barrio de las Letras</td><td>Prado: 3 h to minimum, 2 h wystarczą na Velázqueza i Goyę.</td></tr>
+<tr><td>13:00–14:15</td><td>obiad (menu del día 12–16 €)</td><td>W sobotę kuchnie pracują do 16:00.</td></tr>
+<tr><td>14:15</td><td>odbiór plecaków</td><td>—</td></tr>
+<tr><td>14:45</td><td>metro na lotnisko</td><td>45 min + dopłata 3 €/os.</td></tr>
+<tr><td><strong>15:45–16:00</strong></td><td><strong>na lotnisku</strong></td><td>3 h 15 min zapasu. Kasa zamyka 40–60 min przed odlotem.</td></tr>
+<tr><td>19:15</td><td>odlot do Warszawy</td><td>Przylot 22:50; autobus do Ełku 0:45.</td></tr>
+</tbody></table></div>
+<p class="caption">Ostatni bezpieczny wyjazd z centrum: <strong>15:30</strong>. Później wchodzicie w godziny szczytu i ryzyko, że metro zawiedzie — a to sobota przed świętami.</p>
+</section>
+
+<section id="plecaki"><h2>Co z plecakami</h2>
+<ol class="tight">
+<li><strong>Zostawcie je w hostalu.</strong> Prawie każdy hostal ma bezpłatną consignę dla gości — także po wymeldowaniu. To najprostsze i nic nie kosztuje.</li>
+<li><strong>Plan B: consigna na Atocha</strong> (dworzec kolejowy), ok. 5–6 € za sztukę, otwarta długo. Ale to nadkładanie drogi — sięgajcie po to tylko, gdy hostel odmówi.</li>
+<li><strong>Plan C: aplikacje</strong> (Radical Storage, LuggageHero, Stasher) — sklepy i bary w centrum przyjmują plecaki za ~5 €/szt. Ostateczność.</li>
+</ol>
+<p class="caption">Nie zostawiajcie plecaków „na przechowanie” u przypadkowych osób ani w szatni dworca bez kwitu. W Madrycie kradzieże plecaków na dworcach są częste.</p>
+</section>
+
+<section id="pogoda"><h2>Pogoda i ubranie — to was zaskoczy</h2>
+<p>W Madrycie 11–12 grudnia jest <strong>2–11 °C</strong>, rano możliwy przymrozek, w dzień słońce ale zimny wiatr. Po trzech tygodniach w tropikach to szok termiczny, a wy macie rzeczy na 30 °C.</p>
+<ul class="tight">
+<li><strong>Warstwy:</strong> koszulka + polar lub sweter + kurtka. Czapka i rękawiczki, jeśli macie.</li>
+<li><strong>Brak ciepłych rzeczy?</strong> Primark na Gran Vía (2 min od hostalu) albo Decathlon — sweter za 15–20 €, kurtka za 30 €. Taniej niż marznąć przez 26 godzin.</li>
+<li><strong>Buty:</strong> centrum Madrytu to kamień i bruk. Po trekkingu w dżungli to inny rodzaj zmęczenia.</li>
+</ul>
+</section>
+
+<section id="pieniadze"><h2>Pieniądze, karty, bezpieczeństwo</h2>
+<ul class="tight">
+<li><strong>Euro.</strong> Karta działa wszędzie, także w metro i w autobusie. Gotówka przydaje się na kawę i małe bary.</li>
+<li><strong>Nie płaćcie kartą w złotówkach</strong> — jeśli terminal proponuje przewalutowanie (DCC), wybierzcie euro.</li>
+<li><strong>Kieszonkowcy:</strong> Puerta del Sol, metro L1 i okolice Plaza Mayor. Telefon i portfel z przodu, plecak na brzuch w metrze.</li>
+<li><strong>Napiwki:</strong> nieobowiązkowe, 5% w restauracji wystarczy.</li>
+</ul>
+</section>
+
+<section aria-labelledby="map-title"><h2 id="map-title">Pinezki — dotknij punktu, aby otworzyć opis</h2>
+<div class="map-actions"><button type="button" data-view="all">Wszystkie punkty</button><button type="button" data-view="airport">Lotnisko</button><button type="button" data-view="center">Centrum i nocleg</button><button type="button" data-view="museums">Muzea i parki</button></div>
+<p class="legend"><span><i style="background:#166ea0"></i>lotnisko i transport</span><span><i style="background:#b64a17"></i>nocleg</span><span><i style="background:#287b49"></i>zwiedzanie</span></p>
+<div id="plan" role="region" aria-label="Interaktywna mapa Madrytu"></div>
+<p id="map-status" class="caption" role="status">Ładowanie mapy. Poniżej jest także lista punktów z linkami do nawigacji.</p>
+<p class="caption">Pinezki pokazują budynki i place, nie konkretne wejścia. Lotnisko: T1 to przyloty, T2 to typowy terminal odlotów do Schengen — potwierdźcie na karcie pokładowej.</p>
+</section>
+
+<section><h2>Punkty i nawigacja</h2><div id="points"></div><noscript><p>Do pokazania interaktywnych pinezek włącz JavaScript. <a href="https://www.google.com/maps/search/?api=1&amp;query=Aeropuerto+Madrid+Barajas+T1">Lotnisko T1</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Puerta+del+Sol+Madrid">Puerta del Sol</a> · <a href="https://www.google.com/maps/search/?api=1&amp;query=Museo+del+Prado">Prado</a>.</p></noscript></section>
+
+<section><h2>Źródła i dokładność</h2><p>Sprawdzone 10.12.2026: <a href="https://www.crtm.es/billetes-y-tarifas/buscador/sencillos-y-10-viajes">CRTM — bilety jednorazowe i 10-przejazdowe</a>, <a href="https://www.metromadrid.es/en/viaja-en-metro/titulos-y-tarifas/aeropuerto">Metro Madryt — dopłata lotniskowa</a>, <a href="https://www.crtm.es/billete-turistico">CRTM — bilet turystyczny</a>, <a href="https://www.museodelprado.es/visita/horarios-y-tarifas">Museo del Prado — godziny i ceny</a>, <a href="https://hmcristina.es/">Hostal María Cristina — cennik i adres</a>, <a href="https://interhostales.es/plaza-mayor/">Inter Plaza Mayor</a>, <a href="https://www.aena.es/es/madrid-barajas-adolfo-suarez/aerolineas/air-europa.html">AENA — Air Europa w T1/T2</a>. Lokalizacje: OpenStreetMap. Ceny biletów i noclegów są orientacyjne — potwierdźcie je w dniu przejazdu.</p></section>
+
+<footer>Madryt · 11–12.12.2026 · <a href="index.html">plan wyjazdu</a></footer>
+</main>
+<script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.4/dist/leaflet.js"></script>
+<script>
+(function(){
+'use strict';
+const points=[
+[1,'transport',40.47280,-3.56110,'Lotnisko MAD — Terminal 1 (przyloty)','Tu wysiadacie z Air Europa z Cancún 11.12 o 13:25. Lot poza Schengen, więc kontrola paszportowa i wyjście na poziomie 0. Stacja metra jest w budynku T2 obok.'],
+[2,'transport',40.47030,-3.56280,'Lotnisko MAD — Terminal 2 (odloty)','Typowy terminal odlotów do Schengen, w tym do Warszawy. Sprawdźcie kartę pokładową — T1, T2 i T3 to jeden budynek, przejście pieszo 5–10 min.'],
+[3,'accommodation',40.42186,-3.70091,'Hostal María Cristina — Fuencarral 20','Nocleg: wszystkie pokoje z prywatną łazienką, recepcja 24 h, przechowalnia bagażu, 500 m od Sol, metro Gran Vía. Tel. +34 915 31 63 00.'],
+[4,'sight',40.41678,-3.70379,'Puerta del Sol','Punkt zero Madrytu i węzeł metra L1/L2/L3. Stąd pieszo do Plaza Mayor 5 min. Uwaga na kieszonkowców.'],
+[5,'sight',40.41551,-3.70739,'Plaza Mayor','Jarmark bożonarodzeniowy w grudniu. Pod arkadami kawiarnie i sklepy z szopkami.'],
+[6,'sight',40.41539,-3.70898,'Mercado de San Miguel','Hala targowa z tapas, droższa niż bary na mieście, ale warto zobaczyć wnętrze.'],
+[7,'sight',40.41795,-3.71431,'Palacio Real','Oficjalna rezydencja króla. Z zewnątrz i z placu przed nim — za darmo; wnętrza płatne, wstęp wolny bywa w wybrane dni.'],
+[8,'sight',40.41543,-3.71472,'Catedral de la Almudena','Naprzeciw Pałacu Królewskiego, wstęp do nawy głównej wolny.'],
+[9,'sight',40.42406,-3.71781,'Templo de Debod','Egipska świątynia z II w. p.n.e. i najlepszy punkt na zachód słońca. Wstęp wolny. Plan B, gdy Prado ma kolejkę.'],
+[10,'sight',40.42000,-3.70576,'Gran Vía / Callao','Iluminacja świąteczna, sklepy, Primark (awaryjne ciepłe ubrania). Metro Callao L3/L5.'],
+[11,'sight',40.41378,-3.69213,'Museo del Prado','15 €, od 18:00 do 20:00 gratis (wejście do 19:30, bilety tylko w kasie od strony Goya). Pon–sob 10:00–20:00.'],
+[12,'sight',40.41717,-3.68382,'Parque del Retiro — Estanque','Wstęp wolny od 6:00. Sobotni poranek: spacer nad stawem i pod Pałacem Kryształowym.'],
+[13,'transport',40.40667,-3.69056,'Atocha','Dworzec kolejowy. Tu zatrzymuje się bus 203 z lotniska i tu jest płatna consigna — plan B dla plecaków.']
+];
+const colors={transport:'#166ea0',accommodation:'#b64a17',sight:'#287b49'};
+const list=document.getElementById('points');const markers={};let map;
+const nav=p=>'https://www.google.com/maps/search/?api=1&query='+p[2]+','+p[3];
+points.forEach(p=>{const el=document.createElement('article');el.className='point';el.id='punkt-'+p[0];const btn=document.createElement('button');btn.type='button';btn.className='point-button';btn.textContent=p[0]+'. '+p[4];btn.addEventListener('click',()=>{if(map){map.setView([p[2],p[3]],16);markers[p[0]].openPopup();document.getElementById('plan').scrollIntoView({behavior:'smooth',block:'center'});}});const desc=document.createElement('p');desc.textContent=p[5];const link=document.createElement('a');link.href=nav(p);link.target='_blank';link.rel='noopener';link.textContent='📍 Otwórz pinezkę w Google Maps';el.append(btn,desc,link);list.append(el);});
+const status=document.getElementById('map-status');
+if(!window.L){status.textContent='Mapa nie załadowała się. Korzystajcie z listy pinezek i linków do Google Maps poniżej.';return;}
+map=L.map('plan',{scrollWheelZoom:false});
+const osm=L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'© OpenStreetMap'}).addTo(map);
+const sat=L.tileLayer('https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',{maxZoom:19,attribution:'Tiles © Esri'});
+L.control.layers({'Mapa ulic':osm,'Satelita':sat}).addTo(map);L.control.scale({imperial:false}).addTo(map);
+points.forEach(p=>{const icon=L.divIcon({className:'',html:'<div class="pin" style="background:'+colors[p[1]]+'">'+p[0]+'</div>',iconSize:[26,26],iconAnchor:[13,13]});markers[p[0]]=L.marker([p[2],p[3]],{icon,title:p[4]}).addTo(map).bindTooltip(p[0]+'. '+p[4]).bindPopup('<strong>'+p[0]+'. '+p[4]+'</strong><p>'+p[5]+'</p><a target="_blank" rel="noopener" href="'+nav(p)+'">📍 Google Maps</a>');});
+const views={all:points,airport:points.filter(p=>[1,2,13].includes(p[0])),center:points.filter(p=>[3,4,5,6,7,8,10].includes(p[0])),museums:points.filter(p=>[9,11,12].includes(p[0]))};
+function show(name){map.fitBounds(L.latLngBounds(views[name].map(p=>[p[2],p[3]])).pad(0.18),{maxZoom:16});}
+document.querySelectorAll('[data-view]').forEach(btn=>btn.addEventListener('click',()=>show(btn.dataset.view)));show('all');
+status.textContent='13 pinezek. Przybliż mapę lub wybierz widok lotniska, centrum albo muzeów.';
+osm.on('tileerror',()=>{status.textContent='Niektóre kafelki mapy nie załadowały się. Przełącz na satelitę lub otwórz pinezki w Google Maps.';});
+})();
+</script></body></html>
