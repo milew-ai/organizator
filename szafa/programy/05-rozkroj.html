@@ -3,54 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Programy do rozkroju z gotowej listy · Szafa</title>
-  <link rel="stylesheet" href="style.css">
+  <title>Przekierowanie — Szafa</title>
+  <meta http-equiv="refresh" content="0; url=04-rozkroj.html">
+  <link rel="canonical" href="04-rozkroj.html">
+  <script>
+    (function(){
+      var h = location.hash;
+      location.replace('04-rozkroj.html' + (h ? h : ''));
+    })();
+  </script>
 </head>
 <body>
-  <div class="wrap">
-    <nav class="topnav" aria-label="Nawigacja">
-      <a href="../index.html">← Szafa</a>
-      <span class="sep">/</span>
-      <a href="index.html">Programy do szafy</a>
-    </nav>
-<article class="doc">
-<h1 id="programy-do-rozkroju-z-gotowej-listy">Programy do rozkroju z gotowej listy</h1>
-<p><a href="index.html">Start</a> · <a href="01-porownanie.html">Porównanie</a> · <a href="06-proba-szafy.html">Dane do próby</a> · <a href="08-zrodla.html">Źródła</a></p>
-<p>Te programy pomagają ułożyć części na arkuszach. Wymiary szafy, luzy i zawiasy muszą już być ustalone. Drugi optymalizator przydaje się, gdy projektant tworzy samą tabelę albo gdy chcesz niezależnie sprawdzić liczbę potrzebnych płyt.</p>
-<h2 id="maxcut-community">MaxCut Community</h2>
-<p><strong>Mój wybór pod Windows przy większej liczbie formatek.</strong> W zestawieniu edycji producent nie ogranicza liczby części w projekcie. Można korzystać z optymalizacji cięć i ustawień materiałów. Dokumentacja rozróżnia import tabel od eksportu raportów.</p>
-<ul class="tight">
-<li>W edycji Community producent wskazuje limit 2 dla osobnych ustawień rzazu według materiału i taki sam dla wyrównania arkusza. Przy różnych parametrach piły dla kilku materiałów sprawdź każdy z nich oddzielnie.</li>
-<li>Dopasowanie przebiegu usłojenia przez kilka elementów ma limit 1. Nie należy utożsamiać tego z ograniczeniem liczby wszystkich formatek kierunkowych.</li>
-<li>Eksport raportów do CSV oraz wydruk etykiet mają ograniczenia. Program ma też warunki korzystania komercyjnego.</li>
-</ul>
-<p><a href="https://maxcutsoftware.com/features/" target="_blank" rel="noopener">Porównanie edycji</a> · <a href="https://knowledge.maxcutsoftware.com/help/what-are-the-system-requirements-for-maxcut" target="_blank" rel="noopener">Wymagania</a> · <a href="https://knowledge.maxcutsoftware.com/help/maxcut-release-history" target="_blank" rel="noopener">Obsługa importu w historii wydań</a></p>
-<h2 id="optimik-free">OPTIMIK FREE</h2>
-<p><strong>Prosty wariant dla jednej prywatnej szafy pod Windows.</strong> Bezterminowa edycja do zastosowań niekomercyjnych pozwala umieścić do 30 sztuk w planie, utrzymywać 15 pozycji magazynowych i korzystać z 10 operacji. Przykład liczący 15 części mieści się w limicie ilościowym. W zabudowie z wieloma szufladami policz też boki, tyły i dna szuflad.</p>
-<p>Producent wymienia import z plików tekstowych dopiero od edycji Workman. W darmowym wariancie załóż ręczne wprowadzenie wymiarów. Eksportu przemysłowego do pilarki nie uwzględniam w rekomendacji za 0 zł.</p>
-<p><a href="https://www.optimik.com/download.html" target="_blank" rel="noopener">Pobieranie</a> · <a href="https://www.optimik.com/versions.html" target="_blank" rel="noopener">Tabela licencji i funkcji</a></p>
-<h2 id="freecut-20">Freecut 2.0</h2>
-<p><strong>Propozycja dla użytkownika Linuksa, który akceptuje techniczną instalację.</strong> Otwarty projekt na licencji Apache 2.0. Oferuje listy arkuszy i elementów, import CSV, kierunek wzoru, regulowany rzaz, zapis projektu, podgląd graficzny i PDF. Dla piły formatowej wybierz wariant <code>Guillotine</code>, który wymaga cięć przez cały aktualny fragment.</p>
-<p>Wersja 2.0 jest rozwijana głównie na NixOS i Linuksie. Autor opisuje budowanie przez Cargo i zaznacza potrzebę dodatkowych testów dla Windows oraz macOS. Starsze wydanie 1.1.13 ma inną implementację. CSV w wersji 2.0 przekazuje dane elementów, a jednostki, rzaz i tryb optymalizacji należy ustawić w projekcie. Obrzeża prowadziłbym w tabeli źródłowej.</p>
-<p><a href="https://github.com/geri1701/freecut" target="_blank" rel="noopener">Repozytorium i instrukcja uruchomienia</a></p>
-<h2 id="cutlist-optimizer">CutList Optimizer</h2>
-<p><a href="https://www.cutlistoptimizer.com/" target="_blank" rel="noopener">cutlistoptimizer.com</a> działa w przeglądarce i ma <a href="https://play.google.com/store/apps/details?id=com.cutlistoptimizer" target="_blank" rel="noopener">aplikację na Androida</a>. Opis aplikacji wymienia rodzaje materiałów, usłojenie, oklejanie, import i eksport CSV oraz eksport PDF i grafiki. Dane mogą synchronizować się online.</p>
-<p><a href="https://www.cutlistoptimizer.com/?action=signUp" target="_blank" rel="noopener">Tabela planów</a> w odczytanej wersji podawała dla Free 5 obliczeń dziennie oraz 5 zapisanych pozycji. Funkcje premium są wydzielone. Sprawdź dostępność konkretnego eksportu w swojej wersji. Do porównania kilku wariantów lepiej przygotować dane przed pierwszym przeliczeniem.</p>
-<h2 id="cutlist-optimization">CutList Optimization</h2>
-<p><a href="https://cutlistoptimization.com/pl/calculators/cut-list-optimizer/" target="_blank" rel="noopener">cutlistoptimization.com</a> to odrębna usługa z polskim opisem i interfejsem. Umożliwia ustawienie rzazu, materiałów, kierunku słojów i oklein. Pokazuje ponumerowane cięcia przelotowe i odpad. Lista może być zapisana w CSV lub JSON, a plan wydrukowany do PDF.</p>
-<p><a href="https://cutlistoptimization.com/pl/" target="_blank" rel="noopener">Warunki korzystania</a> mówią o pierwszych 5 obliczeniach bez konta. Darmowa rejestracja zwiększa limit dzienny. Nie przenoś tu zasad z podobnie nazwanego programu powyżej. Do szybkiego sprawdzenia kilku wymiarów po polsku wybrałbym tę stronę.</p>
-<h2 id="jak-przenieść-dane-bez-pomyłki">Jak przenieść dane bez pomyłki</h2>
-<ol class="tight">
-<li><strong>Użyj jednej jednostki.</strong> W pliku roboczym użyj mm. Przed importem sprawdź separator kolumn i znak dziesiętny. Opisy krawędzi przechowuj razem z identyfikatorem.</li>
-<li><strong>Przetestuj dwie pozycje.</strong> Przenieś jeden bok 2400 × 597 i sześć półek 571 × 587. Oczekuj siedmiu sztuk. Pierwszy wymiar półki jest krótszy od drugiego, co ujawnia automatyczne sortowanie boków.</li>
-<li><strong>Rozdziel surowce.</strong> Osobne grupy dla każdego zestawu grubości, dekoru oraz typu płyty. Jeśli narzędzie nie rozróżnia materiałów, uruchom osobne obliczenia.</li>
-<li><strong>Sprawdź orientację.</strong> Zablokuj obrót o 90° tam, gdzie zmieniłby kierunek wzoru. Dla ciągłości dekoru na frontach zweryfikuj również sąsiedztwo i kolejność.</li>
-<li><strong>Uwzględnij technologię.</strong> Rzaz to szerokość materiału usuniętego przez piłę. Wyrównanie brzegów zmniejsza użyteczny arkusz. Oba parametry wprowadź tylko raz. Rzazu nie dodawaj do zamawianych wymiarów.</li>
-<li><strong>Porównaj wyniki.</strong> Sprawdź brak pominiętych sztuk, liczbę arkuszy, długość cięć i wymiary dużych resztek. Mniejszy procent odpadu nie gwarantuje niższej faktury, jeśli usługa obejmuje koszt cięć lub płatność za całe płyty.</li>
-</ol>
-    </article>
-    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="04-projektowanie-online.html">← Online</a><a class="pn next" href="06-proba-szafy.html">Próba szafy →</a></nav>
-    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 25 grudnia 2026 r.</footer>
-  </div>
+  <p>Ta strona zmieniła adres: <a href="04-rozkroj.html">przejdź do nowej wersji</a>.</p>
 </body>
 </html>
