@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WoodSketch — interfejs · Szafa</title>
+  <link rel="stylesheet" href="../programy/style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja">
+      <a href="../index.html">← Szafa</a>
+      <span class="sep">/</span>
+      <a href="index.html">Notatki z WoodSketch</a>
+    </nav>
+    <article class="doc">
+<h1>WoodSketch — interfejs</h1>
+<p>Stan: 25.12.2026, nowy pusty model „Untitled - WoodSketch”, okno zmaksymalizowane.</p>
+<h2>Rozdzielczość i współrzędne</h2>
+<ul class="tight"><li>Fizyczny ekran: <strong>1920×1080</strong> (skalowanie Windows 125%). Wszystkie współrzędne poniżej podano w pikselach fizycznych 1920×1080.</li><li>Pasek tytułu: y ≈ 0–18. Pasek menu: y ≈ 20–52 (kliknięcie w y ≈ 38–43).</li><li>Pasek narzędzi poziomy: y ≈ 62–100 (ikony w y ≈ 81).</li><li>Obszar widoku 3D: od x ≈ 104 do x ≈ 1608 (gdy otwarty jest prawy panel Default Tray), y od ≈ 100 do ≈ 985.</li><li>Pasek statusu: y ≈ 986–1002. Pole „Dimensions”: prawy dolny róg (x ≈ 1700–1910, y ≈ 990–1015).</li></ul>
+<h2>Pasek menu (y ≈ 38–43)</h2>
+<p>Kolejność: <strong>File · Edit · View · Camera · Draw · Tools · Window · Help</strong></p>
+<p>Przybliżone środki (x, fizyczne 1920): File ≈ 28, Edit ≈ 83, View ≈ 140, Camera ≈ 197, Draw ≈ 255, Tools ≈ 333, Window ≈ 415, Help ≈ 495. Sprawdzone kliknięcia: <strong>Draw ≈ (255, 43)</strong>, <strong>Tools ≈ (333, 43)</strong> (wcześniej testowane w skali 1536: 204 i 266).</p>
+<h3>Menu Draw</h3>
+<div class="table-scroll"><table><thead><tr><th>Pozycja</th><th>Skrót</th></tr></thead><tbody><tr><td>Line</td><td>L</td></tr><tr><td>Arc</td><td>A</td></tr><tr><td>Center Arc</td><td>—</td></tr><tr><td>3-Point Arc</td><td>—</td></tr><tr><td>Pie</td><td>—</td></tr><tr><td>Rectangle</td><td>R</td></tr><tr><td>Rotated Rectangle</td><td>—</td></tr><tr><td>Circle</td><td>C</td></tr><tr><td>Polygon</td><td>—</td></tr><tr><td>Board</td><td>W</td></tr></tbody></table></div>
+<p>Pozycje w menu Draw (skala 1536, y): Line 73, Arc 99, Center Arc 125, 3-Point Arc 151, Pie 177, Rectangle 203, Rotated Rectangle 229, Circle 255, Polygon 281, Board 310 (w 1920: ×1,25).</p>
+<h3>Menu Tools</h3>
+<div class="table-scroll"><table><thead><tr><th>Pozycja</th><th>Uwagi</th></tr></thead><tbody><tr><td>Default Tray ▸</td><td>podmenu: ☑ Show Tray, ☐ Board, ☑ Entity Info, ☐ Joinery, ☐ Sizes, ☐ Edge Profile, ☑ Templates, ☑ Materials, ☑ Tags, ☑ Outliner, ☑ Shadows, Show All Panels, Hide All Panels, Automatic</td></tr><tr><td>Cut List</td><td></td></tr><tr><td>Model Info</td><td></td></tr></tbody></table></div>
+<h3>Prawy panel — Default Tray (po włączeniu)</h3>
+<p>Sekcje (zwijane, z ikonami pomocy „?” i zamknięcia „×”):</p>
+<ul class="tight"><li><strong>Board</strong> — „Material: Pick a material ▾”</li><li><strong>Entity Info</strong> — na starcie „Nothing selected.”</li><li><strong>Templates</strong> — zwinięta</li><li><strong>Materials</strong> — „No material (default)”, przycisk „+”, tekst: „No materials yet. Click + to add one, like Red Oak or Plywood.”</li><li><strong>Tags</strong> — „Untagged”, przycisk „+”</li><li><strong>Outliner</strong> — „Model”, „No groups or components yet.”, przyciski <strong>Group</strong>, <strong>Component</strong>, <strong>Explode</strong>, checkbox ☑ <strong>Auto-group new boards</strong></li><li><strong>Shadows</strong> — zwinięta</li></ul>
+<h2>Pasek narzędzi poziomy (y ≈ 81)</h2>
+<p>Od lewej (x ≈): 30 Nowy, 72 Otwórz, 114 Zapisz (tooltip: „Save (Ctrl+S)”), | 171 Cofnij, 214 Ponów, | 269 Dopasuj widok (ikona ramki), <strong>Iso</strong> (307), <strong>Top</strong> (345), <strong>Front</strong> (394), <strong>Right</strong> (451), | 512 ikona paneli/tray.</p>
+<h2>Pasek narzędzi pionowy (lewa krawędź, dwie kolumny: x ≈ 31 i x ≈ 74)</h2>
+<p>Widoczne ikony (od góry, do dokładnego zmapowania tooltipami):</p>
+<ul class="tight"><li>rząd 1 (y≈126): strzałka <strong>Select</strong> (aktywna na starcie, highlighted), gumka/coś (druga kolumna)</li><li>rząd 2 (y≈169): ikona „wiadro/kubełek” (druga kolumna?)</li><li>rząd 3 (y≈219): linia (kropki połączone), druga kolumna: łuk</li><li>rząd 4 (y≈265): okrąg/półkole, druga kolumna: strzałka obrotu</li><li>rząd 5 (y≈310): <strong>Rectangle</strong> (ikona prostokąta, podświetla się po R), druga kolumna: ?</li><li>rząd 6 (y≈353): romb, druga kolumna: okrąg</li><li>rząd 7 (y≈399): sześciokąt, druga kolumna: <strong>Board</strong> (ikona walca/deski, podświetla się po W)</li><li>dalej: strzałki przesuwania, obrót/„fit”, lupa, sześcian, taśma miernicza, kątomierz, wymiarowanie, tekst „T”, narzędzia osi, itd.</li></ul>
+<p>Na starcie podświetlona jest <strong>Select</strong> (x≈31, y≈126). Po wciśnięciu R podświetla się ikona Rectangle (x≈73, y≈305). Po W — ikona Board (x≈73, y≈395).</p>
+<h2>Pasek statusu (na dole okna)</h2>
+<ul class="tight"><li>Rectangle (R): <strong>„Select first corner, or type [x,y,z].”</strong></li><li>Board (W): <strong>„Add a wood material first (Materials panel, +), then pick its stock in the Board panel.”</strong></li><li>Błąd wklejania: „Nothing to paste: copy something first”</li></ul>
+<h2>Widok na start</h2>
+<p>Nowy, pusty model: osie 3D — czerwona (X), zielona (Y), niebieska (Z); linie dodatnie ciągłe, ujemne przerywane. Punkt przecięcia osi (origin) na zrzucie 1920×1080: <strong>(856, 543)</strong>.</p>
+    </article>
+    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="index.html">← Start</a><a class="pn next" href="rysowanie.html">Rysowanie →</a></nav>
+    <footer>Szafa — notatki z obsługi programu WoodSketch</footer>
+  </div>
+</body>
+</html>
