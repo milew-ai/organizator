@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szafa — cyfrowa garderoba</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="head">
+      <div>
+        <h1>👗 Szafa</h1>
+        <p class="sub">Cyfrowa garderoba — co masz, w czym chodzisz, czego brakuje.</p>
+      </div>
+      <a class="back" href="../">← Wycieczki</a>
+    </header>
+
+    <section class="stats" aria-label="Podsumowanie">
+      <div class="stat"><b id="statTotal">0</b><span>sztuk</span></div>
+      <div class="stat"><b id="statCats">0</b><span>kategorii</span></div>
+      <div class="stat"><b id="statFav">0</b><span>ulubionych</span></div>
+    </section>
+
+    <section>
+      <h2>➕ Dodaj rzecz</h2>
+      <form id="addForm" class="variant form">
+        <div class="row">
+          <label class="f grow">
+            <span>Nazwa</span>
+            <input id="fName" name="name" type="text" placeholder="np. granatowy sweter" required maxlength="80">
+          </label>
+          <label class="f">
+            <span>Kategoria</span>
+            <select id="fCat" name="cat">
+              <option>Bluzki i koszulki</option>
+              <option>Spodnie i spódnice</option>
+              <option>Sukienki</option>
+              <option>Swetry i bluzy</option>
+              <option>Kurtki i płaszcze</option>
+              <option>Obuwie</option>
+              <option>Akcesoria</option>
+              <option>Bielizna i skarpety</option>
+              <option>Inne</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <label class="f">
+            <span>Kolor</span>
+            <span class="color-ctl">
+              <input id="fColorPick" type="color" value="#3b4a6b" aria-label="Wybierz kolor">
+              <input id="fColor" name="color" type="text" value="#3b4a6b" maxlength="7" pattern="#[0-9a-fA-F]{6}" placeholder="#3b4a6b">
+            </span>
+          </label>
+          <label class="f">
+            <span>Rozmiar</span>
+            <input id="fSize" name="size" type="text" placeholder="np. M / 38" maxlength="16">
+          </label>
+          <label class="f">
+            <span>Sezon</span>
+            <select id="fSeason" name="season">
+              <option>Cały rok</option>
+              <option>Wiosna–lato</option>
+              <option>Jesień–zima</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <label class="f grow">
+            <span>Notatka</span>
+            <input id="fNote" name="note" type="text" placeholder="np. ulubiona, do prania, kupione w …" maxlength="140">
+          </label>
+          <label class="check">
+            <input id="fFav" name="fav" type="checkbox">
+            <span>⭐ Ulubione</span>
+          </label>
+          <button class="btn primary" type="submit">Dodaj</button>
+        </div>
+      </form>
+    </section>
+
+    <section>
+      <h2>🗂️ Moja szafa</h2>
+      <div class="toolbar">
+        <input id="search" type="search" placeholder="Szukaj po nazwie, kolorze, notatce…" aria-label="Szukaj">
+        <label class="check">
+          <input id="onlyFav" type="checkbox">
+          <span>⭐ tylko ulubione</span>
+        </label>
+        <span class="spacer"></span>
+        <button id="exportBtn" class="btn" type="button" title="Zapisz garderobę do pliku JSON">⬇️ Eksport</button>
+        <label class="btn file-btn" title="Wczytaj garderobę z pliku JSON">⬆️ Import
+          <input id="importFile" type="file" accept="application/json,.json">
+        </label>
+      </div>
+      <div id="chips" class="chips" role="tablist" aria-label="Filtr kategorii"></div>
+      <div id="grid" class="grid"></div>
+      <p id="empty" class="empty" hidden>Nic tu jeszcze nie ma. Dodaj pierwszą rzecz powyżej albo zaimportuj plik z garderobą.</p>
+    </section>
+
+    <footer>
+      <p>Dane zapisują się wyłącznie w tej przeglądarce (localStorage) — nic nie wychodzi na serwer. <a href="#" id="clearBtn">Wyczyść całą szafę</a></p>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
