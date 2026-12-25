@@ -3,85 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>WoodSketch — notatki z programu · Szafa</title>
-  <link rel="stylesheet" href="../programy/style.css">
-  <style>
-    .toc{background:var(--accent-soft);border:1px solid var(--line);border-radius:12px;padding:12px 16px;margin:16px 0 8px;display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.92rem}
-    .toc a{font-weight:600;text-decoration:none}
-    .toc a:hover{text-decoration:underline}
-    .doc h2.sec{margin-top:38px}
-    .doc h4{font-size:.95rem;margin:18px 0 6px}
-  </style>
+  <title>Przekierowanie — WoodSketch · Szafa</title>
+  <meta http-equiv="refresh" content="0; url=../programy/02-woodsketch.html#notatki-program">
+  <link rel="canonical" href="../programy/02-woodsketch.html#notatki-program">
+  <script>location.replace('../programy/02-woodsketch.html#notatki-program');</script>
 </head>
 <body>
-  <div class="wrap">
-    <nav class="topnav" aria-label="Nawigacja">
-      <a href="../index.html">← Szafa</a>
-      <span class="sep">/</span>
-      <a href="index.html">WoodSketch — notatki</a>
-    </nav>
-    <article class="doc">
-      <h1>WoodSketch — notatki z obsługi programu</h1>
-      <p>Wszystko o pracy w programie <strong>WoodSketch</strong> w jednym miejscu: co jest w menu i na ikonach, jak rysować oraz jak sterować programem zdalnie. Stan ustaleń: 25 grudnia 2026 r.</p>
-      <nav class="toc" aria-label="Spis treści">
-        <a href="#interfejs">🖥️ Interfejs</a>
-        <a href="#rysowanie">✏️ Rysowanie</a>
-        <a href="#automatyzacja">⚙️ Automatyzacja</a>
-      </nav>
-
-      <section>
-<h2 class="sec" id="interfejs">WoodSketch — interfejs</h2>
-<p>Stan: 25.12.2026, nowy pusty model „Untitled - WoodSketch”, okno zmaksymalizowane.</p>
-<h3>Rozdzielczość i współrzędne</h3>
-<ul class="tight"><li>Fizyczny ekran: <strong>1920×1080</strong> (skalowanie Windows 125%). Wszystkie współrzędne poniżej podano w pikselach fizycznych 1920×1080.</li><li>Pasek tytułu: y ≈ 0–18. Pasek menu: y ≈ 20–52 (kliknięcie w y ≈ 38–43).</li><li>Pasek narzędzi poziomy: y ≈ 62–100 (ikony w y ≈ 81).</li><li>Obszar widoku 3D: od x ≈ 104 do x ≈ 1608 (gdy otwarty jest prawy panel Default Tray), y od ≈ 100 do ≈ 985.</li><li>Pasek statusu: y ≈ 986–1002. Pole „Dimensions”: prawy dolny róg (x ≈ 1700–1910, y ≈ 990–1015).</li></ul>
-<h3>Pasek menu (y ≈ 38–43)</h3>
-<p>Kolejność: <strong>File · Edit · View · Camera · Draw · Tools · Window · Help</strong></p>
-<p>Przybliżone środki (x, fizyczne 1920): File ≈ 28, Edit ≈ 83, View ≈ 140, Camera ≈ 197, Draw ≈ 255, Tools ≈ 333, Window ≈ 415, Help ≈ 495. Sprawdzone kliknięcia: <strong>Draw ≈ (255, 43)</strong>, <strong>Tools ≈ (333, 43)</strong> (wcześniej testowane w skali 1536: 204 i 266).</p>
-<h4>Menu Draw</h4>
-<div class="table-scroll"><table><thead><tr><th>Pozycja</th><th>Skrót</th></tr></thead><tbody><tr><td>Line</td><td>L</td></tr><tr><td>Arc</td><td>A</td></tr><tr><td>Center Arc</td><td>—</td></tr><tr><td>3-Point Arc</td><td>—</td></tr><tr><td>Pie</td><td>—</td></tr><tr><td>Rectangle</td><td>R</td></tr><tr><td>Rotated Rectangle</td><td>—</td></tr><tr><td>Circle</td><td>C</td></tr><tr><td>Polygon</td><td>—</td></tr><tr><td>Board</td><td>W</td></tr></tbody></table></div>
-<p>Pozycje w menu Draw (skala 1536, y): Line 73, Arc 99, Center Arc 125, 3-Point Arc 151, Pie 177, Rectangle 203, Rotated Rectangle 229, Circle 255, Polygon 281, Board 310 (w 1920: ×1,25).</p>
-<h4>Menu Tools</h4>
-<div class="table-scroll"><table><thead><tr><th>Pozycja</th><th>Uwagi</th></tr></thead><tbody><tr><td>Default Tray ▸</td><td>podmenu: ☑ Show Tray, ☐ Board, ☑ Entity Info, ☐ Joinery, ☐ Sizes, ☐ Edge Profile, ☑ Templates, ☑ Materials, ☑ Tags, ☑ Outliner, ☑ Shadows, Show All Panels, Hide All Panels, Automatic</td></tr><tr><td>Cut List</td><td></td></tr><tr><td>Model Info</td><td></td></tr></tbody></table></div>
-<h4>Prawy panel — Default Tray (po włączeniu)</h4>
-<p>Sekcje (zwijane, z ikonami pomocy „?” i zamknięcia „×”):</p>
-<ul class="tight"><li><strong>Board</strong> — „Material: Pick a material ▾”</li><li><strong>Entity Info</strong> — na starcie „Nothing selected.”</li><li><strong>Templates</strong> — zwinięta</li><li><strong>Materials</strong> — „No material (default)”, przycisk „+”, tekst: „No materials yet. Click + to add one, like Red Oak or Plywood.”</li><li><strong>Tags</strong> — „Untagged”, przycisk „+”</li><li><strong>Outliner</strong> — „Model”, „No groups or components yet.”, przyciski <strong>Group</strong>, <strong>Component</strong>, <strong>Explode</strong>, checkbox ☑ <strong>Auto-group new boards</strong></li><li><strong>Shadows</strong> — zwinięta</li></ul>
-<h3>Pasek narzędzi poziomy (y ≈ 81)</h3>
-<p>Od lewej (x ≈): 30 Nowy, 72 Otwórz, 114 Zapisz (tooltip: „Save (Ctrl+S)”), | 171 Cofnij, 214 Ponów, | 269 Dopasuj widok (ikona ramki), <strong>Iso</strong> (307), <strong>Top</strong> (345), <strong>Front</strong> (394), <strong>Right</strong> (451), | 512 ikona paneli/tray.</p>
-<h3>Pasek narzędzi pionowy (lewa krawędź, dwie kolumny: x ≈ 31 i x ≈ 74)</h3>
-<p>Widoczne ikony (od góry, do dokładnego zmapowania tooltipami):</p>
-<ul class="tight"><li>rząd 1 (y≈126): strzałka <strong>Select</strong> (aktywna na starcie, highlighted), gumka/coś (druga kolumna)</li><li>rząd 2 (y≈169): ikona „wiadro/kubełek” (druga kolumna?)</li><li>rząd 3 (y≈219): linia (kropki połączone), druga kolumna: łuk</li><li>rząd 4 (y≈265): okrąg/półkole, druga kolumna: strzałka obrotu</li><li>rząd 5 (y≈310): <strong>Rectangle</strong> (ikona prostokąta, podświetla się po R), druga kolumna: ?</li><li>rząd 6 (y≈353): romb, druga kolumna: okrąg</li><li>rząd 7 (y≈399): sześciokąt, druga kolumna: <strong>Board</strong> (ikona walca/deski, podświetla się po W)</li><li>dalej: strzałki przesuwania, obrót/„fit”, lupa, sześcian, taśma miernicza, kątomierz, wymiarowanie, tekst „T”, narzędzia osi, itd.</li></ul>
-<p>Na starcie podświetlona jest <strong>Select</strong> (x≈31, y≈126). Po wciśnięciu R podświetla się ikona Rectangle (x≈73, y≈305). Po W — ikona Board (x≈73, y≈395).</p>
-<h3>Pasek statusu (na dole okna)</h3>
-<ul class="tight"><li>Rectangle (R): <strong>„Select first corner, or type [x,y,z].”</strong></li><li>Board (W): <strong>„Add a wood material first (Materials panel, +), then pick its stock in the Board panel.”</strong></li><li>Błąd wklejania: „Nothing to paste: copy something first”</li></ul>
-<h3>Widok na start</h3>
-<p>Nowy, pusty model: osie 3D — czerwona (X), zielona (Y), niebieska (Z); linie dodatnie ciągłe, ujemne przerywane. Punkt przecięcia osi (origin) na zrzucie 1920×1080: <strong>(856, 543)</strong>.</p>
-      </section>
-
-      <section>
-<h2 class="sec" id="rysowanie">WoodSketch — rysowanie</h2>
-<h3>Narzędzia i skróty (sprawdzone)</h3>
-<ul class="tight"><li><strong>Select</strong> — strzałka, domyślne narzędzie. Esc anuluje aktywną operację/narzędzie.</li><li><strong>Rectangle (R)</strong> — rysowanie prostokąta. W pasku statusu: „Select first corner, or type [x,y,z].”</li><li>Można klikać w widoku albo wpisywać współrzędne w formacie <code>[x,y,z]</code> (przecinki, nawiasy kwadratowe) i zatwierdzać Enterem.</li><li>Po wybraniu pierwszego narożnika kolejny krok to wybór przeciwległego narożnika (prawdopodobnie też można wpisać współrzędne).</li><li>Pole „Dimensions” w prawym dolnym rogu pokazuje/pozwala wpisywać wymiary.</li><li><strong>Line (L)</strong>, <strong>Arc (A)</strong>, <strong>Circle (C)</strong> — pozostałe narzędzia z menu Draw (skróty z menu).</li><li><strong>Board (W)</strong> — narzędzie tworzenia deski/płyty (osobny byt „board”).</li><li>Wymaga najpierw materiału drzewnego: komunikat „Add a wood material first (Materials panel, +), then pick its stock in the Board panel.”</li><li>W panelu Default Tray trzeba dodać materiał (Materials → „+”) i wybrać go w Board → „Pick a material”.</li></ul>
-<h3>Stan pustego modelu</h3>
-<ul class="tight"><li>Origin (0,0,0) w widoku Iso wypada w punkcie <strong>(856, 543)</strong> na zrzucie 1920×1080 (gdy otwarty tray po prawej; bez traya obszar widoku jest szerszy, środek ok. 960).</li><li>Osie: X czerwona (w prawo), Y zielona (w lewo-górę), Z niebieska (pionowo w górę).</li></ul>
-<h3>Procedura rysowania prostokąta (do dokończenia testem)</h3>
-<ol class="tight"><li>Naciśnij <code>R</code> (albo Draw → Rectangle).</li><li>Wpisz <code>[0,0,0]</code> + Enter (albo kliknij origin) — pierwszy narożnik.</li><li>Wybierz drugi narożnik, np. wpisując <code>[800,400,0]</code> lub klikając w widoku.</li><li>Ewentualnie dopasuj widok (ikona Dopasuj / Iso).</li></ol>
-<h3>Ograniczenia i uwagi</h3>
-<ul class="tight"><li>Skróty klawiszowe wysyłane zdalnie muszą używać kodów VK jak dla wielkich liter (np. <code>W</code> = 0x57); małe litery w <code>keybd_event</code> mają inne znaczenie (np. 0x77 to F8).</li><li>Wpisywanie tekstu ze znakami <code>[</code>, <code>]</code>, <code>,</code> wymaga wysyłania Unicode (SendInput KEYEVENTF_UNICODE) — zwykłe VK dla tych znaków nie działa.</li></ul>
-      </section>
-
-      <section>
-<h2 class="sec" id="automatyzacja">WoodSketch — automatyzacja (sterowanie zdalne)</h2>
-<p>Skrypty pomocnicze (poza repo, w temp): <code>ui.ps1</code> (mysz/klawiatura/zrzut), <code>type.ps1</code> (prototyp).</p>
-<h3>Okno</h3>
-<ul class="tight"><li>Proces: <code>woodsketch.exe</code>, ścieżka <code>C:\Users\andrzej\AppData\Local\WoodSketch\current\woodsketch.exe</code>.</li><li>HWND okna zmienia się między uruchomieniami — pobierać przez <code>Get-Process -Name woodsketch | Where MainWindowHandle -ne 0</code>.</li><li>Okno maksymalizować: <code>ShowWindow(hwnd, 3)</code>.</li></ul>
-<h3>Pułapki</h3>
-<ol class="tight"><li><strong>Skalowanie DPI 125%</strong> — proces PowerShell domyślnie DPI-unaware dostaje współrzędne logiczne 1536×864, a zrzuty są przeskalowane. Rozwiązanie: wywołać <code>SetProcessDPIAware()</code> na początku skryptu; wtedy ekran ma 1920×1080 i współrzędne 1:1 z klawiszami/myszą.</li><li><strong>Fokus</strong> — aplikacja Orca (czat) przechwytuje pierwszy plan, gdy użytkownik w niej pisze albo gdy uruchamiany jest nowy proces. Przed każdą akcją aktywować okno WoodSketch (<code>ShowWindow</code> + <code>SetForegroundWindow</code>) w <strong>tym samym procesie</strong>, który wykonuje klik/typ.</li><li><strong>Klawiatura</strong> — <code>keybd_event</code> z kodem znaku: dla liter używać wielkich kodów VK (<code>W</code> 0x57, <code>R</code> 0x52). Do tekstu z dowolnymi znakami (<code>[0,0,0]</code>) używać <code>SendInput</code> z <code>KEYEVENTF_UNICODE</code> (4) i <code>KEYEVENTF_KEYUP</code> (2).</li><li><strong>Menu</strong> — menu otwiera się kliknięciem; jeśli akcja jest w osobnym wywołaniu procesu, ponowna aktywacja okna zamyka menu. Klikać pozycję menu w tym samym przebiegu lub używać skrótów.</li><li><strong>Kopiowanie/wklejanie</strong> — <code>Set-Clipboard</code> + Ctrl+V w osobnym procesie nie zadziałało (WoodSketch: „Nothing to paste”). Używać Unicode SendInput.</li></ol>
-<h3>Zweryfikowane akcje</h3>
-<ul class="tight"><li>Nacisk <code>R</code> → aktywuje Rectangle; status: „Select first corner, or type [x,y,z].”</li><li>Nacisk <code>W</code> → aktywuje Board; status: „Add a wood material first (Materials panel, +), then pick its stock in the Board panel.”</li><li>Nacisk Esc → anuluje narzędzie.</li><li>Klik myszy w obszarze widoku z aktywnym narzędziem Board utworzył kropkę podglądu (punkt wstawienia) w miejscu kursora.</li></ul>
-      </section>
-    </article>
-    <nav class="pagenav" aria-label="Nawigacja"><a class="pn prev" href="../index.html">← Szafa</a><a class="pn next" href="../programy/">Programy do szafy →</a></nav>
-    <footer>Szafa — notatki z obsługi programu WoodSketch</footer>
-  </div>
+  <p>Te notatki są teraz częścią strony <a href="../programy/02-woodsketch.html#notatki-program">WoodSketch — program i notatki z obsługi</a>.</p>
 </body>
 </html>

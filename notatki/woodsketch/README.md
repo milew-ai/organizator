@@ -10,3 +10,5 @@ Notatki robocze: co jest w menu, co robią ikony i jak rysować w programie Wood
 - [`automatyzacja.md`](automatyzacja.md) — jak sterować programem zdalnie (DPI, fokus, mysz/klawiatura, SendInput)
 
 Zasada: każda nowa obserwacja (menu, ikona, skrót, działanie narzędzia) trafia od razu do odpowiedniego pliku.
+
+Na stronie Szafa notatki są wkomponowane w rozdział WoodSketch: `szafa/programy/02-woodsketch.html#notatki-program` (stare adresy `szafa/woodsketch/...` przekierowują tam).
