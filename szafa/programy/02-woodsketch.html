@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WoodSketch jako program instalowany · Szafa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja">
+      <a href="../index.html">← Szafa</a>
+      <span class="sep">/</span>
+      <a href="index.html">Programy do szafy</a>
+    </nav>
+<article class="doc">
+<h1 id="woodsketch-jako-program-instalowany">WoodSketch jako program instalowany</h1>
+<p><a href="index.html">Start</a> · <a href="01-porownanie.html">Porównanie</a> · <a href="06-proba-szafy.html">Próba liczbowa</a></p>
+<p><strong>Najlepszy kandydat do pracy lokalnej w jednym darmowym programie.</strong> Przydaje się szczególnie wtedy, gdy chcesz zachować własny model, wielokrotnie poprawiać geometrię i drukować karty poszczególnych płyt. Poniższe kroki wynikają z dokumentacji. Nie przeprowadziłem lokalnej instalacji.</p>
+<p><a href="https://woodsketch.net/" target="_blank" rel="noopener">Pobieranie</a> · <a href="https://github.com/FMastro/woodsketch/releases" target="_blank" rel="noopener">Wydania i instalatory</a> · <a href="https://woodsketch.net/help/first-project.html" target="_blank" rel="noopener">Instrukcja pierwszego projektu</a> · <a href="https://woodsketch.net/help/reference/templates.html" target="_blank" rel="noopener">Szablony</a></p>
+<h2 id="co-dostajesz">Co dostajesz</h2>
+<ul class="tight">
+<li>Program na Windows, macOS i Linux, bez konta i abonamentu. Kod jest dostępny na licencji MIT lub Apache 2.0.</li>
+<li>Szablon <code>Cabinet</code> buduje boki, górę, dno, plecy i półki. Do otworów można dodać drzwi nakładane lub wpuszczane oraz szuflady. Osobne szablony obejmują m.in. drzwi i szufladę.</li>
+<li>Dobór połączenia wpływa na geometrię. Przykładowo półka wchodząca w rowek może być dłuższa od prześwitu między bokami.</li>
+<li>Z modelu powstają zestawienie części, plan cięć przelotowych dla płyt, lista zakupów i dokumentacja części. Można określić format surowca, kierunek włókien i rzaz.</li>
+<li>Plik <code>.woodsketch</code> zachowuje projekt. CSV przyda się do zestawienia wymiarów i porównania kolejnych wersji w Git.</li>
+</ul>
+<h2 id="pierwsza-próba-po-instalacji">Pierwsza próba po instalacji</h2>
+<ol class="tight">
+<li>Pobierz wydanie dla swojego systemu i zanotuj wersję. Otwórz <code>Templates</code> i wybierz <code>Cabinet</code>. Wpisuj wymiary z przyrostkiem <code>mm</code>, np. <code>1200mm</code>. Instrukcja często posługuje się calami.</li>
+<li>Zacznij od korpusu o szerokości 1200 mm i bokach 18 mm. Do testu wybierz połączenie na styk (<code>Butt joints</code>). Sprawdź, czy obie płyty poziome są pomiędzy pełnymi bokami. W razie innej konstrukcji zmodyfikuj model albo utwórz cztery osobne elementy.</li>
+<li>Nadaj częściom czytelne nazwy w <code>Entity Info</code>. Zwróć uwagę na lewe i prawe elementy z różnymi otworami. Rozróżnij je nawet przy tych samych wymiarach.</li>
+<li>Przypisz surowiec płytowy. Oddziel płytę korpusu, dekor frontów i cienkie plecy. Sprawdź, czy program rozpoznał rzeczywistą grubość każdej grupy. Jeśli potrzebnej grubości brakuje w katalogu, nie zastępuj jej bez przeliczenia podobną grubością calową.</li>
+<li>Otwórz <code>Cut List → Parts</code>. Przy opisanym układzie szerokość góry powinna wynosić <code>1200 − 2 × 18 = 1164 mm</code>. Zmień szerokość korpusu w <code>Sizes</code> na 1300 mm. Oczekuj 1264 mm. Sprawdź ponownie ręczne poprawki, jeśli przebudowujesz element z szablonu.</li>
+<li>W <code>Stock &amp; kerf</code> wpisz rzeczywiste wielkości arkuszy i rzaz. W <code>Cutting diagrams</code> skontroluj, czy długi bok leży wzdłuż usłojenia i czy program wykorzystuje właściwy rodzaj materiału.</li>
+<li>Wyeksportuj części do CSV. Do wydruku służą <code>Cut List → Print cut sheet</code> oraz <code>File → Print Build Sheets</code>. Zapisz model i otwórz go ponownie przed rozrysowaniem całej szafy.</li>
+</ol>
+<h2 id="co-zweryfikować-przy-płycie-laminowanej">Co zweryfikować przy płycie laminowanej</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Pytanie</th><th>Postępowanie</th></tr></thead>
+<tbody>
+<tr><td>Czy lista podaje obrzeże osobno dla każdej krawędzi i odejmuje jego grubość?</td><td>W sprawdzonych materiałach nie znalazłem jednoznacznego potwierdzenia. Dopisz krawędzie w <a href="07-szablon.html">karcie projektu</a> i uzgodnij wymiar z usługodawcą.</td></tr>
+<tr><td>Czy da się zarezerwować margines na wyrównanie krawędzi arkusza?</td><td>Jeśli brak osobnej opcji, można do szacowania podać format użytkowy po obcięciu obu brzegów. Zapisz tę decyzję, aby drugi raz nie odjąć marginesu.</td></tr>
+<tr><td>Czy szablon obejmuje cały system drzwi przesuwnych i drążki?</td><td>Dokumentacja opisuje m.in. drzwi na zawiasach. Dla prowadnic i drążków zostaw osobne pozycje w zestawieniu okuć.</td></tr>
+<tr><td>Czy otwory odpowiadają kupionym zawiasom?</td><td>Przed zleceniem wiercenia porównaj kartę części z rysunkiem konkretnego okucia.</td></tr>
+</tbody></table></div>
+<p><strong>Kiedy zmienić narzędzie?</strong> Gdy więcej czasu zajmuje ręczne opisywanie oklein niż samo projektowanie, sprawdź <a href="04-projektowanie-online.html">Tulzoo i Carcassist</a>. Gdy swoboda szkicowania nietypowej bryły jest ważniejsza, rozważ <a href="03-programy-instalowane.html">FreeCAD</a>.</p>
+    </article>
+    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="01-porownanie.html">← Porównanie</a><a class="pn next" href="03-programy-instalowane.html">Programy instalowane →</a></nav>
+    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 25 grudnia 2026 r.</footer>
+  </div>
+</body>
+</html>

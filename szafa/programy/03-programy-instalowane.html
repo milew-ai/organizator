@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pozostałe programy instalowane · Szafa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja">
+      <a href="../index.html">← Szafa</a>
+      <span class="sep">/</span>
+      <a href="index.html">Programy do szafy</a>
+    </nav>
+<article class="doc">
+<h1 id="pozostałe-programy-instalowane">Pozostałe programy instalowane</h1>
+<p><a href="index.html">Start</a> · <a href="02-woodsketch.html">WoodSketch</a> · <a href="05-rozkroj.html">Optymalizatory</a> · <a href="08-zrodla.html">Źródła</a></p>
+<p>Najpierw zdecyduj, czy wolisz projektować każdą płytę, czy wybierać typ korpusu i wpisywać parametry. Przy skosach i nietypowych wycięciach opłaca się swoboda modelowania. Przy standardowej szafie kreator pozwala szybciej dojść do zestawienia.</p>
+<h2 id="freecad-z-dodatkiem-woodworking">FreeCAD z dodatkiem Woodworking</h2>
+<p><strong>Dla osoby, która chce zbudować własny model parametryczny i rozwijać go w kolejnych projektach.</strong> Bezpłatny FreeCAD jest dostępny na Windows, macOS i Linux. Woodworking jest osobnym dodatkiem z otwartym kodem. Autor udostępnia też zestaw dla Linuksa ze sprawdzoną wersją silnika. Przed aktualizacją zapisz wersje obu składników i zachowaj działający model.</p>
+<ol class="tight">
+<li>Skorzystaj z <code>magicStart</code> lub otwórz przykład <code>Merged_002</code> z <a href="https://github.com/dprojects/Woodworking/blob/master/Examples/Parametric/README.md" target="_blank" rel="noopener">katalogu modeli parametrycznych</a>.</li>
+<li>Ustal szerokość, wysokość, głębokość i grubość materiału jako wspólne parametry. Każda rzeczywista płyta powinna dać się zidentyfikować w modelu.</li>
+<li>Narzędzia <code>magicDowels</code> i <code>magicDriller</code> pomagają w rozmieszczeniu łączników i wierceń. Przy skosach zachowaj także zwymiarowany rysunek obrysu.</li>
+<li>Uruchom <code>getDimensions</code> i sprawdź liczbę części. Narzędzie <code>sheet2export</code> obsługuje m.in. CSV, JSON i Markdown. Tabelę Markdown można wprost przeglądać w repozytorium.</li>
+<li>Do prostokątnych płyt wybierz <a href="05-rozkroj.html">optymalizator</a>. Na Windows rozważyłbym MaxCut, na Linuksie Freecut. Najpierw przenieś dwie różne formatki i sprawdź kolumny. Nie testowałem bezpośredniej wymiany plików między tymi programami.</li>
+</ol>
+<p><strong>Ograniczenie</strong> dotyczy przede wszystkim nakładu pracy. Wymiary będą zmieniać się poprawnie tylko tam, gdzie model zawiera odpowiednie zależności. Prostokąt opisujący skośną część wystarcza do wycięcia półfabrykatu. Sam skos wymaga osobnego rysunku lub obróbki.</p>
+<p><a href="https://www.freecad.org/download/" target="_blank" rel="noopener">FreeCAD</a> · <a href="https://github.com/dprojects/Woodworking" target="_blank" rel="noopener">Woodworking i instalacja</a></p>
+<h2 id="sketchup-z-opencutlist">SketchUp z OpenCutList</h2>
+<p><strong>Dobry wybór przy posiadanej wersji komputerowej SketchUp obsługującej rozszerzenia.</strong> Każdą formatkę modeluj jako komponent. Przypisz materiał płytowy, sprawdź orientację osi i widoczność elementów. Lista części zależy od zaznaczenia i widoczności. Po zmianie sceny lub modelu wygeneruj ją ponownie.</p>
+<p>OpenCutList potrafi generować zestawienia, diagramy rozkroju, etykiety, koszt i masę. Oferuje eksport listy do CSV. Ułatwia przygotowanie powtarzalnych elementów i śledzenie numerów części.</p>
+<p><strong>Koszt wejścia</strong> zależy od SketchUp. Bezpłatna edycja webowa i wersja na iPada nie uruchamiają OpenCutList. Przy zakupie od zera potrzebny jest odpowiedni wariant komputerowy, np. Pro. Dlatego nie zaliczam tego zestawu do stałych rozwiązań za 0 zł dla nowego użytkownika.</p>
+<p><a href="https://docs.opencutlist.org/getting-started/installing" target="_blank" rel="noopener">Zgodność wtyczki</a> · <a href="https://docs.opencutlist.org/features/parts" target="_blank" rel="noopener">Działanie listy</a> · <a href="https://help.sketchup.com/en/admin/sketchup-free" target="_blank" rel="noopener">SketchUp Free</a></p>
+<h2 id="meblarz-3d">Meblarz 3D</h2>
+<p>Polski program z parametrycznym projektowaniem i bibliotekami mebli. W zależności od edycji oferuje raporty i przekazywanie danych do dalszej obróbki. Wersja bezpłatna nie ma limitu czasu, ale nie pozwala zapisywać ani drukować rysunków. Raporty i eksport do rozkroju obejmują najwyżej <strong>10 sztuk</strong>.</p>
+<p>W szafie testowej występuje 10 wierszy i 15 części. Sama liczba wierszy może więc mylnie sugerować, że cały mebel zmieści się w limicie. Przed kupnem sprawdź, czy konkretna edycja obsługuje potrzebny raport oraz integrację z wybranym programem rozkroju.</p>
+<p><a href="https://meblarz3d.eu/" target="_blank" rel="noopener">Wersje</a> · <a href="https://meblarz3d.eu/pomoc/" target="_blank" rel="noopener">Ograniczenia</a></p>
+<h2 id="pro100-i-nowy-rozkrój">PRO100 i Nowy Rozkrój</h2>
+<p>PRO100 służy do projektowania mebli i wnętrz. Współpracujący z nim Nowy Rozkrój ma regulację rzazu, wyrównanie brzegów arkusza, cięcie pasami, obsługę oklein, magazyn odpadów i etykiety. To przydatny zestaw dla warsztatu, który wielokrotnie wykorzystuje te same materiały.</p>
+<p><strong>Ważne ostrzeżenie producenta.</strong> W PRO100 7 DEMO wyłączone są m.in. zapis, raporty, wydruk i eksport. Nowy Rozkrój DEMO celowo nieznacznie zmienia wymiary przed rozmieszczeniem części. Tego wyniku nie należy przekazywać na piłę. Pełny zestaw jest komercyjny.</p>
+<p><a href="https://www.ecru.pl/pl/nowy-rozkroj" target="_blank" rel="noopener">Opis rozkroju</a> · <a href="https://www.ecru.pl/pl/dnd2/cty/wersje-demo" target="_blank" rel="noopener">Warunki obu wersji demonstracyjnych</a></p>
+<h2 id="polyboard-i-opticut">PolyBoard i OptiCut</h2>
+<p>Rozwiązanie dla Windows. PolyBoard pozwala przygotować konstrukcję szafy i obejrzeć ją w 3D, a OptiCut odpowiada za optymalizację cięcia. Wersja demonstracyjna PolyBoard nie pozwala wydrukować ani wyeksportować list cięcia, planów i plików CNC. W wynikach demonstracyjnego OptiCut brakuje części danych produkcyjnych.</p>
+<p>Warto sprawdzić, jeśli planujesz częstsze projektowanie i rozważasz licencję komercyjną. Do pojedynczej szafy przy założeniu 0 zł wybrałbym program z dostępnym eksportem.</p>
+<p><a href="https://wooddesigner.org/help-centre/difference-free-paid-versions-software/" target="_blank" rel="noopener">Ograniczenia wersji</a> · <a href="https://wooddesigner.org/help-centre/software-system-requirements/" target="_blank" rel="noopener">Wymagania</a></p>
+<h2 id="sevroll-compositor">Sevroll Compositor</h2>
+<p>Darmowe narzędzie do projektowania fasad w systemach Sevroll. Pomaga dobrać profile i wypełnienia drzwi przesuwnych, składanych lub rozwieranych, wizualizować warianty i przygotować zamówienie komponentów.</p>
+<p>Wykorzystaj je po ustaleniu wymiaru otworu i przed zatwierdzeniem głębokości półek. Ustal miejsce zajmowane przez tory, położenie zakładek i dostęp do szuflad po przesunięciu skrzydła. Rozkrój płyt korpusu przygotuj w głównym programie. Dla innego producenta używaj jego rysunków i reguł wymiarowania.</p>
+<p><a href="https://sevroll.com/pl/baza-wiedzy/programy/" target="_blank" rel="noopener">Strona producenta i pobieranie Compositor</a></p>
+    </article>
+    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="02-woodsketch.html">← WoodSketch</a><a class="pn next" href="04-projektowanie-online.html">Online →</a></nav>
+    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 25 grudnia 2026 r.</footer>
+  </div>
+</body>
+</html>

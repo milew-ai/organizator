@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projektowanie w przeglądarce · Szafa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja">
+      <a href="../index.html">← Szafa</a>
+      <span class="sep">/</span>
+      <a href="index.html">Programy do szafy</a>
+    </nav>
+<article class="doc">
+<h1 id="projektowanie-w-przeglądarce">Projektowanie w przeglądarce</h1>
+<p><a href="index.html">Start</a> · <a href="06-proba-szafy.html">Próba szafy</a> · <a href="08-zrodla.html">Źródła</a></p>
+<p>W Tulzoo i Carcassist wykonałem opisane niżej próby na wbudowanych przykładach. Oba interfejsy udostępniły pobieranie plików bez rejestracji. Obserwacja pobrania nie potwierdza jeszcze poprawności każdej kolumny w pliku ani zgodności z importem w hurtowni. e-meble i GoEstima oceniłem z dokumentacji.</p>
+<h2 id="tulzoo-cabinet-designer">Tulzoo Cabinet Designer</h2>
+<p><a href="https://tulzoo.com/cabinet-designer/" target="_blank" rel="noopener">Otwórz edytor</a> · <a href="https://tulzoo.com/furniture-design/" target="_blank" rel="noopener">Opis bezpłatnych funkcji</a></p>
+<p><strong>Mój wybór dla początkującego.</strong> Projektant uruchomił się z gotową szafą. Można zmieniać układ półek, dodać drążek i szuflady, obejrzeć wnętrze bez frontów i przejść do listy płyt bez tworzenia własnych reguł wymiarowych.</p>
+<h3 id="jak-odtworzyć-próbę">Jak odtworzyć próbę</h3>
+<div class="table-scroll"><table>
+<thead><tr><th>Miejsce w interfejsie</th><th>Co zrobić i co sprawdzić</th></tr></thead>
+<tbody>
+<tr><td><code>Wardrobe → Size</code></td><td>Odczytaj szerokość, wysokość i głębokość. W mojej próbie startowej było to 1200 × 2400 × 600 mm.</td></tr>
+<tr><td><code>Size → More settings → Construction</code></td><td>Sprawdź sposób osadzenia góry, cokół i plecy. Widziałem opcję HDF nakładanego oraz brak pleców.</td></tr>
+<tr><td><code>Boards and edges → Carcass board</code></td><td>Zmień grubość korpusu z 16 na 18 mm. Grubość frontów jest niezależna.</td></tr>
+<tr><td><code>Inside</code> oraz <code>Doors</code></td><td>Ustal przegrody, drążek, półki i skrzydła. Przy własnym układzie sprawdź dostęp do szuflad po otwarciu drzwi.</td></tr>
+<tr><td><code>Show the bottom panel → Parts</code></td><td>Porównaj wymiary, ilości i symbole obrzeży. Przy zmianie grubości długość dna spadła z 1168 do 1164 mm.</td></tr>
+<tr><td><code>Cutting layout</code></td><td>Obejrzyj rozkład według dekoru. W próbie były dwa arkusze białe, jeden na fronty i jeden HDF.</td></tr>
+<tr><td><code>File → Export → CSV — Parts list</code></td><td>Pobierz listę do arkusza. W menu jest też osobna mapa wierceń, której nie używałem w tej próbie.</td></tr>
+<tr><td><code>Download PDF</code> i <code>File → Download file (.json)</code></td><td>PDF służy do przeglądu, a JSON pozwala zachować edytowalną kopię. Automatyczny zapis w przeglądarce powiązany jest z jej profilem.</td></tr>
+</tbody></table></div>
+<p><strong>Wynik próby.</strong> Zmiana grubości korpusu wpłynęła również na przegrodę i sześć półek. Przeglądarka zarejestrowała pobrania CSV i PDF bez okna płatności. <a href="06-proba-szafy.html">Pełna tabela i kontrola obliczeń</a> pozwalają odtworzyć wynik.</p>
+<p><strong>Granice zastosowania.</strong> Dla wpuszczanych pleców, niestandardowego rowka lub konkretnych prowadnic sprawdź wymiary na osobnym przekroju. Nie zakładaj też, że symbole obrzeży przesądzają, czy podano wymiar przed oklejeniem, czy po nim. Sprawdź konwencję na jednej części. Widoczna w narzędziu wycena zależy od wprowadzonych stawek.</p>
+<h2 id="carcassist">Carcassist</h2>
+<p><a href="https://carcassist.com/app" target="_blank" rel="noopener">Otwórz planer</a> · <a href="https://carcassist.com/en/features" target="_blank" rel="noopener">Funkcje</a> · <a href="https://carcassist.com/wiki/en/12-cut-list.html" target="_blank" rel="noopener">Instrukcja rozkroju</a></p>
+<p><strong>Wybrałbym go, gdy liczą się wiercenia i konstrukcja pleców.</strong> Program ma warianty połączeń, podziały pionowe i poziome, drzwi i szuflady, otwory pod podpórki i System 32. Osobno ustawia się materiał, oklejanie oraz plecy w rowku lub nakładane. Dostępne są listy części i okuć, dokumentacja DXF i model STEP. Projekt można zachować jako JSON.</p>
+<p>Rozkrój pozwala wybierać między układem oszczędzającym materiał a cięciem pasami. Dla wybranych frontów można zachować ciągłość dekoru. To przydatne, gdy wzór ma przechodzić z jednej szuflady na drugą. Sama blokada obracania części zachowuje jedynie kierunek.</p>
+<h3 id="próba-z-obrzeżem-o-grubości-1-mm">Próba z obrzeżem o grubości 1 mm</h3>
+<p>W domyślnym korpusie 600 × 720 × 560 mm z płyty 19 mm sprawdziłem opcję <code>Material &amp; Kanten → Kante vom Zuschnitt abziehen</code>. Oznacza ona pomniejszenie wymiaru cięcia o okleinę. W próbie obrzeże opisano na przedniej krawędzi. Włączyłem odliczenie i porównałem <code>Teileliste</code> z <code>Schnittliste</code>.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Element</th><th style="text-align:right">Lista przed włączeniem</th><th style="text-align:right">Lista po włączeniu</th><th style="text-align:right">Etykieta na rozkroju po włączeniu</th></tr></thead>
+<tbody>
+<tr><td>Bok</td><td style="text-align:right">720 × 560</td><td style="text-align:right">720 × 559</td><td style="text-align:right">720 × 560</td></tr>
+<tr><td>Góra</td><td style="text-align:right">562 × 560</td><td style="text-align:right">562 × 559</td><td style="text-align:right">562 × 560</td></tr>
+<tr><td>Dno</td><td style="text-align:right">562 × 537</td><td style="text-align:right">562 × 536</td><td style="text-align:right">562 × 537</td></tr>
+<tr><td>Półka</td><td style="text-align:right">560 × 532</td><td style="text-align:right">560 × 531</td><td style="text-align:right">560 × 532</td></tr>
+</tbody></table></div>
+<p>Wszystkie wartości są w mm. Po powrocie do tabeli nadal widniały wymiary pomniejszone. W planie widziałem też rzaz 3 mm oraz wyrównanie po 10 mm z każdej strony. Pobranie listy CSV rozpoczęło się bez logowania.</p>
+<p><strong>Wniosek praktyczny.</strong> Te dwa widoki w próbie prezentowały różne wartości. Nie ustaliłem, czy różnica dotyczy tylko etykiet, czy również geometrii cięć i wszystkich eksportów. Przed produkcją porównaj ten sam element w pliku CSV, na planie i na rysunku części. Jeśli firma przyjmuje wymiar gotowy i sama odejmuje obrzeże, nie pomniejszaj go wcześniej. Gdy potrzebujesz wymiarów surowych, potwierdź jedną sztukę i dopiero z zatwierdzonej listy wygeneruj plan.</p>
+<h2 id="e-meble">e-meble</h2>
+<p><a href="https://www.e-meble.com/" target="_blank" rel="noopener">Projektant i FAQ</a></p>
+<p>Polski kreator oferuje szablony szaf, podziały wnętrza, ukrywanie frontów i różne materiały. Po zmianie rozmiaru przelicza formatki. Optymalizacja uwzględnia rzaz oraz usłojenie, a zestawienie obejmuje długość okleiny. Producent opisuje wybór kolumn CSV i dodatkowy DXF dla części nieregularnych.</p>
+<p><strong>Kiedy warto zapłacić?</strong> Gdy zależy Ci na polskim interfejsie, a hurtownia przyjmie wygenerowany CSV. Modelowanie nie wymaga konta. Eksport listy cięcia rozliczany jest kredytami w złotych. Producent podaje cenę pakietu w oknie eksportu i dopuszcza ponowny eksport tego samego projektu w ciągu 24 godzin bez następnego kredytu. Nie znalazłem publicznej, stałej ceny pojedynczego eksportu.</p>
+<h2 id="goestima">GoEstima</h2>
+<p><a href="https://goestima.pl/program-do-wyceny-mebli-funkcjonalnosci" target="_blank" rel="noopener">Zakres narzędzi</a> · <a href="https://goestima.pl/premium" target="_blank" rel="noopener">Plany</a></p>
+<p>Polskie narzędzie łączy projekty 2D i 3D z wycenami, rozkrojem i dokumentacją nawiertów. Producent opisuje eksport list w kilku układach CSV, m.in. dla CutList Optimizer i programów stosowanych w hurtowniach. Takie połączenie przydaje się przy większej liczbie wycen.</p>
+<p>Plan FREE jest bezterminowy i nie wymaga karty. Publiczny opis podaje limity startowe dla projektowania, rozkroju i nawiertów bez jednoznacznego określenia dostępnej liczby operacji każdego typu. Przed rozrysowaniem całej szafy sprawdź w bezpłatnej wersji zapis, poprawkę projektu, ponowne przeliczenie i eksport w wymaganym formacie. Nie zaliczam pełnego eksportu produkcyjnego do potwierdzonych bezpłatnych funkcji.</p>
+    </article>
+    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="03-programy-instalowane.html">← Programy instalowane</a><a class="pn next" href="05-rozkroj.html">Rozkrój →</a></nav>
+    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 25 grudnia 2026 r.</footer>
+  </div>
+</body>
+</html>
