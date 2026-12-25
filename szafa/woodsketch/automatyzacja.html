@@ -3,28 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>WoodSketch — automatyzacja (sterowanie zdalne) · Szafa</title>
-  <link rel="stylesheet" href="../programy/style.css">
+  <title>Przekierowanie — WoodSketch · Szafa</title>
+  <meta http-equiv="refresh" content="0; url=index.html#automatyzacja">
+  <link rel="canonical" href="index.html#automatyzacja">
+  <script>location.replace('index.html#automatyzacja');</script>
 </head>
 <body>
-  <div class="wrap">
-    <nav class="topnav" aria-label="Nawigacja">
-      <a href="../index.html">← Szafa</a>
-      <span class="sep">/</span>
-      <a href="index.html">Notatki z WoodSketch</a>
-    </nav>
-    <article class="doc">
-<h1>WoodSketch — automatyzacja (sterowanie zdalne)</h1>
-<p>Skrypty pomocnicze (poza repo, w temp): <code>ui.ps1</code> (mysz/klawiatura/zrzut), <code>type.ps1</code> (prototyp).</p>
-<h2>Okno</h2>
-<ul class="tight"><li>Proces: <code>woodsketch.exe</code>, ścieżka <code>C:\Users\andrzej\AppData\Local\WoodSketch\current\woodsketch.exe</code>.</li><li>HWND okna zmienia się między uruchomieniami — pobierać przez <code>Get-Process -Name woodsketch | Where MainWindowHandle -ne 0</code>.</li><li>Okno maksymalizować: <code>ShowWindow(hwnd, 3)</code>.</li></ul>
-<h2>Pułapki</h2>
-<ol class="tight"><li><strong>Skalowanie DPI 125%</strong> — proces PowerShell domyślnie DPI-unaware dostaje współrzędne logiczne 1536×864, a zrzuty są przeskalowane. Rozwiązanie: wywołać <code>SetProcessDPIAware()</code> na początku skryptu; wtedy ekran ma 1920×1080 i współrzędne 1:1 z klawiszami/myszą.</li><li><strong>Fokus</strong> — aplikacja Orca (czat) przechwytuje pierwszy plan, gdy użytkownik w niej pisze albo gdy uruchamiany jest nowy proces. Przed każdą akcją aktywować okno WoodSketch (<code>ShowWindow</code> + <code>SetForegroundWindow</code>) w <strong>tym samym procesie</strong>, który wykonuje klik/typ.</li><li><strong>Klawiatura</strong> — <code>keybd_event</code> z kodem znaku: dla liter używać wielkich kodów VK (<code>W</code> 0x57, <code>R</code> 0x52). Do tekstu z dowolnymi znakami (<code>[0,0,0]</code>) używać <code>SendInput</code> z <code>KEYEVENTF_UNICODE</code> (4) i <code>KEYEVENTF_KEYUP</code> (2).</li><li><strong>Menu</strong> — menu otwiera się kliknięciem; jeśli akcja jest w osobnym wywołaniu procesu, ponowna aktywacja okna zamyka menu. Klikać pozycję menu w tym samym przebiegu lub używać skrótów.</li><li><strong>Kopiowanie/wklejanie</strong> — <code>Set-Clipboard</code> + Ctrl+V w osobnym procesie nie zadziałało (WoodSketch: „Nothing to paste”). Używać Unicode SendInput.</li></ol>
-<h2>Zweryfikowane akcje</h2>
-<ul class="tight"><li>Nacisk <code>R</code> → aktywuje Rectangle; status: „Select first corner, or type [x,y,z].”</li><li>Nacisk <code>W</code> → aktywuje Board; status: „Add a wood material first (Materials panel, +), then pick its stock in the Board panel.”</li><li>Nacisk Esc → anuluje narzędzie.</li><li>Klik myszy w obszarze widoku z aktywnym narzędziem Board utworzył kropkę podglądu (punkt wstawienia) w miejscu kursora.</li></ul>
-    </article>
-    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="rysowanie.html">← Rysowanie</a><a class="pn next" href="../index.html">Wróć do Szafy →</a></nav>
-    <footer>Szafa — notatki z obsługi programu WoodSketch</footer>
-  </div>
+  <p>Ta sekcja jest teraz częścią jednej strony: <a href="index.html#automatyzacja">WoodSketch — notatki</a>.</p>
 </body>
 </html>
