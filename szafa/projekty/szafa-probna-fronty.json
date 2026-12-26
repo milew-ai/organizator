@@ -335,12 +335,20 @@
       ]
     },
     {
-      "name": "Fronty",
+      "name": "Front lewy",
       "parts": [
-        "F1 Drzwi lewe",
+        "F1 Drzwi lewe"
+      ],
+      "moves": true,
+      "tag": "Fronty"
+    },
+    {
+      "name": "Front prawy",
+      "parts": [
         "F2 Drzwi prawe"
       ],
-      "moves": true
+      "moves": true,
+      "tag": "Fronty"
     }
   ],
   "joints": [
@@ -423,6 +431,11 @@
         "diameter": 8,
         "depth": 15
       }
+    }
+  ],
+  "tags": [
+    {
+      "name": "Fronty"
     }
   ]
 }

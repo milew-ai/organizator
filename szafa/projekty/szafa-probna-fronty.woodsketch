@@ -61,7 +61,26 @@
             -0.7086614173228347,
             3.188976377952756
           ],
-          "tag": null,
+          "tag": 0,
+          "material": null
+        },
+        {
+          "definition": 17,
+          "transform": [
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            0.0,
+            0.0,
+            0.0,
+            1.0,
+            23.661417322834648,
+            -0.7086614173228347,
+            3.188976377952756
+          ],
+          "tag": 0,
           "material": null
         }
       ]
@@ -33747,7 +33766,7 @@
         }
       },
       {
-        "name": "Fronty",
+        "name": "Front lewy",
         "kind": "Group",
         "container": {
           "model": {
@@ -33775,7 +33794,28 @@
               ],
               "tag": null,
               "material": 2
-            },
+            }
+          ]
+        },
+        "part": {
+          "grain": null,
+          "cut": "Unknown",
+          "glue_up": "Auto",
+          "edge_joint": "Glue"
+        },
+        "moves": true
+      },
+      {
+        "name": "Front prawy",
+        "kind": "Group",
+        "container": {
+          "model": {
+            "vertices": [],
+            "edges": [],
+            "faces": [],
+            "guides": []
+          },
+          "instances": [
             {
               "definition": 14,
               "transform": [
@@ -33788,7 +33828,7 @@
                 0.0,
                 1.0,
                 0.0,
-                23.62204724409449,
+                0.0,
                 0.0,
                 0.0
               ],
@@ -33806,7 +33846,12 @@
         "moves": true
       }
     ],
-    "tags": [],
+    "tags": [
+      {
+        "name": "Fronty",
+        "visible": true
+      }
+    ],
     "materials": [
       {
         "name": "Biała płyta 18 mm",
@@ -39406,7 +39451,7 @@
         0.0
       ]
     },
-    "next_group": 17,
+    "next_group": 18,
     "next_component": 0
   }
 }

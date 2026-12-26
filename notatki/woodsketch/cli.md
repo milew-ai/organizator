@@ -73,6 +73,22 @@ Przepis korpusu ma 13 płyt: 2 boki, przegroda, dno, góra, cokół, 6 półek (
 
 **Uwaga o formacie płyty:** 2800 × 2070 mm to typowy arkusz płyty meblowej w Polsce; 2400 mm to wysokość szafy, a nie format płyty. Dwa fronty 2318 × 598 mm mieszczą się na jednym arkuszu (2 pasy po 598 mm + rzaz = 1199 mm).
 
+Wersja z drzwiami otwartymi na 90°:
+
+- przepis: `szafa/projekty/szafa-probna-otwarte.json`
+- model: `szafa/projekty/szafa-probna-otwarte.woodsketch`
+- rendery: `szafa/projekty/szafa-probna-otwarte-iso.png`, `szafa/projekty/szafa-probna-otwarte-front.png`
+
+Oba fronty są obrócone o 90° na zewnątrz wokół pionowych osi zawiasów (x = 0 i x = 1200 mm, y = 0): F1 ma `at: [-18, -599, 81]`, F2 `at: [1200, -599, 81]`, oba `size: [2318, 598, 18]`, `length: "z"`, `width: "y"`. Wymiary cięcia i `summary` materiałów się nie zmieniają — zmienia się tylko położenie frontów; gabaryt rysunku rośnie do 1236 × 1199 × 2400 mm. Walidacja i `movement`: bez błędów.
+
+## Fronty, tagi i „otwieranie” drzwi w programie
+
+- **Brak animacji otwierania drzwi:** WoodSketch 0.2.21 nie ma wbudowanego otwierania skrzydeł ani symulacji zawiasów. `moves: true` w grupie oznacza tylko „przedmiot ruchomy” (drawer/door) i wyłącza jego części z kontroli pracy drewna; nie tworzy osi obrotu ani animacji.
+- **Tag do ukrywania frontów:** w przepisie można dodać `"tags": [{ "name": "Fronty" }]` i na grupach `"tag": "Fronty"`, a każdy front dać jako osobną grupę (`Front lewy` z `F1 Drzwi lewe`, `Front prawy` z `F2 Drzwi prawe`, oba `moves: true`). W aplikacji panel **Tags** pozwala jednym kliknięciem ukryć/pokazać tag „Fronty” i zobaczyć wnętrze bez ruszania geometrii. `tags[].hidden: true` ustawia tag ukryty już przy otwarciu.
+- **Ręczne otwarcie w GUI:** zaznacz grupę skrzydła w Outlinerze, naciśnij `Q` (Rotate), wybierz pionową oś (strzałka w górę / niebieska wg podpowiedzi narzędzia) i punkt na osi zawiasu, wpisz `90` i Enter. To obraca geometrię w rysunku (Ctrl+Z cofa).
+- **Ograniczenie przepisu:** `PartSpec` to zawsze prostopadłościan wyrównany do osi (brak pola obrotu pojedynczej części); `copies[].turn` obraca tylko kopie o kąt w stopniach wokół Z. Dlatego otwarte na 90° skrzydła w przepisie to nowe współrzędne prostopadłościanów (`width: "y"`), a nie obrócona kopia. Do kątów innych niż 90° użyć Rotate w programie albo osobnego narzędzia.
+- **Rendery:** `render` nie pokazuje ukrytych tagów w inny sposób niż zwykłą geometrię; do podglądu otwartego wnętrza potrzebny jest osobny model z obróconymi skrzydłami.
+
 ```powershell
 $cli build szafa/projekty/szafa-probna-korpus.json -o szafa/projekty/szafa-probna-korpus.woodsketch
 $cli render szafa/projekty/szafa-probna-korpus.woodsketch -o iso.png --view iso --size 1400x1000 --no-axes
