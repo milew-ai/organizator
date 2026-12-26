@@ -59,7 +59,25 @@ C1;BIALY;18;1164;80;1
 F1;DAB;18;2318;598;1
 F2;DAB;18;2318;598;1
 T1;HDF;3;2316;1196;1</code></pre>
-<h2 id="3-kontrola-powierzchni-i-liczby-płyt">3. Kontrola powierzchni i liczby płyt</h2>
+<h2 id="3-model-3d-korpusu-w-woodsketch">3. Model 3D korpusu w WoodSketch</h2>
+<p><strong>Co zbudowałem:</strong> korpus tej samej szafy próbnej 1200 × 2400 × 600 mm (bez frontów) jako model WoodSketch. Model powstał przez <code>woodsketch-cli</code> z przepisu JSON 26 grudnia 2026 r. i przechodzi walidację bez błędów. To rysunek roboczy, nie zamówienie.</p>
+<p><strong>Założenia przyjęte do modelu:</strong> boki pełnej wysokości 2400 mm, góra i dno między bokami (1164 × 597 × 18 mm), dno na wysokości 80 mm nad podłogą, cokół 1164 × 80 × 18 mm z przodu, przegroda na środku (2284 × 597 × 18 mm) między dnem a górą, po 3 półki 571 × 587 × 18 mm w każdej z dwóch przegród (rozstaw równomierny — tabela z Tulzoo nie narzuca wysokości półek), plecy HDF 3 mm (2316 × 1196 × 3 mm) na tyle z 2 mm marginesem u góry i po bokach. Połączenia w modelu są propozycją: 8 złączy na kołki 8 × 30 mm (po 2 kołki: dno i góra z oboma bokami, przegroda z dnem i górą, cokół z bokami). Półki są ruchome (na podpórkach, bez połączeń w modelu), plecy HDF bez połączeń. Materiał: biała płyta 18 mm i HDF 3 mm, arkusze testowe 2800 × 2070 mm, rzaz 3 mm.</p>
+<p><img src="../projekty/szafa-probna-korpus-iso.png" alt="Model izometryczny korpusu szafy próbnej 1200 × 2400 × 600 mm w WoodSketch" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<p><img src="../projekty/szafa-probna-korpus-front.png" alt="Widok z przodu korpusu szafy próbnej 1200 × 2400 × 600 mm w WoodSketch" style="max-width:420px;width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<p><strong>Pliki:</strong> <a href="../projekty/szafa-probna-korpus.woodsketch">model .woodsketch</a> · <a href="../projekty/szafa-probna-korpus.json">przepis JSON</a> · <a href="../projekty/szafa-probna-korpus-iso.png">render izometryczny</a> · <a href="../projekty/szafa-probna-korpus-front.png">render z przodu</a>. Model otworzysz w programie WoodSketch przez <em>File → Open</em> (albo uruchamiając plik z Eksploratora).</p>
+<p><strong>Lista cięć z modelu (mm):</strong></p>
+<div class="table-scroll"><table>
+<thead><tr><th>Materiał</th><th>Oznaczenie</th><th>Elementy</th><th style="text-align:right">Szt.</th><th style="text-align:right">Długość mm</th><th style="text-align:right">Szerokość mm</th><th style="text-align:right">Grubość mm</th></tr></thead>
+<tbody>
+<tr><td>Biała płyta 18 mm</td><td>A</td><td>B1, B2 — boki</td><td style="text-align:right">2</td><td style="text-align:right">2400</td><td style="text-align:right">597</td><td style="text-align:right">18</td></tr>
+<tr><td>Biała płyta 18 mm</td><td>B</td><td>P1 — przegroda</td><td style="text-align:right">1</td><td style="text-align:right">2284</td><td style="text-align:right">597</td><td style="text-align:right">18</td></tr>
+<tr><td>Biała płyta 18 mm</td><td>C</td><td>D1 — dno, G1 — góra</td><td style="text-align:right">2</td><td style="text-align:right">1164</td><td style="text-align:right">597</td><td style="text-align:right">18</td></tr>
+<tr><td>Biała płyta 18 mm</td><td>D</td><td>C1 — cokół</td><td style="text-align:right">1</td><td style="text-align:right">1164</td><td style="text-align:right">80</td><td style="text-align:right">18</td></tr>
+<tr><td>Biała płyta 18 mm</td><td>E</td><td>S1 — półki (3 na przegrodę)</td><td style="text-align:right">6</td><td style="text-align:right">571</td><td style="text-align:right">587</td><td style="text-align:right">18</td></tr>
+<tr><td>HDF 3 mm</td><td>F</td><td>T1 — plecy</td><td style="text-align:right">1</td><td style="text-align:right">2316</td><td style="text-align:right">1196</td><td style="text-align:right">3</td></tr>
+</tbody></table></div>
+<p><strong>Okucia w modelu:</strong> 16 szt. kołków 8 × 30 mm (8 złączy × 2). <strong>Ostrzeżenia:</strong> kontrola ruchu drewna (<code>movement</code>) nie zgłasza konfliktów, bo w modelu nie ma drewna litego („No solid-wood parts”). Oklejenie krawędzi i podpórki półek trzeba dopisać osobno w karcie projektu.</p>
+<h2 id="4-kontrola-powierzchni-i-liczby-płyt">4. Kontrola powierzchni i liczby płyt</h2>
 <p>Pola liczę z wymiarów tabeli według <code>A × B × liczba sztuk / 1 000 000</code>. Do niezależnego sprawdzenia zakładam jednakowe arkusze 2800 × 2070 mm dla każdego materiału. To założenie testowe. Sprawdź dostępny format HDF u sprzedawcy.</p>
 <div class="table-scroll"><table>
 <thead><tr><th>Grupa</th><th style="text-align:right">Szt.</th><th style="text-align:right">Powierzchnia części</th><th style="text-align:right">Arkusze w Tulzoo</th><th style="text-align:right">Wykorzystanie pełnego formatu</th></tr></thead>
@@ -70,7 +88,7 @@ T1;HDF;3;2316;1196;1</code></pre>
 <tr><td><strong>Razem</strong></td><td style="text-align:right"><strong>15</strong></td><td style="text-align:right"><strong>13,265410 m²</strong></td><td style="text-align:right"><strong>4</strong></td><td style="text-align:right"><strong>57,2%</strong></td></tr>
 </tbody></table></div>
 <p>Tulzoo pokazało 13,27 m² po zaokrągleniu. Samo podzielenie 13,265410 m² przez 5,796 m² i zaokrąglenie w górę dałoby trzy arkusze. Tymczasem sam biały korpus wymaga co najmniej dwóch. Odrębny dekor frontów oraz inna grubość pleców wymagają jeszcze po jednym arkuszu.</p>
-<h2 id="4-czy-cztery-arkusze-rzeczywiście-wystarczą">4. Czy cztery arkusze rzeczywiście wystarczą?</h2>
+<h2 id="5-czy-cztery-arkusze-rzeczywiście-wystarczą">5. Czy cztery arkusze rzeczywiście wystarczą?</h2>
 <p>Poniższy układ pasów to <strong>niezależna kontrola geometryczna</strong> na podstawie wymiarów tabeli. Zakładam rzaz 3 mm i wyrównanie po 10 mm z każdej strony, więc pozostaje 2780 × 2050 mm. Nie odejmuję dodatkowo obrzeży. Wszystkie części mieszczą się bez obrotu. Długość pasa biegnie wzdłuż 2780 mm.</p>
 <div class="table-scroll"><table>
 <thead><tr><th>Arkusz</th><th>Podział na pasy</th><th>Kontrola miejsca</th></tr></thead>
@@ -90,7 +108,7 @@ T1;HDF;3;2316;1196;1</code></pre>
 </ul>
     </article>
     <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="04-rozkroj.html">← Rozkrój</a><a class="pn next" href="06-szablon.html">Szablon →</a></nav>
-    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 25 grudnia 2026 r.</footer>
+    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 26 grudnia 2026 r.</footer>
   </div>
 </body>
 </html>

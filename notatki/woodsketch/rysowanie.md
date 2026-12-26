@@ -24,6 +24,17 @@
 3. Wybierz drugi narożnik, np. wpisując `[800,400,0]` lub klikając w widoku.
 4. Ewentualnie dopasuj widok (ikona Dopasuj / Iso).
 
+## Board (W) — sprawdzona procedura (26.12.2026)
+
+1. W panelu Default Tray dodaj materiał (Materials → „+”) — np. „Plywood” z grubościami `1/4", 1/2", 3/4"`. W panelu Board wybierz materiał i stock (np. `3/4" sheet`).
+2. Naciśnij `W` (albo Draw → Board). Pasek statusu: `3/4" sheet: click a corner of the board.`
+3. Kliknij pierwszy narożnik w widoku (test: origin `(856, 543)` w Iso). Status zmienia się na: `Click the opposite corner, or type length,width. W mirrors the board.`
+4. Wpisz `długość,szerokość` (test: `30,11`) — znaki trafiają do pola „Dimensions” w prawym dolnym rogu; Enter zatwierdza i tworzy deskę. Deska leży na płaszczyźnie XY, grubość idzie w Z; narzędzie Board zostaje aktywne (można od razu stawiać kolejną).
+5. Wymiary wpisywane z klawiatury są w bieżących jednostkach programu (domyślnie cale). Przecinek trzeba wysyłać kodem VK `0xBC` (`VK_OEM_COMMA`), nie zwykłym kodem ASCII `,` (`0x2C` to PrintScreen).
+6. Deska tworzona narzędziem Board ląduje jako osobny byt/group (przy zaznaczonym „Auto-group new boards” w Outlinerze pojawiła się `Group#1`).
+
+**Uwaga:** do budowy całego mebla wygodniej użyć `woodsketch-cli.exe` (przepis JSON → model `.woodsketch`), zobacz [`cli.md`](cli.md).
+
 ## Ograniczenia i uwagi
 
 - Skróty klawiszowe wysyłane zdalnie muszą używać kodów VK jak dla wielkich liter (np. `W` = 0x57); małe litery w `keybd_event` mają inne znaczenie (np. 0x77 to F8).
