@@ -63,7 +63,15 @@ Korpus szafy próbnej 1200×2400×600 mm:
 - model: `szafa/projekty/szafa-probna-korpus.woodsketch`
 - rendery: `szafa/projekty/szafa-probna-korpus-iso.png`, `szafa/projekty/szafa-probna-korpus-front.png`
 
-Przepis ma 13 płyt: 2 boki, przegroda, dno, góra, cokół, 6 półek (po 3 na stronę) i plecy HDF 3 mm. Materiał: biała płyta 18 mm na arkuszach 2800×2070 mm i HDF 3 mm na takich samych arkuszach, rzaz 3 mm. Połączenia: 8 złączy na kołki 8 × 30 mm (po 2 na styk: dno/góra z bokami, przegroda z dnem i górą, cokół z bokami); półki są ruchome (bez połączeń w modelu), plecy HDF bez połączeń.
+Wersja z dwoma frontami (15 elementów z tabeli szafy próbnej):
+
+- przepis: `szafa/projekty/szafa-probna-fronty.json`
+- model: `szafa/projekty/szafa-probna-fronty.woodsketch`
+- rendery: `szafa/projekty/szafa-probna-fronty-iso.png`, `szafa/projekty/szafa-probna-fronty-front.png`
+
+Przepis korpusu ma 13 płyt: 2 boki, przegroda, dno, góra, cokół, 6 półek (po 3 na stronę) i plecy HDF 3 mm. Wersja z frontami dokłada materiał „Dąb naturalny 18 mm” i dwie płyty F1/F2 po 2318 × 598 × 18 mm w płaszczyźnie y = −18…0 mm (przed czołem korpusu). Fronty nakładane: lewy x = 1…599, prawy x = 601…1199 (1 mm przy bokach, 2 mm między drzwiami), z = 81…2399 (1 mm od cokołu i od góry). Głębokość z frontami rośnie z 600 do 618 mm — w modelu `summary` pokaże ~24 5/16 cala (618 mm zaokrąglone do 1/16 cala). Materiały: biała płyta 18 mm, dąb 18 mm i HDF 3 mm na arkuszach 2800×2070 mm, rzaz 3 mm. Połączenia: 8 złączy na kołki 8 × 30 mm (po 2 na styk: dno/góra z bokami, przegroda z dnem i górą, cokół z bokami); półki są ruchome (bez połączeń w modelu), plecy HDF i fronty bez połączeń. Zawiasy, uchwyty i okleina krawędzi są poza modelem.
+
+**Uwaga o formacie płyty:** 2800 × 2070 mm to typowy arkusz płyty meblowej w Polsce; 2400 mm to wysokość szafy, a nie format płyty. Dwa fronty 2318 × 598 mm mieszczą się na jednym arkuszu (2 pasy po 598 mm + rzaz = 1199 mm).
 
 ```powershell
 $cli build szafa/projekty/szafa-probna-korpus.json -o szafa/projekty/szafa-probna-korpus.woodsketch
