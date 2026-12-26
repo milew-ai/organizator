@@ -70,6 +70,61 @@ T1;HDF;3;2316;1196;1</code></pre>
 <li><strong>Gotowy model z otwartymi drzwiami:</strong> plik <code>szafa-probna-otwarte.woodsketch</code> ma oba skrzydła obrócone o 90° na zewnątrz wokół pionowych osi zawiasów (x = 0 i x = 1200 mm, y = 0). Widać wnętrze bez żadnych dodatkowych kliknięć. Wymiary cięcia się nie zmieniają — zmienia się tylko położenie frontów. Przy 90° skrzydła wystają 599 mm przed czoło korpusu, a całość zajmuje 1236 mm szerokości i 1199 mm głębokości.</li>
 <li><strong>Ręcznie w programie:</strong> w Outlinerze zaznacz grupę „Front lewy” albo „Front prawy”, naciśnij <code>Q</code> (Rotate), wybierz pionową oś obrotu (strzałka w górę / niebieska) i punkt na osi zawiasu, wpisz kąt (np. <code>90</code>) i zatwierdź Enterem. To obraca grupę w rysunku — <code>Ctrl+Z</code> cofa zmianę.</li>
 </ul>
+<p><strong>Odtworzenie otwierania drzwi (poza WoodSketch):</strong> sam WoodSketch 0.2.21 nie animuje zawiasów, ale plik <code>.woodsketch</code> to JSON z geometrią i transformacjami skrzydeł. Obróciłem w nim oba fronty wokół osi zawiasów w krokach co 5° (0–90°), wyrenderowałem 19 widoków przez <code>woodsketch-cli render</code> z ukrytym prostopadłościanem kadrującym (żeby kamera nie zmieniała przybliżenia) i złożyłem z nich animację. Suwak i przycisk poniżej odtwarzają gotowe klatki z WoodSketch — sam program nadal nie animuje drzwi.</p>
+<div class="door-player">
+  <img id="drzwi-obraz" src="../projekty/animacja/drzwi-000.png" width="1400" height="1000" alt="Model szafy próbnej w WoodSketch — drzwi otwierane od 0 do 90 stopni">
+  <div class="door-controls">
+    <button type="button" id="drzwi-przycisk" aria-controls="drzwi-obraz">Otwórz drzwi</button>
+    <label for="drzwi-suwa">Kąt otwarcia: <output id="drzwi-kat" for="drzwi-suwa">0°</output></label>
+    <input type="range" id="drzwi-suwa" min="0" max="90" step="5" value="0">
+  </div>
+</div>
+<p class="door-caption">0° — drzwi zamknięte, 90° — otwarte na zewnątrz. Przycisk odtwarza otwieranie i zamykanie klatek po kolei. <a href="../projekty/animacja/drzwi.mp4">Film MP4</a> · <a href="../projekty/animacja/drzwi.gif">Animacja GIF</a> · <a href="../projekty/animacja/drzwi-000.png">klatka 0°</a> · <a href="../projekty/animacja/drzwi-090.png">klatka 90°</a>.</p>
+<script>
+(function () {
+  var img = document.getElementById('drzwi-obraz');
+  var range = document.getElementById('drzwi-suwa');
+  var out = document.getElementById('drzwi-kat');
+  var btn = document.getElementById('drzwi-przycisk');
+  if (!img || !range || !out || !btn) return;
+  var max = 90, step = 5, frames = [];
+  for (var a = 0; a <= max; a += step) {
+    var n = ('000' + a).slice(-3);
+    var im = new Image();
+    im.src = '../projekty/animacja/drzwi-' + n + '.png';
+    frames.push(im.src);
+  }
+  var angle = 0, timer = null, direction = 1;
+  function updateButton() {
+    if (timer) btn.textContent = 'Zatrzymaj';
+    else if (angle >= max) btn.textContent = 'Zamknij drzwi';
+    else btn.textContent = 'Otwórz drzwi';
+  }
+  function show(value) {
+    angle = Math.max(0, Math.min(max, Number(value) || 0));
+    range.value = angle;
+    out.textContent = angle + '°';
+    img.src = frames[angle / step];
+    updateButton();
+  }
+  function stop() {
+    if (timer) { clearInterval(timer); timer = null; }
+    updateButton();
+  }
+  btn.addEventListener('click', function () {
+    if (timer) { stop(); return; }
+    direction = angle >= max ? -1 : 1;
+    timer = setInterval(function () {
+      var next = angle + direction * step;
+      if (next >= max) { next = max; show(next); stop(); return; }
+      if (next <= 0) { next = 0; show(next); stop(); return; }
+      show(next);
+    }, 55);
+    updateButton();
+  });
+  range.addEventListener('input', function () { stop(); show(range.value); });
+})();
+</script>
 <p><img src="../projekty/szafa-probna-fronty-iso.png" alt="Model izometryczny szafy próbnej z dwiema drewnianymi płytami frontowymi w WoodSketch" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
 <p><img src="../projekty/szafa-probna-fronty-front.png" alt="Widok z przodu szafy próbnej z dwiema płytami frontowymi w WoodSketch" style="max-width:420px;width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
 <p><strong>Model z otwartymi drzwiami (90°):</strong></p>

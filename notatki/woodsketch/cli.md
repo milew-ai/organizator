@@ -89,6 +89,22 @@ Oba fronty są obrócone o 90° na zewnątrz wokół pionowych osi zawiasów (x 
 - **Ograniczenie przepisu:** `PartSpec` to zawsze prostopadłościan wyrównany do osi (brak pola obrotu pojedynczej części); `copies[].turn` obraca tylko kopie o kąt w stopniach wokół Z. Dlatego otwarte na 90° skrzydła w przepisie to nowe współrzędne prostopadłościanów (`width: "y"`), a nie obrócona kopia. Do kątów innych niż 90° użyć Rotate w programie albo osobnego narzędzia.
 - **Rendery:** `render` nie pokazuje ukrytych tagów w inny sposób niż zwykłą geometrię; do podglądu otwartego wnętrza potrzebny jest osobny model z obróconymi skrzydłami.
 
+### Co piszą użytkownicy (GitHub, grudzień 2026)
+
+- Dyskusja Q&A #34 „what is the best way to use tags” (7–9.12.2026): użytkownik **forsakenhug** opisuje tag jako „light switch” — grupę drzwi przypisać do tagu `Doors` i klikać oko w panelu Tags, żeby zobaczyć wnętrze bez usuwania czy przesuwania geometrii. Autor **FMastro** potwierdza i dodaje, że ukrycie tagu usuwa części także z listy cięć, diagramów i kontroli ruchu drewna, a w przykładowym domu z próbek WoodSketch drzwi są domyślnie ukryte. Prawy klik na tag daje „Select All Tagged”.
+- Na liście planów (roadmap) są „SketchUp scenes and cameras”, ale nie ma animacji zawiasów; w zgłoszeniu #15 (edytowalne etapy montażu) animacja jest wspomniana jako coś „później”. W 0.2.21 i w changelogu 0.2.22 (repo main) nadal brak otwierania drzwi.
+- **Camera → Walk** (mysz rozgląda, W A S D / strzałki chodzą, Shift szybciej, E/Q lub Page Up/Down pion, F lata, kółko zmienia prędkość, wpisana długość zmienia wysokość oczu) to tylko tryb chodzenia kamerą — nie otwiera drzwi, nie ma kolizji i nie zapisuje ścieżki.
+
+### Animacja otwierania drzwi z klatek WoodSketch (poza programem)
+
+WoodSketch nie animuje zawiasów, ale `.woodsketch` to tekstowy JSON (format 1), więc da się wygenerować klatki pośrednie i złożyć z nich animację:
+
+1. **Struktura pliku:** `scene.root.instances` zawiera instancje grup (u nas definicje 16 i 17 = „Front lewy” i „Front prawy”, każda z dzieckiem-definicją 13/14 z 8 wierzchołkami płyty). `transform` to 12 liczb: 9 liczb macierzy 3×3 w układzie kolumnowym + 3 liczby przesunięcia **w calach** (mimo `"units": "millimeters"` w pliku).
+2. **Obrót wokół zawiasu:** osie pionowe w świecie: lewa `(x=0, y=0)`, prawa `(x=1200 mm, y=0)`. Lewe skrzydło obracamy o `-θ` wokół Z, prawe o `+θ` (kąt dodatni = otwieranie na zewnątrz, w stronę −Y). Nowa macierz = `R · M`, nowe przesunięcie = `h + R·(t − h)` (h, t w calach; mm/25.4).
+3. **Stałe kadrowanie:** `render` sam dopasowuje kamerę do granic rysunku (`Scene::bounds()`), więc otwierane drzwi zmieniałyby przybliżenie. Sztuczka: dopisać do definicji ukrytą grupę „kamera” z 8 wierzchołkami prostopadłościanu (np. x −20…1220, y −605…605, z 0…2400 mm) i instancję z `"hidden": true` w `scene.root.instances`. `bounds()` liczy też ukryte instancje (więc kadr jest stały), a renderer ich nie rysuje.
+4. **Render klatek:** 19 pozycji co 5° (0…90°) przez `woodsketch-cli render ... --view iso --size 1400x1000 --no-axes`; każda klatka ~30–55 KB. Złożenie w MP4/GIF przez ffmpeg (np. 12 kl./s, pingpong: przód + odbicie).
+5. **Efekt w repo:** `szafa/projekty/animacja/drzwi-000.png` … `drzwi-090.png`, `drzwi.mp4`, `drzwi.gif`; na stronie `szafa/programy/05-proba-szafy.html` suwak kąta (0–90°) i przycisk „Otwórz drzwi”/„Zamknij drzwi” podmieniają klatki przez JS. To nadal tylko renderowane klatki — sam WoodSketch nie odtwarza animacji i nie rusza zawiasów.
+
 ```powershell
 $cli build szafa/projekty/szafa-probna-korpus.json -o szafa/projekty/szafa-probna-korpus.woodsketch
 $cli render szafa/projekty/szafa-probna-korpus.woodsketch -o iso.png --view iso --size 1400x1000 --no-axes
