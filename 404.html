@@ -18,5 +18,18 @@
     <p>Wygląda na to, że link jest nieaktualny albo strona została przeniesiona.</p>
     <p><a href="/organizator/">Wróć do spisu stron →</a></p>
   </div>
+  <script>
+    (function () {
+      var p = location.pathname;
+      var m = p.match(/^\/organizator\/szafa-programy\/(.*)$/);
+      if (m) {
+        var rest = m[1] || '';
+        if (rest === '' || rest === 'README.html' || rest === 'README.md') rest = 'index.html';
+        else if (/\.md$/i.test(rest)) rest = rest.replace(/\.md$/i, '.html');
+        else if (!/\.[a-z0-9]+$/i.test(rest)) rest += '.html';
+        location.replace('/organizator/szafa/programy/' + rest + location.hash);
+      }
+    })();
+  </script>
 </body>
 </html>
