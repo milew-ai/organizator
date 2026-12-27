@@ -45,7 +45,7 @@ $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
 - `"called"` — wspólna nazwa dla kilku sztuk tego samego wymiaru (np. 6 półek `S1 Półka` — lista cięć sumuje je w jedną pozycję ×6).
 - `"joints"`: `{ "kind": "dowels", "part": "D1 Dno", "into": "B1 Bok lewy", "options": { "count": 2, "diameter": 8, "depth": 15 } }`. Inne rodzaje: `let_in`, `cut_overlap`, `mortise_and_tenon`, `biscuits`, `loose_tenons`, `pocket_screws`, `box_joint`, `dovetails`, `splines`, `half_lap`, `housing` itd. Części muszą się stykać albo nachodzić na siebie.
 - `"groups"`: grupuje części (np. cały korpus w jednej grupie); grupa może mieć `"moves": true` (drzwi/szuflada) i `"tag"`.
-- `"tags"`: lista tagów; `{ "name": "Drzwi", "folder": true }` tworzy folder, `{ "name": "Front lewy", "inside": "Drzwi" }` tag w folderze, `hidden: true` ukrywa na start. Folderów nie da się przypisać do obiektu — tylko zwykłe tagi.
+- `"tags"`: lista tagów; `{ "name": "Drzwi", "folder": true }` tworzy folder, `{ "name": "Front", "inside": "Drzwi" }` tag w folderze, `hidden: true` ukrywa na start. Folderów nie da się przypisać do obiektu — tylko zwykłe tagi.
 - `"templates"`: gotowe szablony `cabinet`, `table`, `door`, `drawer`, `face_frame` (parametry w `sizes`). Szablon `cabinet` buduje boki, górę, dno, półki i plecy; nie robi sam z siebie cokołu ani przegrody.
 
 ## Pułapki (sprawdzone)
@@ -55,26 +55,29 @@ $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
 3. **Brak pliku wyniku, gdy walidacja zgłosi błędy** — `build` nie zapisze `.woodsketch`, dopóki wszystkie błędy (np. „doesn't touch”) nie znikną. Komunikaty podają indeks `joints[i]` i nazwy części.
 4. **Render** wymaga pliku `.woodsketch` (albo przepisu); `--no-axes` usuwa osie, `--view front|iso|top|right`, `--size szer×wys`, `--fit 0.9`.
 5. **Otwarcie w aplikacji**: plik `.woodsketch` otwiera się w WoodSketch przez File → Open. Według `guide` aplikacja obserwuje otwarty plik i przeładowuje zmiany zapisane przez MCP/CLI (mechanizmu nie sprawdzałem w GUI).
-6. **`summary` pokazuje wymiary calowe**, a nazwy materiałów i części zostają z przepisu. `movement` przy samych płytach drzewnych wypisuje „No solid-wood parts.”
+6. **`summary` pokazuje wymiary calowe**, a nazwy materiałów i części zostają z przepisu. `summary` przy modelu z samych płyt wypisuje `Wood movement: no conflicts`, a osobne polecenie `movement` — `No solid-wood parts.` (w aktualnej szafce front jest płytą dębową, nie litym drewnem konstrukcyjnym).
 7. **Ograniczenie przepisu:** `PartSpec` to zawsze prostopadłościan wyrównany do osi (brak pola obrotu pojedynczej części); `copies[].turn` obraca tylko kopie o kąt w stopniach wokół Z. Do kątów innych niż 90° użyć Rotate w programie albo osobnego narzędzia.
 
 ## Jedyny rysunek szafki w repo
 
-Stan po porządkach 27.12.2026: w `szafa/projekty/szafka-lazienkowa/` jest **jeden** aktualny rysunek — `szafka-lazienkowa-600x500x900.woodsketch` — i **dwie** wizualizacje PNG (zasada w `szafa/projekty/szafka-lazienkowa/AGENTS.md`). Poprzedni model próbny 1200×2400 z drzwiami na warstwach został usunięty; jego obliczenia testowe zostały na stronie `szafa/programy/05-proba-szafy.html`.
+Stan po zmianie 27.12.2026: w `szafa/projekty/szafka-lazienkowa/` jest **jeden** aktualny rysunek — `szafka-lazienkowa-600x500x900.woodsketch` — i **dwie** wymagane wizualizacje PNG (zasada w `szafa/projekty/szafka-lazienkowa/AGENTS.md`). Poprzedni model próbny 1200×2400 z drzwiami na warstwach został usunięty; jego obliczenia testowe zostały na stronie `szafa/programy/05-proba-szafy.html`.
 
 - przepis: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.json`
 - model: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch`
-- wizualizacja z otwartymi drzwiami: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png`
-- wizualizacja z zamkniętymi drzwiami: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png`
+- wizualizacja z otwartym frontem i wysuniętym koszem: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png`
+- wizualizacja z zamkniętym frontem: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png`
 
-Model szafki łazienkowej 600×500×900 mm (wymiary z drzwiami i nóżkami) ma 8 płyt + 4 nóżki:
+Aktualny model to szafka 600×500×900 mm z **jednym frontem**, **blatem 28 mm** i **koszem kratowym na prowadnicach**:
 
-- **korpus (5 płyt białych 18 mm):** boki 750×479×18, dno i góra 564×479×18 (między bokami, dno na z=150), półka 562×450×18 (ruchoma, na z=516–534); plecy HDF 3 mm 750×600×3 na tyle (y=497–500);
-- **fronty (2 płyty dębowe F1/F2):** 746×297×18 mm nakładane na przód korpusu (y=0–18 mm; lewy x=2–299, prawy x=301–598; z=152–898). Głębokość całkowita z drzwiami i plecami to 500 mm, szerokość 600 mm, wysokość 900 mm z nóżkami;
-- **nóżki (4 szt., hardware):** Hettich czarne 40×40×150–165 mm; w modelu 40×40×150 mm na x=40–80 i 520–560, y=55–95 (przód) i 420–460 (tył); tag `Nóżki`;
-- materiały na arkuszach 2800×2070 mm, rzaz 3 mm; 4 złącza na kołki 8×30 mm (po 2 na styk: dno i góra z oboma bokami); półka i plecy bez połączeń w modelu. Walidacja i `movement`: bez błędów. Zawiasy, uchwyty i okleina krawędzi są poza modelem.
+- **korpus (3 płyty białe 18 mm + blat 28 mm):** boki 722×479×18 (x=0–18 i 582–600, y=18–497, z=150–872), dno 564×479×18 (x=18–582, y=18–497, z=150–168), blat laminowany 600×500×28 (x=0–600, y=0–500, z=872–900); plecy HDF 3 mm 722×600×3 (x=0–600, y=497–500, z=150–872). Brak półki — wnętrze na kosz.
+- **front (1 płyta dębowa F1):** 596×718×18 mm, x=2–598, y=0–18, z=152–870; 2 mm szczelin z każdej strony. Głębokość z frontem i plecami to 500 mm, szerokość 600 mm, wysokość 900 mm (150 nóżki + 722 boki + 28 blat).
+- **uchwyt (hardware, w grupie Front):** czarny pionowy drążek 300 mm (model 14×14×300 mm, x=552–566, y=−34 do −20, z=500–800) + 2 dystanse 20×20×16 mm (y=−20 do 0, z=540–556 i 744–760). Wystaje 34 mm przed front, więc głębokość całkowita modelu to 534 mm (summary: ~21" deep).
+- **nóżki (4 szt., hardware):** Hettich czarne 40×40×150–165 mm; w modelu 40×40×150 mm na x=40–80 i 520–560, y=55–95 (przód) i 420–460 (tył); tag `Nóżki`.
+- **prowadnice (2 szt., hardware):** teleskopowe 450 mm, model 450×18×45 mm na x=20–38 i 562–580, y=35–485, z=180–225; tag/grupa `Prowadnice`.
+- **kosz kratowy (hardware, 82 pręty 6 mm):** 530×420×520 mm, x=35–565, y=55–475, z=225–745 (dno 57 mm nad dnem szafki, 127 mm pod blatem); tag/grupa `Kosz`. Kosz jest w modelu rozbity na pręty (82 pozycje hardware), żeby był widoczny na renderze; na liście zakupowej to 1 komplet kosza.
+- materiały na arkuszach 2800×2070 mm, rzaz 3 mm; 2 złącza na kołki 8×30 mm (po 2 na styk: dno z oboma bokami — razem 4 kołki). Walidacja: bez błędów, `summary`: `Wood movement: no conflicts`, `movement`: `No solid-wood parts.` Zawiasy (poza modelem zalecane 4 szt. 110–120°), okleina krawędzi i kątowniki do ściany są poza modelem.
 
-W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"Drzwi","visible":true,"folder":true}`, `{"name":"Front lewy","visible":true,"parent":0}`, `{"name":"Front prawy","visible":true,"parent":0}`, `{"name":"Nóżki","visible":true}`; instancje grup mają odpowiednie `"tag"`, a definicje skrzydeł `moves: true`. `select --tag Drzwi` zwraca oba skrzydła, `select --tag "Front lewy"` tylko lewe, `select --tag "Nóżki"` grupę nóżek. `render` nie rysuje geometrii z ukrytego tagu.
+W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"Drzwi","visible":true,"folder":true}`, `{"name":"Front","visible":true,"parent":0}`, `{"name":"Blat","visible":true}`, `{"name":"Nóżki","visible":true}`, `{"name":"Kosz","visible":true}`, `{"name":"Prowadnice","visible":true}`; instancje grup mają odpowiednie `"tag"`, a definicja `Front` ma `moves: true`. `select --tag Drzwi` zwraca pojedynczy `Front`, `select --tag Kosz` grupę kosza, `select --tag "Nóżki"` grupę nóżek. `render` nie rysuje geometrii z ukrytego tagu.
 
 ## Drzwi, tagi (warstwy) i „otwieranie” w GUI
 
@@ -84,20 +87,20 @@ W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"
 - **Window → Default Tray → Tags** — checkbox włącza panel Tags (i pokazuje tray). Podmenu **Default Tray** zawiera: Show Tray, Board, Entity Info, Joinery, Sizes, Edge Profile, Templates, Materials, Tags, Outliner, Shadows, a pod separatorami Show All Panels, Hide All Panels, Automatic. Menu **Window** zawiera też Cut List i Model Info.
 - **Menu Tools nie zawiera Default Tray ani Tags** — ma tylko Select (Space), Eraser (E), Paint Bucket (B), Move (M), Rotate (Q), Scale (S), Push/Pull (P), Offset (F), Tape Measure (T), Protractor, Dimension, Text, Axes, Reset Axes, 3D Text..., Cut List... . Wcześniejsza notatka „Tools → Default Tray → Tags” była błędna.
 - Panel **Tags** (sprawdzone na modelu z warstwami): wiersz „Untagged” z nieaktywnym okiem; gdy są foldery, w nagłówku są ikony zwijania/rozwijania wszystkich folderów, „Add a folder” (folder z plusem) i „Add a tag” (`+`). Wiersz folderu ma caret, oko, ikonę folderu i nazwę; dzieci są wcięte i mają własne oko oraz kosz. Dwuklik na nazwie zmienia nazwę; prawy klik daje **Select All Tagged** i **Move to** (przeniesienie do folderu); wiersz można też przeciągnąć na folder. Prawy klik na „Untagged” daje Select All Untagged.
-- **Przypisywanie tagu:** zaznacz grupę/komponent w Outlinerze, a potem w **Entity Info** wybierz tag z listy (środowisko pokazuje ścieżkę `Drzwi / Front lewy`). Tag przypisuje się do całej grupy/komponentu, nigdy do pojedynczych ścian/krawędzi; folderów nie da się przypisać.
-- **Ukrywanie (sprawdzone w GUI 27.12.2026):** oko przy folderze **Drzwi** ukrywa oba skrzydła (nawet gdy folder jest zwinięty) — w widoku zostaje korpus z półkami i przegrodą; w Outlinerze grupy dostają dopisek `(hidden)`, a tytuł okna gwiazdkę (niezapisana zmiana). Drugie kliknięcie w to samo oko przywraca skrzydła. Oko przy pojedynczym tagu ukrywa tylko dane skrzydło. Ukrycie tagu usuwa część także z listy cięć, diagramów i kontroli ruchu drewna; po pokazaniu wraca. Stan widoczności i zwinięcia folderów zapisuje się w pliku.
+- **Przypisywanie tagu:** zaznacz grupę/komponent w Outlinerze, a potem w **Entity Info** wybierz tag z listy (środowisko pokazuje ścieżkę `Drzwi / Front`). Tag przypisuje się do całej grupy/komponentu, nigdy do pojedynczych ścian/krawędzi; folderów nie da się przypisać.
+- **Ukrywanie (sprawdzone w GUI 27.12.2026 na poprzednim modelu z dwoma skrzydłami; aktualny model ma jeden front):** oko przy folderze **Drzwi** ukrywa cały front (nawet gdy folder jest zwinięty) — w widoku zostaje korpus z blatem, koszem i nóżkami; w Outlinerze grupy dostają dopisek `(hidden)`, a tytuł okna gwiazdkę (niezapisana zmiana). Drugie kliknięcie w to samo oko przywraca front. Oko przy tagach **Kosz**, **Prowadnice**, **Blat** i **Nóżki** ukrywa odpowiednie grupy. Ukrycie tagu usuwa część także z listy cięć, diagramów i kontroli ruchu drewna; po pokazaniu wraca. Stan widoczności i zwinięcia folderów zapisuje się w pliku.
 
 ### Brak animacji i GitHub (grudzień 2026)
 
 - **Brak animacji otwierania drzwi w WoodSketch 0.2.21:** `moves: true` tylko wyłącza grupę z kontroli pracy drewna; nie ma zawiasów, klatek ani osi obrotu. `Camera → Walk` to tylko tryb chodzenia kamerą (nie otwiera drzwi, bez kolizji, nie zapisuje ścieżki).
 - **Ręczne otwarcie:** zaznacz grupę skrzydła w Outlinerze, naciśnij `Q` (Rotate), wybierz pionową oś i punkt na osi zawiasu, wpisz kąt (np. `90`) i Enter; `Ctrl+Z` cofa.
 - **Co piszą użytkownicy:** dyskusja Q&A #34 „what is the best way to use tags” (7–9.12.2026): użytkownik **forsakenhug** opisuje tag jako „light switch” — grupę drzwi przypisać do tagu `Doors` i klikać oko w panelu Tags, żeby zobaczyć wnętrze bez usuwania czy przesuwania geometrii. Autor **FMastro** potwierdza i dodaje, że ukrycie tagu usuwa części z listy cięć, diagramów i kontroli ruchu drewna; w przykładowym domu z próbek WoodSketch drzwi są domyślnie ukryte. Na liście planów są „SketchUp scenes and cameras”, ale nie ma animacji zawiasów; w zgłoszeniu #15 animacja jest wspomniana jako możliwa „później”. Changelog 0.2.22 też nie dodaje otwierania drzwi.
-- **Animacja poza programem (usunięta):** `.woodsketch` to JSON, więc w poprzednim modelu 1200×2400 dało się obrócić transformy skrzydeł wokół osi zawiasów (x = 0 i x = 1200 mm, y = 0), wyrenderować klatki przez CLI i złożyć MP4/GIF. Takie klatki, film GIF/MP4 i odtwarzacz na stronie zostały usunięte 27.12.2026. W repo zostaje jeden aktualny model szafki i **dwie** wymagane wizualizacje PNG: drzwi otwarte na boki oraz drzwi zamknięte. Otwartą wizualizację generuje się z kopii JSON z obróconymi skrzydłami o 100° wokół zawiasów (lewy x = 2 mm, prawy x = 598 mm, y = 0, z = 152 mm); sam plik `.woodsketch` pozostaje zamknięty.
+- **Animacja poza programem (usunięta):** `.woodsketch` to JSON, więc w poprzednim modelu 1200×2400 dało się obrócić transformy skrzydeł wokół osi zawiasów (x = 0 i x = 1200 mm, y = 0), wyrenderować klatki przez CLI i złożyć MP4/GIF. Takie klatki, film GIF/MP4 i odtwarzacz na stronie zostały usunięte 27.12.2026. W repo zostaje jeden aktualny model szafki i **dwie** wymagane wizualizacje PNG: front otwarty na bok z koszem oraz front zamknięty. Otwartą wizualizację generuje się z kopii JSON: grupa `Front` jest obracana o 100° wokół pionowej osi zawiasu w punkcie x = 2 mm, y = 0 (pivot), a grupa `Kosz` przesuwana o 170 mm do przodu (−Y), żeby pokazać wysuw na prowadnicach. Transformy w JSON są kolumnowe 3×3 + translacja w calach; obrót wokół pivota: `A' = R·A`, `t' = p + R·(t − p)`. Sam plik `.woodsketch` pozostaje zamknięty z koszem w środku.
 
 ```powershell
 $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
 & $cli build szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch
 & $cli render szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png --view iso --size 1400x1000 --no-axes
-& $cli render <kopia-z-otwartymi-drzwiami>.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png --view iso --size 1400x1000 --no-axes
+& $cli render <kopia-z-otwartym-frontem-i-koszem>.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png --view iso --size 1400x1000 --no-axes
 & $cli select szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi
 ```

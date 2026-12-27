@@ -1,117 +1,296 @@
 {
-  "name": "Szafka łazienkowa 600 × 500 × 900 mm — drzwi na warstwach, nóżki 150 mm",
+  "name": "Szafka łazienkowa 600 × 500 × 900 mm - jeden front, blat 28 mm, kosz kratowy na prowadnicach",
   "units": "mm",
   "kerf": 3,
   "materials": [
     {
       "id": "white",
-      "name": "Biała płyta 18 mm",
+      "name": "Biała płyta wodooodporna 18 mm",
       "kind": "sheet",
-      "color": [236, 232, 224],
+      "color": [
+        236,
+        232,
+        224
+      ],
       "stock": {
-        "thicknesses": [18],
-        "sheets": [[2800, 2070]]
+        "thicknesses": [
+          18
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
       }
     },
     {
       "id": "dab",
       "name": "Dąb naturalny 18 mm",
       "kind": "sheet",
-      "color": [205, 165, 110],
+      "color": [
+        205,
+        165,
+        110
+      ],
       "stock": {
-        "thicknesses": [18],
-        "sheets": [[2800, 2070]]
+        "thicknesses": [
+          18
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
       }
     },
     {
       "id": "hdf",
-      "name": "HDF 3 mm",
+      "name": "HDF 3 mm (wodooodporny)",
       "kind": "sheet",
-      "color": [181, 156, 122],
+      "color": [
+        181,
+        156,
+        122
+      ],
       "stock": {
-        "thicknesses": [3],
-        "sheets": [[2800, 2070]]
+        "thicknesses": [
+          3
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
+      }
+    },
+    {
+      "id": "blat",
+      "name": "Blat laminowany 28 mm - jasny ciepły szary",
+      "kind": "sheet",
+      "color": [
+        214,
+        208,
+        196
+      ],
+      "stock": {
+        "thicknesses": [
+          28
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
       }
     },
     {
       "id": "legs",
-      "name": "Nóżki Hettich 150–165 mm (40 × 40 mm)",
+      "name": "Nóżki Hettich 150-165 mm (40 × 40 mm)",
       "kind": "hardware",
-      "color": [38, 38, 40]
+      "color": [
+        38,
+        38,
+        40
+      ]
+    },
+    {
+      "id": "handle",
+      "name": "Uchwyt czarny 300 mm",
+      "kind": "hardware",
+      "color": [
+        30,
+        30,
+        32
+      ]
+    },
+    {
+      "id": "runners",
+      "name": "Prowadnice teleskopowe 450 mm",
+      "kind": "hardware",
+      "color": [
+        78,
+        82,
+        88
+      ]
+    },
+    {
+      "id": "basket",
+      "name": "Kosz kratowy metalowy",
+      "kind": "hardware",
+      "color": [
+        108,
+        112,
+        118
+      ]
     }
   ],
   "parts": [
     {
       "name": "B1 Bok lewy",
       "material": "white",
-      "size": [750, 479, 18],
-      "at": [0, 18, 150],
+      "size": [
+        722,
+        479,
+        18
+      ],
+      "at": [
+        0,
+        18,
+        150
+      ],
       "length": "z",
       "width": "y"
     },
     {
       "name": "B2 Bok prawy",
       "material": "white",
-      "size": [750, 479, 18],
-      "at": [582, 18, 150],
+      "size": [
+        722,
+        479,
+        18
+      ],
+      "at": [
+        582,
+        18,
+        150
+      ],
       "length": "z",
       "width": "y"
     },
     {
       "name": "D1 Dno",
       "material": "white",
-      "size": [564, 479, 18],
-      "at": [18, 18, 150],
+      "size": [
+        564,
+        479,
+        18
+      ],
+      "at": [
+        18,
+        18,
+        150
+      ],
       "length": "x",
       "width": "y"
-    },
-    {
-      "name": "G1 Góra",
-      "material": "white",
-      "size": [564, 479, 18],
-      "at": [18, 18, 882],
-      "length": "x",
-      "width": "y"
-    },
-    {
-      "name": "S1 Półka",
-      "material": "white",
-      "size": [562, 450, 18],
-      "at": [19, 30, 516],
-      "length": "x",
-      "width": "y"
-    },
-    {
-      "name": "F1 Drzwi lewe",
-      "material": "dab",
-      "size": [746, 297, 18],
-      "at": [2, 0, 152],
-      "length": "z",
-      "width": "x"
-    },
-    {
-      "name": "F2 Drzwi prawe",
-      "material": "dab",
-      "size": [746, 297, 18],
-      "at": [301, 0, 152],
-      "length": "z",
-      "width": "x"
     },
     {
       "name": "T1 Plecy",
       "material": "hdf",
-      "size": [750, 600, 3],
-      "at": [0, 497, 150],
+      "size": [
+        722,
+        600,
+        3
+      ],
+      "at": [
+        0,
+        497,
+        150
+      ],
       "length": "z",
       "width": "x"
+    },
+    {
+      "name": "G1 Blat laminowany 28 mm",
+      "material": "blat",
+      "size": [
+        600,
+        500,
+        28
+      ],
+      "at": [
+        0,
+        0,
+        872
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "F1 Front",
+      "material": "dab",
+      "size": [
+        718,
+        596,
+        18
+      ],
+      "at": [
+        2,
+        0,
+        152
+      ],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "U1 Uchwyt - drążek 300 mm",
+      "material": "handle",
+      "hardware": "Uchwyt czarny 300 mm",
+      "size": [
+        300,
+        14,
+        14
+      ],
+      "at": [
+        552,
+        -34,
+        500
+      ],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "U2 Uchwyt - dystans dolny",
+      "material": "handle",
+      "hardware": "Uchwyt czarny 300 mm (dystans)",
+      "size": [
+        20,
+        20,
+        16
+      ],
+      "at": [
+        549,
+        -20,
+        540
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "U3 Uchwyt - dystans górny",
+      "material": "handle",
+      "hardware": "Uchwyt czarny 300 mm (dystans)",
+      "size": [
+        20,
+        20,
+        16
+      ],
+      "at": [
+        549,
+        -20,
+        744
+      ],
+      "length": "x",
+      "width": "y"
     },
     {
       "name": "L1 Nóżka przednia lewa",
       "called": "L1 Nóżka Hettich 150",
       "material": "legs",
-      "hardware": "Nóżka Hettich 150–165 mm",
-      "size": [150, 40, 40],
-      "at": [40, 55, 0],
+      "hardware": "Nóżka Hettich 150-165 mm",
+      "size": [
+        150,
+        40,
+        40
+      ],
+      "at": [
+        40,
+        55,
+        0
+      ],
       "length": "z",
       "width": "x"
     },
@@ -119,9 +298,17 @@
       "name": "L2 Nóżka przednia prawa",
       "called": "L1 Nóżka Hettich 150",
       "material": "legs",
-      "hardware": "Nóżka Hettich 150–165 mm",
-      "size": [150, 40, 40],
-      "at": [520, 55, 0],
+      "hardware": "Nóżka Hettich 150-165 mm",
+      "size": [
+        150,
+        40,
+        40
+      ],
+      "at": [
+        520,
+        55,
+        0
+      ],
       "length": "z",
       "width": "x"
     },
@@ -129,9 +316,17 @@
       "name": "L3 Nóżka tylna lewa",
       "called": "L1 Nóżka Hettich 150",
       "material": "legs",
-      "hardware": "Nóżka Hettich 150–165 mm",
-      "size": [150, 40, 40],
-      "at": [40, 420, 0],
+      "hardware": "Nóżka Hettich 150-165 mm",
+      "size": [
+        150,
+        40,
+        40
+      ],
+      "at": [
+        40,
+        420,
+        0
+      ],
       "length": "z",
       "width": "x"
     },
@@ -139,11 +334,1531 @@
       "name": "L4 Nóżka tylna prawa",
       "called": "L1 Nóżka Hettich 150",
       "material": "legs",
-      "hardware": "Nóżka Hettich 150–165 mm",
-      "size": [150, 40, 40],
-      "at": [520, 420, 0],
+      "hardware": "Nóżka Hettich 150-165 mm",
+      "size": [
+        150,
+        40,
+        40
+      ],
+      "at": [
+        520,
+        420,
+        0
+      ],
       "length": "z",
       "width": "x"
+    },
+    {
+      "name": "P1 Prowadnica lewa 450 mm",
+      "called": "P1 Prowadnica 450 mm",
+      "material": "runners",
+      "hardware": "Prowadnica teleskopowa 450 mm (para)",
+      "size": [
+        450,
+        18,
+        45
+      ],
+      "at": [
+        20,
+        35,
+        180
+      ],
+      "length": "y",
+      "width": "x"
+    },
+    {
+      "name": "P2 Prowadnica prawa 450 mm",
+      "called": "P1 Prowadnica 450 mm",
+      "material": "runners",
+      "hardware": "Prowadnica teleskopowa 450 mm (para)",
+      "size": [
+        450,
+        18,
+        45
+      ],
+      "at": [
+        562,
+        35,
+        180
+      ],
+      "length": "y",
+      "width": "x"
+    },
+    {
+      "name": "K01 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        55,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K02 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        469,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K03 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K04 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K05 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        55,
+        355
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K06 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        469,
+        355
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K07 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        61,
+        355
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K08 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        61,
+        355
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K09 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        55,
+        485
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K10 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        469,
+        485
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K11 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        61,
+        485
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K12 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        61,
+        485
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K13 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        55,
+        615
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K14 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        469,
+        615
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K15 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        61,
+        615
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K16 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        61,
+        615
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K17 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        55,
+        739
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K18 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        530,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        469,
+        739
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K19 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        61,
+        739
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K20 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        61,
+        739
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K21 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K22 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K23 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        75.3076923076923,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K24 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        75.3076923076923,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K25 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        115.61538461538461,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K26 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        115.61538461538461,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K27 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        155.9230769230769,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K28 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        155.9230769230769,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K29 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        196.23076923076923,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K30 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        196.23076923076923,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K31 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        236.53846153846155,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K32 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        236.53846153846155,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K33 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        276.8461538461538,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K34 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        276.8461538461538,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K35 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        317.15384615384613,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K36 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        317.15384615384613,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K37 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        357.46153846153845,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K38 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        357.46153846153845,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K39 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        397.7692307692308,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K40 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        397.7692307692308,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K41 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        438.0769230769231,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K42 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        438.0769230769231,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K43 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        478.38461538461536,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K44 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        478.38461538461536,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K45 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        518.6923076923076,
+        55,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K46 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        518.6923076923076,
+        469,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K47 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        101,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K48 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        101,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K49 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        147,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K50 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        147,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K51 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        193,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K52 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        193,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K53 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        239,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K54 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        239,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K55 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        285,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K56 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        285,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K57 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        331,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K58 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        331,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K59 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        377,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K60 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        377,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K61 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        35,
+        423,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K62 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        508,
+        6,
+        6
+      ],
+      "at": [
+        559,
+        423,
+        231
+      ],
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K63 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        80.66666666666667,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K64 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        126,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K65 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        171.33333333333331,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K66 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        216.66666666666666,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K67 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        262,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K68 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        307.33333333333337,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K69 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        352.6666666666667,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K70 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        398,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K71 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        518,
+        6,
+        6
+      ],
+      "at": [
+        41,
+        443.3333333333333,
+        225
+      ],
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K72 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        61.54545454545455,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K73 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        108.63636363636364,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K74 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        155.72727272727275,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K75 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        202.8181818181818,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K76 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        249.9090909090909,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K77 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        297,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K78 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        344.09090909090907,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K79 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        391.1818181818182,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K80 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        438.27272727272725,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K81 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        485.3636363636364,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+    },
+    {
+      "name": "K82 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        408,
+        6,
+        6
+      ],
+      "at": [
+        532.4545454545455,
+        61,
+        225
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy 530 × 420 × 520",
+      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
     }
   ],
   "joints": [
@@ -151,32 +1866,44 @@
       "kind": "dowels",
       "part": "D1 Dno",
       "into": "B1 Bok lewy",
-      "options": { "count": 2, "diameter": 8, "depth": 15 }
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
     },
     {
       "kind": "dowels",
       "part": "D1 Dno",
       "into": "B2 Bok prawy",
-      "options": { "count": 2, "diameter": 8, "depth": 15 }
-    },
-    {
-      "kind": "dowels",
-      "part": "G1 Góra",
-      "into": "B1 Bok lewy",
-      "options": { "count": 2, "diameter": 8, "depth": 15 }
-    },
-    {
-      "kind": "dowels",
-      "part": "G1 Góra",
-      "into": "B2 Bok prawy",
-      "options": { "count": 2, "diameter": 8, "depth": 15 }
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
     }
   ],
   "tags": [
-    { "name": "Drzwi", "folder": true },
-    { "name": "Front lewy", "inside": "Drzwi" },
-    { "name": "Front prawy", "inside": "Drzwi" },
-    { "name": "Nóżki" }
+    {
+      "name": "Drzwi",
+      "folder": true
+    },
+    {
+      "name": "Front",
+      "inside": "Drzwi"
+    },
+    {
+      "name": "Blat"
+    },
+    {
+      "name": "Nóżki"
+    },
+    {
+      "name": "Kosz"
+    },
+    {
+      "name": "Prowadnice"
+    }
   ],
   "groups": [
     {
@@ -185,22 +1912,26 @@
         "B1 Bok lewy",
         "B2 Bok prawy",
         "D1 Dno",
-        "G1 Góra",
-        "S1 Półka",
         "T1 Plecy"
       ]
     },
     {
-      "name": "Front lewy",
-      "parts": ["F1 Drzwi lewe"],
-      "moves": true,
-      "tag": "Front lewy"
+      "name": "Blat",
+      "parts": [
+        "G1 Blat laminowany 28 mm"
+      ],
+      "tag": "Blat"
     },
     {
-      "name": "Front prawy",
-      "parts": ["F2 Drzwi prawe"],
+      "name": "Front",
+      "parts": [
+        "F1 Front",
+        "U1 Uchwyt - drążek 300 mm",
+        "U2 Uchwyt - dystans dolny",
+        "U3 Uchwyt - dystans górny"
+      ],
       "moves": true,
-      "tag": "Front prawy"
+      "tag": "Front"
     },
     {
       "name": "Nóżki",
@@ -211,6 +1942,102 @@
         "L4 Nóżka tylna prawa"
       ],
       "tag": "Nóżki"
+    },
+    {
+      "name": "Prowadnice",
+      "parts": [
+        "P1 Prowadnica lewa 450 mm",
+        "P2 Prowadnica prawa 450 mm"
+      ],
+      "tag": "Prowadnice"
+    },
+    {
+      "name": "Kosz",
+      "parts": [
+        "K01 Kosz kratowy",
+        "K02 Kosz kratowy",
+        "K03 Kosz kratowy",
+        "K04 Kosz kratowy",
+        "K05 Kosz kratowy",
+        "K06 Kosz kratowy",
+        "K07 Kosz kratowy",
+        "K08 Kosz kratowy",
+        "K09 Kosz kratowy",
+        "K10 Kosz kratowy",
+        "K11 Kosz kratowy",
+        "K12 Kosz kratowy",
+        "K13 Kosz kratowy",
+        "K14 Kosz kratowy",
+        "K15 Kosz kratowy",
+        "K16 Kosz kratowy",
+        "K17 Kosz kratowy",
+        "K18 Kosz kratowy",
+        "K19 Kosz kratowy",
+        "K20 Kosz kratowy",
+        "K21 Kosz kratowy",
+        "K22 Kosz kratowy",
+        "K23 Kosz kratowy",
+        "K24 Kosz kratowy",
+        "K25 Kosz kratowy",
+        "K26 Kosz kratowy",
+        "K27 Kosz kratowy",
+        "K28 Kosz kratowy",
+        "K29 Kosz kratowy",
+        "K30 Kosz kratowy",
+        "K31 Kosz kratowy",
+        "K32 Kosz kratowy",
+        "K33 Kosz kratowy",
+        "K34 Kosz kratowy",
+        "K35 Kosz kratowy",
+        "K36 Kosz kratowy",
+        "K37 Kosz kratowy",
+        "K38 Kosz kratowy",
+        "K39 Kosz kratowy",
+        "K40 Kosz kratowy",
+        "K41 Kosz kratowy",
+        "K42 Kosz kratowy",
+        "K43 Kosz kratowy",
+        "K44 Kosz kratowy",
+        "K45 Kosz kratowy",
+        "K46 Kosz kratowy",
+        "K47 Kosz kratowy",
+        "K48 Kosz kratowy",
+        "K49 Kosz kratowy",
+        "K50 Kosz kratowy",
+        "K51 Kosz kratowy",
+        "K52 Kosz kratowy",
+        "K53 Kosz kratowy",
+        "K54 Kosz kratowy",
+        "K55 Kosz kratowy",
+        "K56 Kosz kratowy",
+        "K57 Kosz kratowy",
+        "K58 Kosz kratowy",
+        "K59 Kosz kratowy",
+        "K60 Kosz kratowy",
+        "K61 Kosz kratowy",
+        "K62 Kosz kratowy",
+        "K63 Kosz kratowy",
+        "K64 Kosz kratowy",
+        "K65 Kosz kratowy",
+        "K66 Kosz kratowy",
+        "K67 Kosz kratowy",
+        "K68 Kosz kratowy",
+        "K69 Kosz kratowy",
+        "K70 Kosz kratowy",
+        "K71 Kosz kratowy",
+        "K72 Kosz kratowy",
+        "K73 Kosz kratowy",
+        "K74 Kosz kratowy",
+        "K75 Kosz kratowy",
+        "K76 Kosz kratowy",
+        "K77 Kosz kratowy",
+        "K78 Kosz kratowy",
+        "K79 Kosz kratowy",
+        "K80 Kosz kratowy",
+        "K81 Kosz kratowy",
+        "K82 Kosz kratowy"
+      ],
+      "tag": "Kosz"
     }
   ]
 }
