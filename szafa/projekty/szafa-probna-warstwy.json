@@ -1,0 +1,450 @@
+{
+  "name": "Szafa pr?bna 1200?2400?600 - fronty na warstwach (tagach)",
+  "units": "mm",
+  "kerf": 3,
+  "materials": [
+    {
+      "id": "white",
+      "name": "Biała płyta 18 mm",
+      "kind": "sheet",
+      "color": [
+        236,
+        232,
+        224
+      ],
+      "stock": {
+        "thicknesses": [
+          18
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
+      }
+    },
+    {
+      "id": "hdf",
+      "name": "HDF 3 mm",
+      "kind": "sheet",
+      "color": [
+        181,
+        156,
+        122
+      ],
+      "stock": {
+        "thicknesses": [
+          3
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
+      }
+    },
+    {
+      "id": "dab",
+      "name": "Dąb naturalny 18 mm",
+      "kind": "sheet",
+      "color": [
+        205,
+        165,
+        110
+      ],
+      "stock": {
+        "thicknesses": [
+          18
+        ],
+        "sheets": [
+          [
+            2800,
+            2070
+          ]
+        ]
+      }
+    }
+  ],
+  "parts": [
+    {
+      "name": "B1 Bok lewy",
+      "material": "white",
+      "size": [
+        2400,
+        597,
+        18
+      ],
+      "at": [
+        0,
+        0,
+        0
+      ],
+      "length": "z",
+      "width": "y"
+    },
+    {
+      "name": "B2 Bok prawy",
+      "material": "white",
+      "size": [
+        2400,
+        597,
+        18
+      ],
+      "at": [
+        1182,
+        0,
+        0
+      ],
+      "length": "z",
+      "width": "y"
+    },
+    {
+      "name": "P1 Przegroda",
+      "material": "white",
+      "size": [
+        2284,
+        597,
+        18
+      ],
+      "at": [
+        591,
+        0,
+        98
+      ],
+      "length": "z",
+      "width": "y"
+    },
+    {
+      "name": "D1 Dno",
+      "material": "white",
+      "size": [
+        1164,
+        597,
+        18
+      ],
+      "at": [
+        18,
+        0,
+        80
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "G1 Góra",
+      "material": "white",
+      "size": [
+        1164,
+        597,
+        18
+      ],
+      "at": [
+        18,
+        0,
+        2382
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "C1 Cokół",
+      "material": "white",
+      "size": [
+        1164,
+        80,
+        18
+      ],
+      "at": [
+        18,
+        0,
+        0
+      ],
+      "length": "x",
+      "width": "z"
+    },
+    {
+      "name": "S1 Półka lewa 1",
+      "called": "S1 Półka",
+      "material": "white",
+      "size": [
+        571,
+        587,
+        18
+      ],
+      "at": [
+        19,
+        0,
+        656
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "S2 Półka lewa 2",
+      "called": "S1 Półka",
+      "material": "white",
+      "size": [
+        571,
+        587,
+        18
+      ],
+      "at": [
+        19,
+        0,
+        1231
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "S3 Półka lewa 3",
+      "called": "S1 Półka",
+      "material": "white",
+      "size": [
+        571,
+        587,
+        18
+      ],
+      "at": [
+        19,
+        0,
+        1806
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "S4 Półka prawa 1",
+      "called": "S1 Półka",
+      "material": "white",
+      "size": [
+        571,
+        587,
+        18
+      ],
+      "at": [
+        610,
+        0,
+        656
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "S5 Półka prawa 2",
+      "called": "S1 Półka",
+      "material": "white",
+      "size": [
+        571,
+        587,
+        18
+      ],
+      "at": [
+        610,
+        0,
+        1231
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "S6 Półka prawa 3",
+      "called": "S1 Półka",
+      "material": "white",
+      "size": [
+        571,
+        587,
+        18
+      ],
+      "at": [
+        610,
+        0,
+        1806
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "T1 Plecy HDF",
+      "material": "hdf",
+      "size": [
+        2316,
+        1196,
+        3
+      ],
+      "at": [
+        2,
+        597,
+        82
+      ],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "F1 Drzwi lewe",
+      "material": "dab",
+      "size": [
+        2318,
+        598,
+        18
+      ],
+      "at": [
+        1,
+        -18,
+        81
+      ],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "F2 Drzwi prawe",
+      "material": "dab",
+      "size": [
+        2318,
+        598,
+        18
+      ],
+      "at": [
+        601,
+        -18,
+        81
+      ],
+      "length": "z",
+      "width": "x"
+    }
+  ],
+  "groups": [
+    {
+      "name": "Korpus szafy próbnej 1200×2400×600",
+      "parts": [
+        "B1 Bok lewy",
+        "B2 Bok prawy",
+        "P1 Przegroda",
+        "D1 Dno",
+        "G1 Góra",
+        "C1 Cokół",
+        "S1 Półka lewa 1",
+        "S2 Półka lewa 2",
+        "S3 Półka lewa 3",
+        "S4 Półka prawa 1",
+        "S5 Półka prawa 2",
+        "S6 Półka prawa 3",
+        "T1 Plecy HDF"
+      ]
+    },
+    {
+      "name": "Front lewy",
+      "parts": [
+        "F1 Drzwi lewe"
+      ],
+      "moves": true,
+      "tag": "Front lewy"
+    },
+    {
+      "name": "Front prawy",
+      "parts": [
+        "F2 Drzwi prawe"
+      ],
+      "moves": true,
+      "tag": "Front prawy"
+    }
+  ],
+  "joints": [
+    {
+      "kind": "dowels",
+      "part": "D1 Dno",
+      "into": "B1 Bok lewy",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "D1 Dno",
+      "into": "B2 Bok prawy",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "G1 Góra",
+      "into": "B1 Bok lewy",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "G1 Góra",
+      "into": "B2 Bok prawy",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "P1 Przegroda",
+      "into": "D1 Dno",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "P1 Przegroda",
+      "into": "G1 Góra",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "C1 Cokół",
+      "into": "B1 Bok lewy",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    },
+    {
+      "kind": "dowels",
+      "part": "C1 Cokół",
+      "into": "B2 Bok prawy",
+      "options": {
+        "count": 2,
+        "diameter": 8,
+        "depth": 15
+      }
+    }
+  ],
+  "tags": [
+    {
+      "name": "Drzwi",
+      "folder": true
+    },
+    {
+      "name": "Front lewy",
+      "inside": "Drzwi"
+    },
+    {
+      "name": "Front prawy",
+      "inside": "Drzwi"
+    }
+  ]
+}

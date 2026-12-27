@@ -85,6 +85,16 @@ Oba fronty są obrócone o 90° na zewnątrz wokół pionowych osi zawiasów (x 
 
 - **Brak animacji otwierania drzwi:** WoodSketch 0.2.21 nie ma wbudowanego otwierania skrzydeł ani symulacji zawiasów. `moves: true` w grupie oznacza tylko „przedmiot ruchomy” (drawer/door) i wyłącza jego części z kontroli pracy drewna; nie tworzy osi obrotu ani animacji.
 - **Tag do ukrywania frontów:** w przepisie można dodać `"tags": [{ "name": "Fronty" }]` i na grupach `"tag": "Fronty"`, a każdy front dać jako osobną grupę (`Front lewy` z `F1 Drzwi lewe`, `Front prawy` z `F2 Drzwi prawe`, oba `moves: true`). W aplikacji panel **Tags** pozwala jednym kliknięciem ukryć/pokazać tag „Fronty” i zobaczyć wnętrze bez ruszania geometrii. `tags[].hidden: true` ustawia tag ukryty już przy otwarciu.
+- **Tagi jako warstwy — foldery (`folder: true`, `inside`):** można zrobić folder tagów i osobne tagi na każde skrzydło:
+  ```json
+  "tags": [
+    { "name": "Drzwi", "folder": true },
+    { "name": "Front lewy", "inside": "Drzwi" },
+    { "name": "Front prawy", "inside": "Drzwi" }
+  ]
+  ```
+  Grupy dostają `"tag": "Front lewy"` / `"tag": "Front prawy"`. W pliku `.woodsketch` tagi wyglądają tak: `{"name":"Drzwi","visible":true,"folder":true}`, `{"name":"Front lewy","visible":true,"parent":0}`, `{"name":"Front prawy","visible":true,"parent":0}`; instancje grup mają `"tag": 1` / `"tag": 2`. Ukrycie tagu-folder (`visible: false`) ukrywa wszystko w środku; `select --tag Drzwi` zwraca oba skrzydła, `select --tag "Front lewy"` tylko lewe. `render` nie rysuje geometrii z ukrytego tagu (sprawdzone na tym modelu).
+- **Gotowy model z warstwami:** `szafa/projekty/szafa-probna-warstwy.json` / `.woodsketch` (folder „Drzwi” + tagi „Front lewy”, „Front prawy”); rendery: `szafa-probna-warstwy-iso.png` (oba widoczne), `szafa-probna-warstwy-bez-prawego-iso.png` (ukryty prawy), `szafa-probna-warstwy-bez-drzwi-iso.png` (ukryty folder). Instrukcja w GUI: panel **Tags** (`+` nowy tag, ikona folderu z plusem nowy folder, przeciągnięcie lub prawy klik → *Move to* przenosi tag do folderu, oko pokazuje/ukrywa, prawy klik → *Select All Tagged*); tag przypisuje się w **Entity Info** zaznaczonej grupy/komponentu (nigdy do ścian/krawędzi). Tagi-folderów nie da się przypisać do obiektu — tylko zwykłe tagi w środku.
 - **Ręczne otwarcie w GUI:** zaznacz grupę skrzydła w Outlinerze, naciśnij `Q` (Rotate), wybierz pionową oś (strzałka w górę / niebieska wg podpowiedzi narzędzia) i punkt na osi zawiasu, wpisz `90` i Enter. To obraca geometrię w rysunku (Ctrl+Z cofa).
 - **Ograniczenie przepisu:** `PartSpec` to zawsze prostopadłościan wyrównany do osi (brak pola obrotu pojedynczej części); `copies[].turn` obraca tylko kopie o kąt w stopniach wokół Z. Dlatego otwarte na 90° skrzydła w przepisie to nowe współrzędne prostopadłościanów (`width: "y"`), a nie obrócona kopia. Do kątów innych niż 90° użyć Rotate w programie albo osobnego narzędzia.
 - **Rendery:** `render` nie pokazuje ukrytych tagów w inny sposób niż zwykłą geometrię; do podglądu otwartego wnętrza potrzebny jest osobny model z obróconymi skrzydłami.
