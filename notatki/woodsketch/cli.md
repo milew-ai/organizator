@@ -60,11 +60,12 @@ $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
 
 ## Jedyny rysunek szafki w repo
 
-Stan po porządkach 27.12.2026: w `szafa/projekty/` jest **jeden** aktualny rysunek — `szafka-lazienkowa-600x500x900.woodsketch`. Poprzedni model próbny 1200×2400 z drzwiami na warstwach został usunięty; jego obliczenia testowe zostały na stronie `szafa/programy/05-proba-szafy.html`.
+Stan po porządkach 27.12.2026: w `szafa/projekty/szafka-lazienkowa/` jest **jeden** aktualny rysunek — `szafka-lazienkowa-600x500x900.woodsketch` — i **dwie** wizualizacje PNG (zasada w `szafa/projekty/szafka-lazienkowa/AGENTS.md`). Poprzedni model próbny 1200×2400 z drzwiami na warstwach został usunięty; jego obliczenia testowe zostały na stronie `szafa/programy/05-proba-szafy.html`.
 
-- przepis: `szafa/projekty/szafka-lazienkowa-600x500x900.json`
-- model: `szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch`
-- render: `szafa/projekty/szafka-lazienkowa-600x500x900-iso.png`
+- przepis: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.json`
+- model: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch`
+- wizualizacja z otwartymi drzwiami: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png`
+- wizualizacja z zamkniętymi drzwiami: `szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png`
 
 Model szafki łazienkowej 600×500×900 mm (wymiary z drzwiami i nóżkami) ma 8 płyt + 4 nóżki:
 
@@ -91,11 +92,12 @@ W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"
 - **Brak animacji otwierania drzwi w WoodSketch 0.2.21:** `moves: true` tylko wyłącza grupę z kontroli pracy drewna; nie ma zawiasów, klatek ani osi obrotu. `Camera → Walk` to tylko tryb chodzenia kamerą (nie otwiera drzwi, bez kolizji, nie zapisuje ścieżki).
 - **Ręczne otwarcie:** zaznacz grupę skrzydła w Outlinerze, naciśnij `Q` (Rotate), wybierz pionową oś i punkt na osi zawiasu, wpisz kąt (np. `90`) i Enter; `Ctrl+Z` cofa.
 - **Co piszą użytkownicy:** dyskusja Q&A #34 „what is the best way to use tags” (7–9.12.2026): użytkownik **forsakenhug** opisuje tag jako „light switch” — grupę drzwi przypisać do tagu `Doors` i klikać oko w panelu Tags, żeby zobaczyć wnętrze bez usuwania czy przesuwania geometrii. Autor **FMastro** potwierdza i dodaje, że ukrycie tagu usuwa części z listy cięć, diagramów i kontroli ruchu drewna; w przykładowym domu z próbek WoodSketch drzwi są domyślnie ukryte. Na liście planów są „SketchUp scenes and cameras”, ale nie ma animacji zawiasów; w zgłoszeniu #15 animacja jest wspomniana jako możliwa „później”. Changelog 0.2.22 też nie dodaje otwierania drzwi.
-- **Animacja poza programem (usunięta):** `.woodsketch` to JSON, więc w poprzednim modelu 1200×2400 dało się obrócić transformy skrzydeł wokół osi zawiasów (x = 0 i x = 1200 mm, y = 0), wyrenderować klatki przez CLI i złożyć MP4/GIF. Takie klatki, film GIF/MP4, odtwarzacz na stronie i dodatkowe rendery zostały usunięte 27.12.2026 — w repo ma zostać tylko jeden aktualny rysunek szafki.
+- **Animacja poza programem (usunięta):** `.woodsketch` to JSON, więc w poprzednim modelu 1200×2400 dało się obrócić transformy skrzydeł wokół osi zawiasów (x = 0 i x = 1200 mm, y = 0), wyrenderować klatki przez CLI i złożyć MP4/GIF. Takie klatki, film GIF/MP4 i odtwarzacz na stronie zostały usunięte 27.12.2026. W repo zostaje jeden aktualny model szafki i **dwie** wymagane wizualizacje PNG: drzwi otwarte na boki oraz drzwi zamknięte. Otwartą wizualizację generuje się z kopii JSON z obróconymi skrzydłami o 100° wokół zawiasów (lewy x = 2 mm, prawy x = 598 mm, y = 0, z = 152 mm); sam plik `.woodsketch` pozostaje zamknięty.
 
 ```powershell
 $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
-& $cli build szafa/projekty/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch
-& $cli render szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa-600x500x900-iso.png --view iso --size 1400x1000 --no-axes
-& $cli select szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi
+& $cli build szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch
+& $cli render szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png --view iso --size 1400x1000 --no-axes
+& $cli render <kopia-z-otwartymi-drzwiami>.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png --view iso --size 1400x1000 --no-axes
+& $cli select szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi
 ```

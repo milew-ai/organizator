@@ -74,13 +74,16 @@
 
 <h2 id="4-model-w-woodsketch">4. Model w WoodSketch</h2>
 <ul class="tight">
-<li><a href="../projekty/szafka-lazienkowa-600x500x900.woodsketch">Model WoodSketch (.woodsketch)</a> · <a href="../projekty/szafka-lazienkowa-600x500x900.json">Przepis JSON</a> · <a href="../projekty/szafka-lazienkowa-600x500x900-iso.png">Render izometryczny</a>. To jedyny rysunek szafki w repozytorium; model próbny 1200 × 2400 z poprzedniej wersji został usunięty, a jego obliczenia zostały na stronie <a href="05-proba-szafy.html">próby liczbowej</a>.</li>
+<li><a href="../projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch">Model WoodSketch (.woodsketch)</a> · <a href="../projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.json">Przepis JSON</a> · <a href="../projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png">PNG z otwartymi drzwiami</a> · <a href="../projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png">PNG z zamkniętymi drzwiami</a>. To jedyny rysunek szafki w repozytorium (folder <code>szafa/projekty/szafka-lazienkowa/</code>); model próbny 1200 × 2400 z poprzedniej wersji został usunięty, a jego obliczenia zostały na stronie <a href="05-proba-szafy.html">próby liczbowej</a>.</li>
 <li><strong>Zakres:</strong> 8 płyt (5 białych, 2 dębowe drzwi, 1 HDF) + 4 nóżki jako okucia. Nóżki są w modelu uproszczonymi prostopadłościanami 40 × 40 × 150 mm; rzeczywista nóżka ma płytkę montażową i gwint regulacyjny, więc otwory sprawdź z kartą produktu.</li>
 <li><strong>Drzwi na warstwach (tagach):</strong> skrzydła to osobne grupy na tagach <strong>Front lewy</strong> i <strong>Front prawy</strong> w folderze <strong>Drzwi</strong>; korpus jest bez tagu, a nóżki mają tag <strong>Nóżki</strong>. Oba skrzydła mają <code>moves: true</code> i te same wymiary; lista cięć się nie zmienia, dopóki tagi są widoczne.</li>
 <li><strong>Panel Tags:</strong> <strong>Window → Default Tray → Tags</strong> (checkbox; alternatywnie <em>Show Tray</em> i <em>Show All Panels</em>). W menu <strong>Tools</strong> nie ma Default Tray ani Tags.</li>
 <li><strong>Brak animacji w 0.2.21:</strong> <code>moves: true</code> tylko wyłącza grupę z kontroli pracy drewna. Zamiast tego ukrywa się tagi (oko przy folderze <strong>Drzwi</strong> chowa oba skrzydła i odsłania wnętrze z półką), a ręcznie można obrócić grupę narzędziem Rotate (<code>Q</code>) wokół osi zawiasu; <code>Ctrl+Z</code> cofa.</li>
 </ul>
-<p><img src="../projekty/szafka-lazienkowa-600x500x900-iso.png" alt="Szafka łazienkowa 600 × 500 × 900 mm z dębowymi drzwiami i czterema czarnymi nóżkami w WoodSketch — widok izometryczny" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<p><strong>Wizualizacje szafki (zgodnie z zasadą w <code>szafa/projekty/szafka-lazienkowa/AGENTS.md</code>): dwie PNG — drzwi otwarte na boki i drzwi zamknięte.</strong></p>
+<p><img src="../projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png" alt="Szafka łazienkowa 600 × 500 × 900 mm z dębowymi drzwiami otwartymi na boki; widać wnętrze z półką i cztery czarne nóżki" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<p><img src="../projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png" alt="Szafka łazienkowa 600 × 500 × 900 mm z zamkniętymi dębowymi drzwiami i czterema czarnymi nóżkami" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<p>Render z otwartymi drzwiami powstaje z kopii modelu: skrzydła są obracane o 100° na zewnątrz wokół zawiasów (lewy x = 2 mm, prawy x = 598 mm), a plik <code>.woodsketch</code> w repozytorium pozostaje w stanie zamkniętym.</p>
 <h3 id="drzwi-na-tagach">Jak ukryć drzwi i zobaczyć środek</h3>
 <ol class="tight">
 <li>Otwórz <code>szafka-lazienkowa-600x500x900.woodsketch</code> w WoodSketch przez <em>File → Open</em> (albo uruchamiając plik z Eksploratora).</li>
@@ -101,9 +104,10 @@
   { "name": "Front prawy", "parts": ["F2 Drzwi prawe"], "moves": true, "tag": "Front prawy" },
   { "name": "Nóżki", "parts": ["L1 Nóżka przednia lewa", "L2 Nóżka przednia prawa", "L3 Nóżka tylna lewa", "L4 Nóżka tylna prawa"], "tag": "Nóżki" }
 ]</code></pre>
-<pre class="code"><code>woodsketch-cli build szafa/projekty/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch
-woodsketch-cli render szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa-600x500x900-iso.png --view iso --size 1400x1000 --no-axes
-woodsketch-cli select szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi</code></pre>
+<pre class="code"><code>woodsketch-cli build szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch
+woodsketch-cli render szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-zamknieta.png --view iso --size 1400x1000 --no-axes
+woodsketch-cli render <kopia-z-otwartymi-drzwiami>.woodsketch -o szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900-otwarta.png --view iso --size 1400x1000 --no-axes
+woodsketch-cli select szafa/projekty/szafka-lazienkowa/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi</code></pre>
 <p>W przepisie <code>"hidden": true</code> przy tagu lub folderze oznacza, że część startuje ukryta. <code>summary</code> i <code>cutlist</code> CLI pokazują wymiary w calach, choć przepis ma <code>"units": "mm"</code> — przeliczaj mm = cale × 25,4 albo czytaj wymiary z przepisu. Szczegółowe notatki: <code>notatki/woodsketch/cli.md</code>.</p>
 
 <h2 id="5-biblioteki-elementow">5. Czy można tworzyć biblioteki nóżek i pobierać gotowe?</h2>
