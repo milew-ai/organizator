@@ -60,100 +60,28 @@ F1;DAB;18;2318;598;1
 F2;DAB;18;2318;598;1
 T1;HDF;3;2316;1196;1</code></pre>
 <h2 id="3-model-3d-szafy-w-woodsketch">3. Model 3D szafy próbnej w WoodSketch</h2>
-<p><strong>Co zbudowałem:</strong> najpierw korpus szafy próbnej 1200 × 2400 × 600 mm (bez frontów), a potem pełny zestaw 15 elementów z tabeli — z dwiema płytami drzwiowymi F1/F2. Modele powstały przez <code>woodsketch-cli</code> z przepisu JSON 26 grudnia 2026 r. i przechodzą walidację bez błędów. To rysunki robocze, nie zamówienie.</p>
+<p><strong>Co zbudowałem:</strong> korpus szafy próbnej 1200 × 2400 × 600 mm i pełny zestaw 15 elementów z tabeli — z dwiema płytami drzwiowymi F1/F2. <strong>W repozytorium jest teraz jeden rysunek szafy:</strong> <code>szafa-probna-warstwy.woodsketch</code> z drzwiami na warstwach (tagach); starsze wersje robocze (korpus bez frontów, fronty bez tagów, drzwi otwarte na stałe), dodatkowe rendery i klatki animacji zostały usunięte. Model powstał przez <code>woodsketch-cli</code> z przepisu JSON 26 grudnia 2026 r. i przechodzi walidację bez błędów. To rysunek roboczy, nie zamówienie.</p>
 <p><strong>Założenia korpusu:</strong> boki pełnej wysokości 2400 mm, góra i dno między bokami (1164 × 597 × 18 mm), dno na wysokości 80 mm nad podłogą, cokół 1164 × 80 × 18 mm z przodu, przegroda na środku (2284 × 597 × 18 mm) między dnem a górą, po 3 półki 571 × 587 × 18 mm w każdej z dwóch przegród (rozstaw równomierny — tabela z Tulzoo nie narzuca wysokości półek), plecy HDF 3 mm (2316 × 1196 × 3 mm) na tyle z 2 mm marginesem u góry i po bokach. Połączenia w modelu są propozycją: 8 złączy na kołki 8 × 30 mm (po 2 kołki: dno i góra z oboma bokami, przegroda z dnem i górą, cokół z bokami). Półki są ruchome (na podpórkach, bez połączeń w modelu), plecy HDF bez połączeń. Materiały: biała płyta 18 mm, dąb naturalny 18 mm (fronty), HDF 3 mm, arkusze testowe 2800 × 2070 mm, rzaz 3 mm.</p>
 <p><strong>Fronty — jak przewidziałem montaż:</strong> to <strong>dwie płyty</strong> F1 i F2, każda 2318 × 598 × 18 mm z dębu naturalnego 18 mm (łącznie 2,77 m² — mieszczą się na jednym arkuszu 2800 × 2070 mm). Ze względu na szerokość 598 mm (prawie połowa szerokości szafy) fronty muszą być <strong>nakładane na przód korpusu</strong>, a nie wpuszczane w otwory (te mają tylko 573 mm szerokości). W modelu leżą w płaszczyźnie y = −18…0 mm, czyli przed czołem korpusu. Przy szerokości 2 × 598 = 1196 mm zostaje 4 mm luzu — przyjąłem 1 mm przy bokach zewnętrznych i 2 mm między drzwiami (lewe x = 1…599 mm, prawe x = 601…1199 mm). Na wysokości drzwi mają 2318 mm; między cokołem (do 80 mm) a górą 2400 mm zostaje 2 mm — przyjąłem 1 mm od dołu i 1 mm od góry (z = 81…2399 mm). Te szczeliny to moja propozycja montażowa; jeśli chcesz równe 2 mm wszędzie, szerokość skrzydła trzeba zmienić na 597 mm albo dostosować do konkretnych zawiasów.</p>
 <p><strong>Ważne ostrzeżenie o głębokości:</strong> fronty nakładane dodają 18 mm z przodu, więc całkowita głębokość z drzwiami rośnie z 600 do <strong>618 mm</strong>. Jeśli 600 mm ma być wymiarem całej szafy razem z frontami, korpus trzeba skrócić o 18 mm (bok 579 mm, plecy i półki odpowiednio płytsze) albo zmienić sposób montażu frontów. Uchwyty wystają jeszcze bardziej — trzeba je uwzględnić w głębokości wnęki.</p>
-<p><strong>Jak zobaczyć środek szafy w WoodSketch (drzwi otwarte):</strong> WoodSketch 0.2.21 nie ma wbudowanej animacji otwierania skrzydeł ani zachowania zawiasów — grupa oznaczona jako ruchoma (<code>moves: true</code>) jest tylko wyłączona z kontroli pracy drewna. Można to obejść na trzy sposoby:</p>
-<ul class="tight">
-<li><strong>Ukryj fronty tagiem:</strong> w pliku z zamkniętymi drzwiami oba skrzydła są osobnymi grupami „Front lewy” i „Front prawy” na tagu <strong>Fronty</strong>. W panelu Tags wyłącz widoczność tagu Fronty (ikona oka) — drzwi znikną i od razu widać półki oraz przegrodę. Włącz tag z powrotem, by pokazać drzwi.</li>
-<li><strong>Gotowy model z otwartymi drzwiami:</strong> plik <code>szafa-probna-otwarte.woodsketch</code> ma oba skrzydła obrócone o 90° na zewnątrz wokół pionowych osi zawiasów (x = 0 i x = 1200 mm, y = 0). Widać wnętrze bez żadnych dodatkowych kliknięć. Wymiary cięcia się nie zmieniają — zmienia się tylko położenie frontów. Przy 90° skrzydła wystają 599 mm przed czoło korpusu, a całość zajmuje 1236 mm szerokości i 1199 mm głębokości.</li>
-<li><strong>Ręcznie w programie:</strong> w Outlinerze zaznacz grupę „Front lewy” albo „Front prawy”, naciśnij <code>Q</code> (Rotate), wybierz pionową oś obrotu (strzałka w górę / niebieska) i punkt na osi zawiasu, wpisz kąt (np. <code>90</code>) i zatwierdź Enterem. To obraca grupę w rysunku — <code>Ctrl+Z</code> cofa zmianę.</li>
-</ul>
-<p><strong>Odtworzenie otwierania drzwi (poza WoodSketch):</strong> sam WoodSketch 0.2.21 nie animuje zawiasów, ale plik <code>.woodsketch</code> to JSON z geometrią i transformacjami skrzydeł. Obróciłem w nim oba fronty wokół osi zawiasów w krokach co 5° (0–90°), wyrenderowałem 19 widoków przez <code>woodsketch-cli render</code> z ukrytym prostopadłościanem kadrującym (żeby kamera nie zmieniała przybliżenia) i złożyłem z nich animację. Suwak i przycisk poniżej odtwarzają gotowe klatki z WoodSketch — sam program nadal nie animuje drzwi.</p>
-<div class="door-player">
-  <img id="drzwi-obraz" src="../projekty/animacja/drzwi-000.png" width="1400" height="1000" alt="Model szafy próbnej w WoodSketch — drzwi otwierane od 0 do 90 stopni">
-  <div class="door-controls">
-    <button type="button" id="drzwi-przycisk" aria-controls="drzwi-obraz">Otwórz drzwi</button>
-    <label for="drzwi-suwa">Kąt otwarcia: <output id="drzwi-kat" for="drzwi-suwa">0°</output></label>
-    <input type="range" id="drzwi-suwa" min="0" max="90" step="5" value="0">
-  </div>
-</div>
-<p class="door-caption">0° — drzwi zamknięte, 90° — otwarte na zewnątrz. Przycisk odtwarza otwieranie i zamykanie klatek po kolei. <a href="../projekty/animacja/drzwi.mp4">Film MP4</a> · <a href="../projekty/animacja/drzwi.gif">Animacja GIF</a> · <a href="../projekty/animacja/drzwi-000.png">klatka 0°</a> · <a href="../projekty/animacja/drzwi-090.png">klatka 90°</a>.</p>
-<script>
-(function () {
-  var img = document.getElementById('drzwi-obraz');
-  var range = document.getElementById('drzwi-suwa');
-  var out = document.getElementById('drzwi-kat');
-  var btn = document.getElementById('drzwi-przycisk');
-  if (!img || !range || !out || !btn) return;
-  var max = 90, step = 5, frames = [];
-  for (var a = 0; a <= max; a += step) {
-    var n = ('000' + a).slice(-3);
-    var im = new Image();
-    im.src = '../projekty/animacja/drzwi-' + n + '.png';
-    frames.push(im.src);
-  }
-  var angle = 0, timer = null, direction = 1;
-  function updateButton() {
-    if (timer) btn.textContent = 'Zatrzymaj';
-    else if (angle >= max) btn.textContent = 'Zamknij drzwi';
-    else btn.textContent = 'Otwórz drzwi';
-  }
-  function show(value) {
-    angle = Math.max(0, Math.min(max, Number(value) || 0));
-    range.value = angle;
-    out.textContent = angle + '°';
-    img.src = frames[angle / step];
-    updateButton();
-  }
-  function stop() {
-    if (timer) { clearInterval(timer); timer = null; }
-    updateButton();
-  }
-  btn.addEventListener('click', function () {
-    if (timer) { stop(); return; }
-    direction = angle >= max ? -1 : 1;
-    timer = setInterval(function () {
-      var next = angle + direction * step;
-      if (next >= max) { next = max; show(next); stop(); return; }
-      if (next <= 0) { next = 0; show(next); stop(); return; }
-      show(next);
-    }, 55);
-    updateButton();
-  });
-  range.addEventListener('input', function () { stop(); show(range.value); });
-})();
-</script>
-<p><img src="../projekty/szafa-probna-fronty-iso.png" alt="Model izometryczny szafy próbnej z dwiema drewnianymi płytami frontowymi w WoodSketch" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
-<p><img src="../projekty/szafa-probna-fronty-front.png" alt="Widok z przodu szafy próbnej z dwiema płytami frontowymi w WoodSketch" style="max-width:420px;width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
-<p><strong>Model z otwartymi drzwiami (90°):</strong></p>
-<p><img src="../projekty/szafa-probna-otwarte-iso.png" alt="Model izometryczny szafy próbnej z drzwiami otwartymi na 90 stopni — widoczne półki i przegroda w WoodSketch" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
-<p><img src="../projekty/szafa-probna-otwarte-front.png" alt="Widok z przodu szafy próbnej z drzwiami otwartymi na 90 stopni — widoczne wnętrze w WoodSketch" style="max-width:420px;width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
-<p><img src="../projekty/szafa-probna-korpus-iso.png" alt="Model izometryczny korpusu szafy próbnej bez frontów w WoodSketch" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
-<p><strong>Pliki:</strong> wersja z zamkniętymi frontami: <a href="../projekty/szafa-probna-fronty.woodsketch">model .woodsketch</a> · <a href="../projekty/szafa-probna-fronty.json">przepis JSON</a> · <a href="../projekty/szafa-probna-fronty-iso.png">render izometryczny</a> · <a href="../projekty/szafa-probna-fronty-front.png">render z przodu</a>. Wersja z otwartymi drzwiami: <a href="../projekty/szafa-probna-otwarte.woodsketch">model .woodsketch</a> · <a href="../projekty/szafa-probna-otwarte.json">przepis JSON</a> · <a href="../projekty/szafa-probna-otwarte-iso.png">render izometryczny</a> · <a href="../projekty/szafa-probna-otwarte-front.png">render z przodu</a>. Wersja bez frontów: <a href="../projekty/szafa-probna-korpus.woodsketch">model .woodsketch</a> · <a href="../projekty/szafa-probna-korpus.json">przepis JSON</a> · <a href="../projekty/szafa-probna-korpus-iso.png">render izometryczny</a> · <a href="../projekty/szafa-probna-korpus-front.png">render z przodu</a>. Model otworzysz w programie WoodSketch przez <em>File → Open</em> (albo uruchamiając plik z Eksploratora).</p>
+<p><strong>Jak zobaczyć środek szafy w WoodSketch — drzwi na warstwach (tagach):</strong> WoodSketch 0.2.21 nie ma wbudowanej animacji otwierania skrzydeł ani zachowania zawiasów — grupa oznaczona jako ruchoma (<code>moves: true</code>) jest tylko wyłączona z kontroli pracy drewna. W tym programie „warstwy” nazywają się <strong>Tagi</strong> i to one służą do pokazywania lub ukrywania drzwi. W repozytorium jest teraz <strong>jeden rysunek szafy</strong>: <a href="../projekty/szafa-probna-warstwy.woodsketch">szafa-probna-warstwy.woodsketch</a> (<a href="../projekty/szafa-probna-warstwy.json">przepis JSON</a> · <a href="../projekty/szafa-probna-warstwy-iso.png">render izometryczny</a>). Pozostałe wersje robocze i klatki animacji zostały usunięte, żeby nie mnożyć plików.</p>
 <h3 id="warstwy-drzwi">Drzwi na warstwach (tagach) — gotowy rysunek i instrukcja</h3>
-<p><strong>Tak — w WoodSketch warstwy nazywają się Tagi.</strong> Przygotowałem osobny plik <a href="../projekty/szafa-probna-warstwy.woodsketch">szafa-probna-warstwy.woodsketch</a> (<a href="../projekty/szafa-probna-warstwy.json">przepis JSON</a>), w którym korpus jest bez tagu, a skrzydła są osobnymi grupami na dwóch tagach w folderze <strong>Drzwi</strong>: <strong>Front lewy</strong> (F1) i <strong>Front prawy</strong> (F2). Oba skrzydła nadal mają <code>moves: true</code> i te same wymiary; lista cięć się nie zmienia, dopóki tagi są widoczne.</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap;margin:12px 0">
-  <img src="../projekty/szafa-probna-warstwy-iso.png" alt="Szafa próbna z widocznymi oboma drzwiami — stan po otwarciu pliku" style="flex:1 1 240px;min-width:200px;height:auto;border:1px solid var(--line);border-radius:10px">
-  <img src="../projekty/szafa-probna-warstwy-bez-prawego-iso.png" alt="Szafa próbna z ukrytym tagiem Front prawy — widoczne lewe skrzydło i prawe wnętrze" style="flex:1 1 240px;min-width:200px;height:auto;border:1px solid var(--line);border-radius:10px">
-  <img src="../projekty/szafa-probna-warstwy-bez-drzwi-iso.png" alt="Szafa próbna z ukrytym folderem Drzwi — widoczne całe wnętrze" style="flex:1 1 240px;min-width:200px;height:auto;border:1px solid var(--line);border-radius:10px">
-</div>
-<p style="font-size:.88rem;color:var(--muted)">Od lewej: oba tagi widoczne · ukryty tylko tag <strong>Front prawy</strong> · ukryty folder <strong>Drzwi</strong> (oba skrzydła).</p>
-<h4>Jak używać gotowego rysunku</h4>
+<p>W modelu korpus jest bez tagu (zawsze widoczny), a skrzydła są osobnymi grupami na dwóch tagach w folderze <strong>Drzwi</strong>: <strong>Front lewy</strong> (F1) i <strong>Front prawy</strong> (F2). Oba skrzydła mają <code>moves: true</code> i te same wymiary; lista cięć się nie zmienia, dopóki tagi są widoczne.</p>
+<p><img src="../projekty/szafa-probna-warstwy-iso.png" alt="Szafa próbna 1200 × 2400 × 600 mm z dwoma drewnianymi drzwiami w WoodSketch — widok izometryczny" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<h4>Jak używać gotowego rysunku (sprawdzone w WoodSketch 0.2.21)</h4>
 <ol class="tight">
-<li>Otwórz <code>szafa-probna-warstwy.woodsketch</code> w WoodSketch przez <em>File → Open</em>.</li>
-<li>Włącz panel <strong>Tags</strong>: <em>Tools → Default Tray → Tags</em> (jeśli prawy panel jest zwinięty, najpierw <em>Show Tray</em>).</li>
-<li>Kliknij <strong>ikonę oka</strong> przy folderze <strong>Drzwi</strong> — znikną oba skrzydła i od razu zobaczysz półki oraz przegrodę. Drugie kliknięcie przywraca drzwi. To jest „wyłączenie warstwy” dla obu drzwi naraz.</li>
-<li>Kliknij strzałkę (caret) przy folderze <strong>Drzwi</strong>, żeby go rozwinąć, a potem oko przy <strong>Front lewy</strong> albo <strong>Front prawy</strong> — ukryjesz tylko jedno skrzydło.</li>
-<li>Prawy klik na folder lub tag daje <em>Select All Tagged</em> (folder zaznacza oba skrzydła); dwuklik na nazwę zmienia nazwę tagu, a prawy klik na tag → <em>Move to</em> przenosi go do folderu.</li>
+<li>Otwórz <code>szafa-probna-warstwy.woodsketch</code> w WoodSketch przez <em>File → Open</em> (albo uruchamiając plik z Eksploratora).</li>
+<li>Panel <strong>Tags</strong> jest w prawym panelu <strong>Default Tray</strong>. Jeśli go nie widzisz, wybierz <strong>Window → Default Tray → Tags</strong> (zaznacz checkbox) albo <strong>Window → Default Tray → Show Tray</strong>, a potem <strong>Show All Panels</strong>. <strong>Uwaga:</strong> Default Tray jest w menu <strong>Window</strong>, a nie w <strong>Tools</strong> — w menu Tools nie ma pozycji Default Tray ani Tags.</li>
+<li>W panelu Tags kliknij <strong>ikonę oka</strong> przy folderze <strong>Drzwi</strong> — znikną oba skrzydła i od razu zobaczysz półki oraz przegrodę. Drugie kliknięcie przywraca drzwi. To jest „wyłączenie warstwy” dla obu drzwi naraz. W Outlinerze ukryte grupy dostają dopisek <em>(hidden)</em>.</li>
+<li>Kliknij strzałkę (caret) przy folderze <strong>Drzwi</strong>, żeby go rozwinąć, a potem oko przy <strong>Front lewy</strong> albo <strong>Front prawy</strong> — ukryjesz tylko jedno skrzydło. Oko przy folderze działa na całą zawartość folderu, nawet gdy jest zwinięty.</li>
+<li>Prawy klik na folder lub tag daje <em>Select All Tagged</em> (folder zaznacza oba skrzydła); dwuklik na nazwę zmienia nazwę tagu, a prawy klik na tag → <em>Move to</em> przenosi go do folderu. Tag można też przeciągnąć na folder.</li>
 </ol>
 <h4>Jak zrobić to samemu w programie</h4>
 <ol class="tight">
 <li><strong>Osobne grupy:</strong> każde skrzydło musi być osobną grupą lub komponentem (nie jednym obiektem „drzwi”). Zaznacz geometrię skrzydła i naciśnij <code>Ctrl+G</code> (albo Outliner → <em>Group</em>) i nazwij grupy <code>Front lewy</code> / <code>Front prawy</code> w Outlinerze lub Entity Info.</li>
-<li><strong>Utwórz tagi:</strong> w panelu Tags kliknij <code>+</code> i wpisz <code>Front lewy</code>, potem zrób to samo dla <code>Front prawy</code>. Obok <code>+</code> jest ikona folderu z plusem — utwórz folder <code>Drzwi</code> i przeciągnij oba tagi na folder (albo prawy klik na tag → <em>Move to</em> → folder).</li>
-<li><strong>Przypisz tag do grupy:</strong> zaznacz w Outlinerze grupę <code>Front lewy</code>, w panelu <strong>Entity Info</strong> rozwiń pole tagu i wybierz <code>Drzwi / Front lewy</code>. Powtórz dla prawego skrzydła. Tag przypisuje się do całej grupy lub komponentu — nigdy do pojedynczych ścian czy krawędzi.</li>
-<li><strong>Włącz/wyłącz:</strong> w panelu Tags klikaj oko przy folderze <code>Drzwi</code> (oba drzwi razem) lub przy pojedynczych tagach. Zapisz plik — stan drzewa i widoczności tagów zostaje w rysunku.</li>
+<li><strong>Utwórz tagi:</strong> w panelu Tags kliknij <code>+</code> (tooltip „Add a tag”) i wpisz <code>Front lewy</code>, potem zrób to samo dla <code>Front prawy</code>. Obok <code>+</code> jest ikona folderu z plusem (tooltip „Add a folder”) — utwórz folder <code>Drzwi</code> i przeciągnij oba tagi na folder (albo prawy klik na tag → <em>Move to</em> → folder).</li>
+<li><strong>Przypisz tag do grupy:</strong> zaznacz w Outlinerze grupę <code>Front lewy</code>, w panelu <strong>Entity Info</strong> rozwiń pole tagu i wybierz <code>Drzwi / Front lewy</code>. Powtórz dla prawego skrzydła. Tag przypisuje się do całej grupy lub komponentu — nigdy do pojedynczych ścian czy krawędzi. Samego folderu <code>Drzwi</code> nie da się przypisać do obiektu — wybiera się tylko zwykłe tagi w środku.</li>
+<li><strong>Włącz/wyłącz:</strong> w panelu Tags klikaj oko przy folderze <code>Drzwi</code> (oba drzwi razem) lub przy pojedynczych tagach. Zapisz plik (<code>Ctrl+S</code>) — stan drzewa i widoczności tagów zostaje w rysunku.</li>
 </ol>
 <h4>To samo z przepisu JSON (CLI)</h4>
 <p>W <a href="../projekty/szafa-probna-warstwy.json">przepisie</a> wystarczy dodać folder tagów i przypisać tagi do grup:</p>
@@ -166,8 +94,9 @@ T1;HDF;3;2316;1196;1</code></pre>
   { "name": "Front lewy", "parts": ["F1 Drzwi lewe"], "moves": true, "tag": "Front lewy" },
   { "name": "Front prawy", "parts": ["F2 Drzwi prawe"], "moves": true, "tag": "Front prawy" }
 ]</code></pre>
-<p>Budowa: <code>woodsketch-cli build szafa/projekty/szafa-probna-warstwy.json -o szafa/projekty/szafa-probna-warstwy.woodsketch</code>. <code>select --tag Drzwi</code> znajduje oba skrzydła, a <code>select --tag "Front lewy"</code> tylko lewe. W przepisie <code>"hidden": true</code> przy tagu lub folderze oznacza, że część startuje ukryta.</p>
+<p>Budowa: <code>woodsketch-cli build szafa/projekty/szafa-probna-warstwy.json -o szafa/projekty/szafa-probna-warstwy.woodsketch</code>. <code>select --tag Drzwi</code> znajduje oba skrzydła, a <code>select --tag "Front lewy"</code> tylko lewe. W przepisie <code>"hidden": true</code> przy tagu lub folderze oznacza, że część startuje ukryta. Render z CLI: <code>woodsketch-cli render szafa/projekty/szafa-probna-warstwy.woodsketch -o szafa/projekty/szafa-probna-warstwy-iso.png --view iso --size 1400x1000 --no-axes</code>.</p>
 <p><strong>Ważne:</strong> ukrycie tagu nie usuwa geometrii — po prostu przestaje być rysowana, wybierana i liczona: ukryte skrzydła znikają też z listy cięć, diagramów i kontroli ruchu drewna (po włączeniu oka wracają). To zachowanie celowe, opisane przez autora programu w dyskusji #34.</p>
+<p><strong>Ręcznie w programie:</strong> zamiast tagów możesz zaznaczyć grupę „Front lewy” albo „Front prawy” w Outlinerze, nacisnąć <code>Q</code> (Rotate), wybrać pionową oś obrotu i punkt na osi zawiasu, wpisać kąt (np. <code>90</code>) i zatwierdzić Enterem. To obraca grupę w rysunku — <code>Ctrl+Z</code> cofa zmianę.</p>
 <p><strong>Lista cięć z modelu (mm):</strong></p>
 <div class="table-scroll"><table>
 <thead><tr><th>Materiał</th><th>Oznaczenie</th><th>Elementy</th><th style="text-align:right">Szt.</th><th style="text-align:right">Długość mm</th><th style="text-align:right">Szerokość mm</th><th style="text-align:right">Grubość mm</th></tr></thead>

@@ -41,15 +41,4 @@ footer{margin-top:22px;text-align:center;color:var(--muted);font-size:.8rem}
 .doc.index > p:first-of-type{font-size:1.02rem}
 .doc.index ol{margin-top:14px;counter-reset:chapter}
 .doc.index ol li{margin:8px 0}
-/* podglad otwierania drzwi */
-.door-player{margin:14px 0 8px}
-.door-player img{display:block;width:100%;height:auto;border:1px solid var(--line);border-radius:10px;background:#fff}
-.door-controls{display:flex;flex-wrap:wrap;gap:10px 14px;align-items:center;margin-top:10px}
-.door-controls button{appearance:none;border:1px solid var(--accent);background:var(--accent);color:#fff;font:inherit;font-weight:600;font-size:.9rem;padding:8px 16px;border-radius:999px;cursor:pointer}
-.door-controls button:hover{filter:brightness(1.06)}
-.door-controls button:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
-.door-controls label{font-size:.9rem;color:var(--muted);display:flex;gap:6px;align-items:center}
-.door-controls output{font-weight:700;color:var(--ink);min-width:2.6em;display:inline-block;text-align:right}
-.door-controls input[type=range]{flex:1 1 200px;min-width:160px;accent-color:var(--accent)}
-.door-caption{font-size:.88rem;color:var(--muted)}
 @media (max-width:600px){.wrap{padding:16px 10px 48px}.doc{padding:18px 16px 22px;border-radius:12px}.doc h1{font-size:1.45rem}.table-scroll{font-size:.84rem}}

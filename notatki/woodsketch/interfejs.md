@@ -1,6 +1,6 @@
 # WoodSketch — interfejs
 
-Stan: 25.12.2026, nowy pusty model „Untitled - WoodSketch”, okno zmaksymalizowane.
+Stan: 25–27.12.2026, WoodSketch 0.2.21, okno zmaksymalizowane. Ścieżki menu i panel Tags potwierdzone ponownie 27.12.2026 na modelu z warstwami.
 
 ## Rozdzielczość i współrzędne
 
@@ -14,8 +14,8 @@ Stan: 25.12.2026, nowy pusty model „Untitled - WoodSketch”, okno zmaksymaliz
 
 Kolejność: **File · Edit · View · Camera · Draw · Tools · Window · Help**
 
-Przybliżone środki (x, fizyczne 1920): File ≈ 28, Edit ≈ 83, View ≈ 140, Camera ≈ 197, Draw ≈ 255, Tools ≈ 333, Window ≈ 415, Help ≈ 495.
-Sprawdzone kliknięcia: **Draw ≈ (255, 43)**, **Tools ≈ (333, 43)** (wcześniej testowane w skali 1536: 204 i 266).
+Środki pozycji (x, fizyczne 1920, sprawdzone 27.12.2026): File ≈ 29, Edit ≈ 82, View ≈ 141, Camera ≈ 201, Draw ≈ 259, Tools ≈ 291, Window ≈ 357, Help ≈ 407.
+Sprawdzone kliknięcia: **Tools ≈ (290, 36)**, **Window ≈ (357, 36)**; w menu Window pozycja „Default Tray” rozwija podmenu po najechaniu (x ≈ 390, y ≈ 75).
 
 ### Menu Draw
 
@@ -34,13 +34,21 @@ Sprawdzone kliknięcia: **Draw ≈ (255, 43)**, **Tools ≈ (333, 43)** (wcześn
 
 Pozycje w menu Draw (skala 1536, y): Line 73, Arc 99, Center Arc 125, 3-Point Arc 151, Pie 177, Rectangle 203, Rotated Rectangle 229, Circle 255, Polygon 281, Board 310 (w 1920: ×1,25).
 
-### Menu Tools
+### Menu Tools (sprawdzone 27.12.2026)
+
+Select (Space), Eraser (E), Paint Bucket (B), Move (M), Rotate (Q), Scale (S), Push/Pull (P), Offset (F), Tape Measure (T), Protractor, Dimension, Text, Axes, Reset Axes, 3D Text..., Cut List... .
+
+**W menu Tools nie ma Default Tray ani Tags.**
+
+### Menu Window (sprawdzone 27.12.2026)
 
 | Pozycja | Uwagi |
 |---|---|
-| Default Tray ▸ | podmenu: ☑ Show Tray, ☐ Board, ☑ Entity Info, ☐ Joinery, ☐ Sizes, ☐ Edge Profile, ☑ Templates, ☑ Materials, ☑ Tags, ☑ Outliner, ☑ Shadows, Show All Panels, Hide All Panels, Automatic |
-| Cut List | |
-| Model Info | |
+| Default Tray ▸ | podmenu: ☑ Show Tray, ☐ Board, ☑ Entity Info, ☐ Joinery, ☐ Sizes, ☐ Edge Profile, ☑ Templates, ☑ Materials, ☑ Tags, ☑ Outliner, ☑ Shadows; Show All Panels, Hide All Panels, Automatic |
+| Cut List | okno listy cięć |
+| Model Info | okno informacji o modelu |
+
+Ścieżka do panelu tagów: **Window → Default Tray → Tags** (checkbox włącza panel i pokazuje tray). Wcześniejsza notatka „Tools → Default Tray → Tags” była błędna.
 
 ### Prawy panel — Default Tray (po włączeniu)
 
@@ -49,7 +57,7 @@ Sekcje (zwijane, z ikonami pomocy „?” i zamknięcia „×”):
 - **Entity Info** — na starcie „Nothing selected.”
 - **Templates** — zwinięta
 - **Materials** — „No material (default)”, przycisk „+”, tekst: „No materials yet. Click + to add one, like Red Oak or Plywood.”
-- **Tags** — „Untagged”, przycisk „+”
+- **Tags** — „Untagged” z nieaktywnym okiem; w nagłówku (gdy są foldery) ikony zwijania/rozwijania wszystkich folderów, „Add a folder” (folder z plusem) i „Add a tag” (`+`). Na modelu z warstwami: folder **Drzwi** z wciętymi dziećmi **Front lewy** i **Front prawy** (własne oko i kosz). Oko przy folderze ukrywa całą zawartość (także gdy folder jest zwinięty), oko przy tagu — tylko dany tag. Prawy klik na tag/folder: **Select All Tagged** i **Move to**; dwuklik zmienia nazwę; przeciągnięcie wiersza na folder przenosi tag. Ukryte grupy w Outlinerze mają dopisek `(hidden)`, a tytuł okna gwiazdkę (niezapisana zmiana). Sprawdzone 27.12.2026.
 - **Outliner** — „Model”, „No groups or components yet.”, przyciski **Group**, **Component**, **Explode**, checkbox ☑ **Auto-group new boards**
 - **Shadows** — zwinięta
 
