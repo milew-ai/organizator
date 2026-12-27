@@ -1,6 +1,6 @@
 # WoodSketch — CLI (`woodsketch-cli`), przepis projektu i interfejs
 
-Stan: 27.12.2026, WoodSketch 0.2.21. Odkryte przy rysowaniu szafy próbnej; ścieżki menu i działanie tagów potwierdzone w aplikacji.
+Stan: 27.12.2026, WoodSketch 0.2.21. Odkryte przy rysowaniu szafki łazienkowej i wcześniejszej szafy próbnej; ścieżki menu i działanie tagów potwierdzone w aplikacji.
 
 ## Gdzie jest
 
@@ -58,21 +58,22 @@ $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
 6. **`summary` pokazuje wymiary calowe**, a nazwy materiałów i części zostają z przepisu. `movement` przy samych płytach drzewnych wypisuje „No solid-wood parts.”
 7. **Ograniczenie przepisu:** `PartSpec` to zawsze prostopadłościan wyrównany do osi (brak pola obrotu pojedynczej części); `copies[].turn` obraca tylko kopie o kąt w stopniach wokół Z. Do kątów innych niż 90° użyć Rotate w programie albo osobnego narzędzia.
 
-## Jedyny rysunek szafy w repo
+## Jedyny rysunek szafki w repo
 
-Stan po porządkach 27.12.2026: w `szafa/projekty/` jest **jeden** rysunek szafy z drzwiami na warstwach — `szafa-probna-warstwy.woodsketch`. Starsze wersje robocze (korpus, fronty bez tagów, drzwi otwarte na stałe), dodatkowe rendery i klatki animacji zostały usunięte.
+Stan po porządkach 27.12.2026: w `szafa/projekty/` jest **jeden** aktualny rysunek — `szafka-lazienkowa-600x500x900.woodsketch`. Poprzedni model próbny 1200×2400 z drzwiami na warstwach został usunięty; jego obliczenia testowe zostały na stronie `szafa/programy/05-proba-szafy.html`.
 
-- przepis: `szafa/projekty/szafa-probna-warstwy.json`
-- model: `szafa/projekty/szafa-probna-warstwy.woodsketch`
-- render: `szafa/projekty/szafa-probna-warstwy-iso.png`
+- przepis: `szafa/projekty/szafka-lazienkowa-600x500x900.json`
+- model: `szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch`
+- render: `szafa/projekty/szafka-lazienkowa-600x500x900-iso.png`
 
-Model 1200×2400×600 mm ma 15 elementów:
+Model szafki łazienkowej 600×500×900 mm (wymiary z drzwiami i nóżkami) ma 8 płyt + 4 nóżki:
 
-- **korpus (13 płyt):** 2 boki 2400×597×18, przegroda 2284×597×18, dno i góra 1164×597×18, cokół 1164×80×18, 6 półek 571×587×18, plecy HDF 2316×1196×3 mm;
-- **fronty (2 płyty dębowe F1/F2):** 2318×598×18 mm nakładane na przód korpusu (y = −18…0 mm; lewy x = 1…599, prawy x = 601…1199; z = 81…2399). Głębokość z frontami rośnie z 600 do 618 mm;
-- materiały na arkuszach 2800×2070 mm, rzaz 3 mm; 8 złączy na kołki 8×30 mm (po 2 na styk); półki ruchome bez połączeń w modelu, plecy i fronty bez połączeń. Zawiasy, uchwyty i okleina krawędzi są poza modelem. Walidacja i `movement`: bez błędów.
+- **korpus (5 płyt białych 18 mm):** boki 750×479×18, dno i góra 564×479×18 (między bokami, dno na z=150), półka 562×450×18 (ruchoma, na z=516–534); plecy HDF 3 mm 750×600×3 na tyle (y=497–500);
+- **fronty (2 płyty dębowe F1/F2):** 746×297×18 mm nakładane na przód korpusu (y=0–18 mm; lewy x=2–299, prawy x=301–598; z=152–898). Głębokość całkowita z drzwiami i plecami to 500 mm, szerokość 600 mm, wysokość 900 mm z nóżkami;
+- **nóżki (4 szt., hardware):** Hettich czarne 40×40×150–165 mm; w modelu 40×40×150 mm na x=40–80 i 520–560, y=55–95 (przód) i 420–460 (tył); tag `Nóżki`;
+- materiały na arkuszach 2800×2070 mm, rzaz 3 mm; 4 złącza na kołki 8×30 mm (po 2 na styk: dno i góra z oboma bokami); półka i plecy bez połączeń w modelu. Walidacja i `movement`: bez błędów. Zawiasy, uchwyty i okleina krawędzi są poza modelem.
 
-W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"Drzwi","visible":true,"folder":true}`, `{"name":"Front lewy","visible":true,"parent":0}`, `{"name":"Front prawy","visible":true,"parent":0}`; instancje grup mają `"tag": 1` / `"tag": 2`, a definicje `moves: true`. `select --tag Drzwi` zwraca oba skrzydła, `select --tag "Front lewy"` tylko lewe. `render` nie rysuje geometrii z ukrytego tagu.
+W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"Drzwi","visible":true,"folder":true}`, `{"name":"Front lewy","visible":true,"parent":0}`, `{"name":"Front prawy","visible":true,"parent":0}`, `{"name":"Nóżki","visible":true}`; instancje grup mają odpowiednie `"tag"`, a definicje skrzydeł `moves: true`. `select --tag Drzwi` zwraca oba skrzydła, `select --tag "Front lewy"` tylko lewe, `select --tag "Nóżki"` grupę nóżek. `render` nie rysuje geometrii z ukrytego tagu.
 
 ## Drzwi, tagi (warstwy) i „otwieranie” w GUI
 
@@ -90,11 +91,11 @@ W pliku `.woodsketch` (format 1, tekstowy JSON) tagi wyglądają tak: `{"name":"
 - **Brak animacji otwierania drzwi w WoodSketch 0.2.21:** `moves: true` tylko wyłącza grupę z kontroli pracy drewna; nie ma zawiasów, klatek ani osi obrotu. `Camera → Walk` to tylko tryb chodzenia kamerą (nie otwiera drzwi, bez kolizji, nie zapisuje ścieżki).
 - **Ręczne otwarcie:** zaznacz grupę skrzydła w Outlinerze, naciśnij `Q` (Rotate), wybierz pionową oś i punkt na osi zawiasu, wpisz kąt (np. `90`) i Enter; `Ctrl+Z` cofa.
 - **Co piszą użytkownicy:** dyskusja Q&A #34 „what is the best way to use tags” (7–9.12.2026): użytkownik **forsakenhug** opisuje tag jako „light switch” — grupę drzwi przypisać do tagu `Doors` i klikać oko w panelu Tags, żeby zobaczyć wnętrze bez usuwania czy przesuwania geometrii. Autor **FMastro** potwierdza i dodaje, że ukrycie tagu usuwa części z listy cięć, diagramów i kontroli ruchu drewna; w przykładowym domu z próbek WoodSketch drzwi są domyślnie ukryte. Na liście planów są „SketchUp scenes and cameras”, ale nie ma animacji zawiasów; w zgłoszeniu #15 animacja jest wspomniana jako możliwa „później”. Changelog 0.2.22 też nie dodaje otwierania drzwi.
-- **Animacja poza programem (usunięta):** `.woodsketch` to JSON, więc da się obrócić transformy skrzydeł wokół osi zawiasów (x = 0 i x = 1200 mm, y = 0) i wyrenderować klatki przez CLI, a potem złożyć MP4/GIF. Takie klatki, film GIF/MP4, odtwarzacz na stronie i dodatkowe rendery zostały usunięte 27.12.2026 — w repo ma zostać tylko jeden rysunek szafy.
+- **Animacja poza programem (usunięta):** `.woodsketch` to JSON, więc w poprzednim modelu 1200×2400 dało się obrócić transformy skrzydeł wokół osi zawiasów (x = 0 i x = 1200 mm, y = 0), wyrenderować klatki przez CLI i złożyć MP4/GIF. Takie klatki, film GIF/MP4, odtwarzacz na stronie i dodatkowe rendery zostały usunięte 27.12.2026 — w repo ma zostać tylko jeden aktualny rysunek szafki.
 
 ```powershell
 $cli = "$env:LOCALAPPDATA\WoodSketch\current\woodsketch-cli.exe"
-& $cli build szafa/projekty/szafa-probna-warstwy.json -o szafa/projekty/szafa-probna-warstwy.woodsketch
-& $cli render szafa/projekty/szafa-probna-warstwy.woodsketch -o szafa/projekty/szafa-probna-warstwy-iso.png --view iso --size 1400x1000 --no-axes
-& $cli select szafa/projekty/szafa-probna-warstwy.woodsketch --tag Drzwi
+& $cli build szafa/projekty/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch
+& $cli render szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa-600x500x900-iso.png --view iso --size 1400x1000 --no-axes
+& $cli select szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi
 ```

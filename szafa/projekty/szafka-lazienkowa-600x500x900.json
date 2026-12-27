@@ -1,0 +1,216 @@
+{
+  "name": "Szafka łazienkowa 600 × 500 × 900 mm — drzwi na warstwach, nóżki 150 mm",
+  "units": "mm",
+  "kerf": 3,
+  "materials": [
+    {
+      "id": "white",
+      "name": "Biała płyta 18 mm",
+      "kind": "sheet",
+      "color": [236, 232, 224],
+      "stock": {
+        "thicknesses": [18],
+        "sheets": [[2800, 2070]]
+      }
+    },
+    {
+      "id": "dab",
+      "name": "Dąb naturalny 18 mm",
+      "kind": "sheet",
+      "color": [205, 165, 110],
+      "stock": {
+        "thicknesses": [18],
+        "sheets": [[2800, 2070]]
+      }
+    },
+    {
+      "id": "hdf",
+      "name": "HDF 3 mm",
+      "kind": "sheet",
+      "color": [181, 156, 122],
+      "stock": {
+        "thicknesses": [3],
+        "sheets": [[2800, 2070]]
+      }
+    },
+    {
+      "id": "legs",
+      "name": "Nóżki Hettich 150–165 mm (40 × 40 mm)",
+      "kind": "hardware",
+      "color": [38, 38, 40]
+    }
+  ],
+  "parts": [
+    {
+      "name": "B1 Bok lewy",
+      "material": "white",
+      "size": [750, 479, 18],
+      "at": [0, 18, 150],
+      "length": "z",
+      "width": "y"
+    },
+    {
+      "name": "B2 Bok prawy",
+      "material": "white",
+      "size": [750, 479, 18],
+      "at": [582, 18, 150],
+      "length": "z",
+      "width": "y"
+    },
+    {
+      "name": "D1 Dno",
+      "material": "white",
+      "size": [564, 479, 18],
+      "at": [18, 18, 150],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "G1 Góra",
+      "material": "white",
+      "size": [564, 479, 18],
+      "at": [18, 18, 882],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "S1 Półka",
+      "material": "white",
+      "size": [562, 450, 18],
+      "at": [19, 30, 516],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "F1 Drzwi lewe",
+      "material": "dab",
+      "size": [746, 297, 18],
+      "at": [2, 0, 152],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "F2 Drzwi prawe",
+      "material": "dab",
+      "size": [746, 297, 18],
+      "at": [301, 0, 152],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "T1 Plecy",
+      "material": "hdf",
+      "size": [750, 600, 3],
+      "at": [0, 497, 150],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "L1 Nóżka przednia lewa",
+      "called": "L1 Nóżka Hettich 150",
+      "material": "legs",
+      "hardware": "Nóżka Hettich 150–165 mm",
+      "size": [150, 40, 40],
+      "at": [40, 55, 0],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "L2 Nóżka przednia prawa",
+      "called": "L1 Nóżka Hettich 150",
+      "material": "legs",
+      "hardware": "Nóżka Hettich 150–165 mm",
+      "size": [150, 40, 40],
+      "at": [520, 55, 0],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "L3 Nóżka tylna lewa",
+      "called": "L1 Nóżka Hettich 150",
+      "material": "legs",
+      "hardware": "Nóżka Hettich 150–165 mm",
+      "size": [150, 40, 40],
+      "at": [40, 420, 0],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "L4 Nóżka tylna prawa",
+      "called": "L1 Nóżka Hettich 150",
+      "material": "legs",
+      "hardware": "Nóżka Hettich 150–165 mm",
+      "size": [150, 40, 40],
+      "at": [520, 420, 0],
+      "length": "z",
+      "width": "x"
+    }
+  ],
+  "joints": [
+    {
+      "kind": "dowels",
+      "part": "D1 Dno",
+      "into": "B1 Bok lewy",
+      "options": { "count": 2, "diameter": 8, "depth": 15 }
+    },
+    {
+      "kind": "dowels",
+      "part": "D1 Dno",
+      "into": "B2 Bok prawy",
+      "options": { "count": 2, "diameter": 8, "depth": 15 }
+    },
+    {
+      "kind": "dowels",
+      "part": "G1 Góra",
+      "into": "B1 Bok lewy",
+      "options": { "count": 2, "diameter": 8, "depth": 15 }
+    },
+    {
+      "kind": "dowels",
+      "part": "G1 Góra",
+      "into": "B2 Bok prawy",
+      "options": { "count": 2, "diameter": 8, "depth": 15 }
+    }
+  ],
+  "tags": [
+    { "name": "Drzwi", "folder": true },
+    { "name": "Front lewy", "inside": "Drzwi" },
+    { "name": "Front prawy", "inside": "Drzwi" },
+    { "name": "Nóżki" }
+  ],
+  "groups": [
+    {
+      "name": "Korpus",
+      "parts": [
+        "B1 Bok lewy",
+        "B2 Bok prawy",
+        "D1 Dno",
+        "G1 Góra",
+        "S1 Półka",
+        "T1 Plecy"
+      ]
+    },
+    {
+      "name": "Front lewy",
+      "parts": ["F1 Drzwi lewe"],
+      "moves": true,
+      "tag": "Front lewy"
+    },
+    {
+      "name": "Front prawy",
+      "parts": ["F2 Drzwi prawe"],
+      "moves": true,
+      "tag": "Front prawy"
+    },
+    {
+      "name": "Nóżki",
+      "parts": [
+        "L1 Nóżka przednia lewa",
+        "L2 Nóżka przednia prawa",
+        "L3 Nóżka tylna lewa",
+        "L4 Nóżka tylna prawa"
+      ],
+      "tag": "Nóżki"
+    }
+  ]
+}

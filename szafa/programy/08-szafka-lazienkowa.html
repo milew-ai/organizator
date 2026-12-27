@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Szafka łazienkowa 600 × 500 × 900 mm · Szafa</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <nav class="topnav" aria-label="Nawigacja">
+      <a href="../index.html">← Szafa</a>
+      <span class="sep">/</span>
+      <a href="index.html">Programy do szafy</a>
+    </nav>
+<article class="doc">
+<h1 id="szafka-lazienkowa-600-500-900-mm">Szafka łazienkowa 600 × 500 × 900 mm</h1>
+<p><a href="index.html">Start</a> · <a href="02-programy-instalowane.html#przyklad-szafa">WoodSketch w repozytorium</a> · <a href="05-proba-szafy.html">Próba liczbowa 1200 × 2400</a></p>
+<p><strong>Aktualny projekt szafki:</strong> korpus 600 × 500 mm, wysokość całkowita 900 mm razem z nóżkami 150 mm. To szafka wolnostojąca — można pod nią zmywać podłogę, bo nie ma pełnego cokołu ani dolnej ramy. Wymiary zewnętrzne 600 × 500 × 900 mm obejmują już drzwi (18 mm) i plecy (3 mm); nóżki są wliczone w wysokość.</p>
+<p><strong>Założenie wysokości:</strong> 900 mm to typowy wymiar pralki ładowanej od góry — sprawdzony przykład Whirlpool TDLRB6251BSEU ma 400 × 600 × 900 mm (OBI, 27.12.2026). Jeśli szafka ma stać obok takiej pralki, góra wypada na tej samej wysokości. Jeśli pod kompletem ma być blat z umywalką, daj znać — w modelu góra to zwykła płyta 18 mm, bez otworu na baterię i syfon.</p>
+<p><strong>Stan:</strong> 27 grudnia 2026 r., WoodSketch 0.2.21. To rysunek roboczy, nie zamówienie. Ceny i dane nóżek pochodzą ze stron OBI z 27.12.2026 i mogą się zmienić.</p>
+
+<h2 id="1-wymiary-i-konstrukcja">1. Wymiary i konstrukcja</h2>
+<div class="table-scroll"><table>
+<thead><tr><th>Wymiar</th><th>Wartość</th><th>Skąd wynika</th></tr></thead>
+<tbody>
+<tr><td>Szerokość całkowita</td><td>600 mm</td><td>Zewnętrzne boki korpusu; drzwi mieszczą się w tej szerokości (2 mm luzu z każdej strony).</td></tr>
+<tr><td>Głębokość całkowita</td><td>500 mm</td><td>Drzwi 18 mm + korpus 479 mm + plecy HDF 3 mm = 500 mm. Uwaga: uchwyty nie są wliczone.</td></tr>
+<tr><td>Wysokość całkowita</td><td>900 mm</td><td>Nóżki 150 mm + korpus 750 mm.</td></tr>
+<tr><td>Korpus (bez nóżek)</td><td>600 × 500 × 750 mm</td><td>Boki pełnej wysokości 750 mm, góra i dno między bokami, dno na wysokości 150 mm nad podłogą.</td></tr>
+<tr><td>Prześwit pod szafką</td><td>150 mm</td><td>Wysokość nóżek; brak cokołu, więc mop i szczotka wchodzą pod całą szafkę.</td></tr>
+<tr><td>Drzwi</td><td>2 × (746 × 297 × 18 mm)</td><td>Dąb naturalny 18 mm, nakładane na przód korpusu; 2 mm szczeliny na zewnątrz i między skrzydłami.</td></tr>
+<tr><td>Półka</td><td>1 × (562 × 450 × 18 mm)</td><td>Biała płyta 18 mm, ruchoma (na podpórkach); dwie komory po około 348 mm wysokości.</td></tr>
+<tr><td>Plecy</td><td>750 × 600 × 3 mm</td><td>HDF 3 mm na tyle, wsunięte między boki (w modelu bez rowków i połączeń).</td></tr>
+<tr><td>Nóżki</td><td>4 szt. po 40 × 40 × 150 mm</td><td>Hettich, czarne, regulacja 150–165 mm; odsunięte od krawędzi (40 mm od boków, 55 mm od przodu, 40 mm od tyłu).</td></tr>
+</tbody></table></div>
+<p><strong>Ważne o głębokości:</strong> 500 mm to pełna głębokość razem z drzwiami, bo korpus jest skrócony o 18 mm. To inaczej niż w modelu próbnym 1200 × 2400, gdzie fronty dokładały 18 mm. Zwykłe gałki i uchwyty wystają jeszcze o około 25–35 mm — jeśli mają się zmieścić w 500 mm, wybierz uchwyty krawędziowe, wpuszczane albo push-to-open.</p>
+<p><strong>Dla łazienki:</strong> w modelu przyjąłem zwykłe materiały testowe (biała płyta 18 mm, dąb, HDF 3 mm). Do realizacji lepiej wybrać płytę wodooodporną (np. zieloną) na korpus, wodoodporny HDF lub sklejkę na plecy, a krawędzie dolnej płyty i pleców uszczelnić. Nóżki metalowe/aluminiowe są w łazience lepsze niż drewniane.</p>
+
+<h2 id="2-lista-elementow-i-okucia">2. Lista elementów i okucia</h2>
+<p>Wymiary z przepisu modelu (mm). W WoodSketch płyty są prostopadłościanami; okleina krawędzi nie jest wliczona w wymiary.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Materiał</th><th>Ozn.</th><th>Element</th><th style="text-align:right">Szt.</th><th style="text-align:right">Dł. mm</th><th style="text-align:right">Szer. mm</th><th style="text-align:right">Gr. mm</th></tr></thead>
+<tbody>
+<tr><td>Biała płyta 18 mm</td><td>A</td><td>B1, B2 — boki</td><td style="text-align:right">2</td><td style="text-align:right">750</td><td style="text-align:right">479</td><td style="text-align:right">18</td></tr>
+<tr><td>Biała płyta 18 mm</td><td>B</td><td>D1 — dno, G1 — góra</td><td style="text-align:right">2</td><td style="text-align:right">564</td><td style="text-align:right">479</td><td style="text-align:right">18</td></tr>
+<tr><td>Biała płyta 18 mm</td><td>C</td><td>S1 — półka</td><td style="text-align:right">1</td><td style="text-align:right">562</td><td style="text-align:right">450</td><td style="text-align:right">18</td></tr>
+<tr><td>Dąb naturalny 18 mm</td><td>D</td><td>F1 — drzwi lewe, F2 — drzwi prawe</td><td style="text-align:right">2</td><td style="text-align:right">746</td><td style="text-align:right">297</td><td style="text-align:right">18</td></tr>
+<tr><td>HDF 3 mm</td><td>E</td><td>T1 — plecy</td><td style="text-align:right">1</td><td style="text-align:right">750</td><td style="text-align:right">600</td><td style="text-align:right">3</td></tr>
+</tbody></table></div>
+<p><strong>Powierzchnia i zakup:</strong> korpus biały 1,511712 m², drzwi dębowe 0,443124 m², plecy HDF 0,45 m² — razem 2,404836 m². Model zakłada arkusz 2800 × 2070 mm dla każdego materiału (biała płyta zajmuje 26% arkusza, dąb 8%, HDF 8%). Przy tak małych elementach sensowniej zamówić formatki na wymiar albo wykorzystać resztki niż kupować trzy całe arkusze.</p>
+<p><strong>Okucia w modelu:</strong> 4 złącza na kołki (dno i góra z oboma bokami), po 2 kołki Ø8 mm na styk — razem 8 kołków 8 × 30 mm; 4 nóżki Hettich. <strong>Poza modelem:</strong> zawiasy (2–3 na skrzydło według tabeli producenta), uchwyty lub push-to-open, podpórki półki, okleina krawędzi, kątowniki do ściany. Półka i plecy nie mają połączeń w modelu. Walidacja modelu przechodzi bez błędów, a kontrola pracy drewna wypisuje „No solid-wood parts.”</p>
+
+<h2 id="3-nozki-cokol-czy-stelaz">3. Nóżki, cokół czy stelaż?</h2>
+<p>Pełny cokół do podłogi odpada, jeśli pod szafką ma być łatwo zmywać. Zostają cztery nogi albo otwarty stelaż. Szukałem w OBI (27.12.2026); poniżej sprawdzone produkty, które da się kupić online. <strong>Uwaga do danych OBI:</strong> opisy materiału i nośności na stronach bywają sprzeczne, więc przed zakupem potwierdź je u sprzedawcy.</p>
+<div class="table-scroll"><table>
+<thead><tr><th>Rozwiązanie</th><th>Wymiary</th><th>Cena</th><th>Zalety</th><th>Na co uważać</th></tr></thead>
+<tbody>
+<tr><td><a href="https://www.obi.pl/p/5964580/hettich-noga-do-mebli-czarna-4-cm-x-4-cm-x-15-cm" target="_blank" rel="noopener">Hettich Noga do mebli czarna 4 × 4 × 15 cm</a> (nr 5964580) — <strong>wybrana do modelu</strong></td><td>40 × 40 mm, wys. 150–165 mm, regulacja</td><td>20,79 zł/szt.; 4 szt. = 83,16 zł</td><td>Kwadratowa, matowa czerń kontrastuje z dębem i bielą; regulacja 150–165 mm ułatwia poziomowanie; OBI podaje maks. obciążenie 50 (bez jednostki) — przy 4 nóżkach duży zapas dla szafki.</td><td>Materiał na stronie podany raz jako aluminium, raz jako stal; wysokość w modelu 150 mm daje 900 mm, a maksymalne wykręcenie podniesie szafkę do 915 mm.</td></tr>
+<tr><td><a href="https://www.obi.pl/p/6357651/hettich-noga-meblowa-h150mm-inox-24x24mm" target="_blank" rel="noopener">Hettich Noga meblowa h150mm inox 24 × 24 mm</a> (nr 6357651)</td><td>24 × 24 mm, wys. 150 mm</td><td>10,29 zł/szt.; 4 szt. = 41,16 zł</td><td>Smukła, szczotkowana stal nierdzewna wizualnie — najbardziej „łazienkowa” i najtańsza; lekki wygląd.</td><td>Stała wysokość 150 mm, brak podanej nośności; opis materiału sprzeczny (tworzywo sztuczne w podsumowaniu, stal szlachetna w danych). Przy nierównej podłodze trzeba podkładać podkładki.</td></tr>
+<tr><td><a href="https://www.obi.pl/p/2191190448937/relaxdays-nozki-meblowe-zestaw-4-szt-ze-stali-i-tworzywa-sztucznego-czarne-regulowane-na-wysokosc-nosnosc-250-kg-od-120-do-180-mm" target="_blank" rel="noopener">Relaxdays nóżki meblowe, zestaw 4 szt.</a></td><td>regulacja 120–180 mm, nośność 250 kg</td><td>93,90 zł/kpl</td><td>Największy zakres regulacji i deklarowana nośność 250 kg; czarne, okrągłe.</td><td>Droższe, masywniejsze i mniej eleganckie przy smukłej szafce; zakres 120–180 mm pozwala zmienić wysokość całej szafki.</td></tr>
+<tr><td><a href="https://www.obi.pl/p/5964176/hettich-noga-do-mebli-aluminiowa-sr-3-cm-x-15-cm" target="_blank" rel="noopener">Hettich Noga do mebli aluminiowa śr. 3 cm × 15 cm</a> (nr 5964176)</td><td>Ø 30 mm, wys. 150 mm, kolor inox</td><td>12,39 zł/szt.; 4 szt. = 49,56 zł</td><td>Okrągła aluminiowa nóżka w kolorze inox — prostsza forma, dobra, gdy wolisz okrągłe nogi zamiast kwadratowych.</td><td>Też stała wysokość 150 mm; sprawdź dostępność i sposób montażu.</td></tr>
+</tbody></table></div>
+<p><strong>Rekomendacja:</strong> jeśli priorytetem jest praktyczność i poziomowanie — <strong>Hettich czarna 40 × 40 mm z regulacją 150–165 mm</strong> (83,16 zł za komplet). Daje 150 mm prześwitu, wygląda nowocześnie i pasuje do czarnych uchwytów czy baterii. Jeśli podłoga jest równa i chcesz efekt lżejszy, bardziej stali nierdzewnej — wybierz <strong>Hettich inox 24 × 24 mm</strong> za 41,16 zł za komplet. Relaxdays brałbym, gdy potrzebne jest szersze wyrównanie wysokości albo ktoś będzie mocno obciążał szafkę.</p>
+<h3 id="stelaz-z-czarnej-stali">Alternatywa: cały stelaż z czarnej stali</h3>
+<p>Najbardziej „meblowy” efekt da otwarta rama: obwodowa ramka pod dnem (np. 560 × 460 mm z profilu 20 × 20 mm) i cztery nogi 150 mm w narożnikach, spawane lub skręcane, malowane proszkowo na czarno. Takie rozwiązanie jest sztywniejsze niż pojedyncze nóżki i wygląda jak jeden element z korpusem, ale <strong>nie znalazłem gotowego stelaża w OBI pod wymiar 600 × 500 mm</strong> — trzeba zlecić go ślusarzowi lub zrobić samemu. To opcja dla kogoś, kto chce maksymalnie designerskiego wyglądu i akceptuje wyższy koszt. Bez pełnej płyty cokołu — dolna rama z profili nadal zostawia prześwit i nie przeszkadza w zmywaniu podłogi. Jeśli chcesz, mogę przygotować osobny rysunek stelaża do wyceny.</p>
+<h3 id="montaz-nozek">Montaż nóżek</h3>
+<ul class="tight">
+<li>Nóżki są odsunięte od krawędzi: 40 mm od boków, 55 mm od płaszczyzny drzwi i 40 mm od tyłu. Dzięki temu nie aranżują się w róg i mop bez problemu wchodzi pod całą szafkę.</li>
+<li>Płytka montażowa nóżki przykręca się do spodu dna (18 mm płyty). Użyj wkrętów krótszych niż 18 mm (np. 16 mm) albo najpierw sprawdź, czy nie przebiją dna do wnętrza.</li>
+<li>Po ustawieniu nóżek sprawdź poziomnicą pion i poziom. Jeśli podłoga jest krzywa, Hettich 40 × 40 ma 15 mm regulacji. Pamiętaj, że podniesienie nóżek o 15 mm podnosi całkowitą wysokość z 900 do 915 mm.</li>
+<li><strong>Zabezpiecz szafkę przed wywróceniem:</strong> przy wysokości 900 mm i szerokości 600 mm to konieczne — zwłaszcza jeśli na górze będzie umywalka albo w domu są dzieci. Dwa kątowniki przy górnej płycie lub plecach do ściany.</li>
+</ul>
+
+<h2 id="4-model-w-woodsketch">4. Model w WoodSketch</h2>
+<ul class="tight">
+<li><a href="../projekty/szafka-lazienkowa-600x500x900.woodsketch">Model WoodSketch (.woodsketch)</a> · <a href="../projekty/szafka-lazienkowa-600x500x900.json">Przepis JSON</a> · <a href="../projekty/szafka-lazienkowa-600x500x900-iso.png">Render izometryczny</a>. To jedyny rysunek szafki w repozytorium; model próbny 1200 × 2400 z poprzedniej wersji został usunięty, a jego obliczenia zostały na stronie <a href="05-proba-szafy.html">próby liczbowej</a>.</li>
+<li><strong>Zakres:</strong> 8 płyt (5 białych, 2 dębowe drzwi, 1 HDF) + 4 nóżki jako okucia. Nóżki są w modelu uproszczonymi prostopadłościanami 40 × 40 × 150 mm; rzeczywista nóżka ma płytkę montażową i gwint regulacyjny, więc otwory sprawdź z kartą produktu.</li>
+<li><strong>Drzwi na warstwach (tagach):</strong> skrzydła to osobne grupy na tagach <strong>Front lewy</strong> i <strong>Front prawy</strong> w folderze <strong>Drzwi</strong>; korpus jest bez tagu, a nóżki mają tag <strong>Nóżki</strong>. Oba skrzydła mają <code>moves: true</code> i te same wymiary; lista cięć się nie zmienia, dopóki tagi są widoczne.</li>
+<li><strong>Panel Tags:</strong> <strong>Window → Default Tray → Tags</strong> (checkbox; alternatywnie <em>Show Tray</em> i <em>Show All Panels</em>). W menu <strong>Tools</strong> nie ma Default Tray ani Tags.</li>
+<li><strong>Brak animacji w 0.2.21:</strong> <code>moves: true</code> tylko wyłącza grupę z kontroli pracy drewna. Zamiast tego ukrywa się tagi (oko przy folderze <strong>Drzwi</strong> chowa oba skrzydła i odsłania wnętrze z półką), a ręcznie można obrócić grupę narzędziem Rotate (<code>Q</code>) wokół osi zawiasu; <code>Ctrl+Z</code> cofa.</li>
+</ul>
+<p><img src="../projekty/szafka-lazienkowa-600x500x900-iso.png" alt="Szafka łazienkowa 600 × 500 × 900 mm z dębowymi drzwiami i czterema czarnymi nóżkami w WoodSketch — widok izometryczny" style="max-width:100%;height:auto;border:1px solid var(--line);border-radius:10px"></p>
+<h3 id="drzwi-na-tagach">Jak ukryć drzwi i zobaczyć środek</h3>
+<ol class="tight">
+<li>Otwórz <code>szafka-lazienkowa-600x500x900.woodsketch</code> w WoodSketch przez <em>File → Open</em> (albo uruchamiając plik z Eksploratora).</li>
+<li>W panelu <strong>Tags</strong> kliknij <strong>oko</strong> przy folderze <strong>Drzwi</strong> — znikną oba skrzydła i zobaczysz korpus, półkę oraz nóżki. Drugie kliknięcie przywraca drzwi. Ukryte grupy w Outlinerze dostają dopisek <em>(hidden)</em>.</li>
+<li>Rozwiń folder <strong>Drzwi</strong> strzałką (caret) i kliknij oko przy <strong>Front lewy</strong> albo <strong>Front prawy</strong>, żeby ukryć tylko jedno skrzydło. Oko przy folderze działa na całą zawartość, nawet gdy folder jest zwinięty.</li>
+<li>Prawy klik na tag lub folder daje <em>Select All Tagged</em>; dwuklik zmienia nazwę, a prawy klik → <em>Move to</em> przenosi tag do folderu.</li>
+</ol>
+<p>Panel Tags i ukrywanie folderu sprawdziłem w WoodSketch 0.2.21 na wcześniejszym rysunku z taką samą strukturą tagów; w nowym modelu <code>select --tag Drzwi</code> zwraca oba skrzydła, a <code>select --tag "Front lewy"</code> tylko lewe. <strong>Ukrycie tagu nie usuwa geometrii</strong> — część znika z widoku, listy cięć, diagramów i kontroli ruchu drewna, a po włączeniu oka wraca.</p>
+<h3 id="przepis-json-i-cli">Przepis JSON i CLI</h3>
+<pre class="code"><code>"tags": [
+  { "name": "Drzwi", "folder": true },
+  { "name": "Front lewy", "inside": "Drzwi" },
+  { "name": "Front prawy", "inside": "Drzwi" },
+  { "name": "Nóżki" }
+],
+"groups": [
+  { "name": "Front lewy", "parts": ["F1 Drzwi lewe"], "moves": true, "tag": "Front lewy" },
+  { "name": "Front prawy", "parts": ["F2 Drzwi prawe"], "moves": true, "tag": "Front prawy" },
+  { "name": "Nóżki", "parts": ["L1 Nóżka przednia lewa", "L2 Nóżka przednia prawa", "L3 Nóżka tylna lewa", "L4 Nóżka tylna prawa"], "tag": "Nóżki" }
+]</code></pre>
+<pre class="code"><code>woodsketch-cli build szafa/projekty/szafka-lazienkowa-600x500x900.json -o szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch
+woodsketch-cli render szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch -o szafa/projekty/szafka-lazienkowa-600x500x900-iso.png --view iso --size 1400x1000 --no-axes
+woodsketch-cli select szafa/projekty/szafka-lazienkowa-600x500x900.woodsketch --tag Drzwi</code></pre>
+<p>W przepisie <code>"hidden": true</code> przy tagu lub folderze oznacza, że część startuje ukryta. <code>summary</code> i <code>cutlist</code> CLI pokazują wymiary w calach, choć przepis ma <code>"units": "mm"</code> — przeliczaj mm = cale × 25,4 albo czytaj wymiary z przepisu. Szczegółowe notatki: <code>notatki/woodsketch/cli.md</code>.</p>
+
+<h2 id="5-biblioteki-elementow">5. Czy można tworzyć biblioteki nóżek i pobierać gotowe?</h2>
+<p><strong>Tak, można tworzyć własne biblioteki elementów w WoodSketch.</strong> Program nie ma osobnego menedżera „biblioteki nóżek”, ale przepis JSON i komponenty parametryczne pozwalają zbudować takie repozytorium we własnym zakresie:</p>
+<ul class="tight">
+<li><strong>Komponenty parametryczne (<code>components</code>):</strong> grupa pamięta własny przepis i parametry, np. nóżkę 40 × 40 × 150 mm. Zmiana parametru przebudowuje element, zamiast go rozciągać. To najbliższy odpowiednik „biblioteki elementów”: zapisujesz przepis komponentu (np. w folderze <code>biblioteka/</code>) i używasz go w kolejnych meblach.</li>
+<li><strong>Szablony (<code>templates</code>):</strong> wbudowane schematy <code>cabinet</code>, <code>table</code>, <code>door</code>, <code>drawer</code>, <code>face_frame</code> — nadają się do powtarzalnych konstrukcji płytowych, ale nie do nóżek jako takich.</li>
+<li><strong>Własne materiały i okucia:</strong> materiały w bibliotece to gatunki drewna i płyty (Red Oak, White Oak, Hard Maple, Cherry, Walnut, Poplar, Pine, Cedar, sklejki, MDF, HDF itd.). Własny materiał można zdefiniować z kolorem i formatem arkusza, a nóżkę opisać jako część z polem <code>hardware</code> — wtedy jest rysowana i liczona w liście zakupów, ale pomijana w liście cięć.</li>
+</ul>
+<p><strong>Gotowych bibliotek nóżek do pobrania w WoodSketch nie znalazłem.</strong> Wbudowana biblioteka materiałów nie zawiera modeli okuć meblowych, a szablony dotyczą konstrukcji z płyt. Model 3D nóżki można pobrać z zewnątrz (np. z biblioteki SketchUp 3D Warehouse albo od producenta okuć) i otworzyć w WoodSketch (program czyta m.in. <code>.skp</code>), ale zwykle będzie to <strong>statyczna geometria do wizualizacji</strong>, a nie parametryczny komponent z listy cięć. W praktyce dla tak prostej nóżki najszybciej działa własny przepis: prostopadłościan 40 × 40 × 150 mm + nazwa produktu w <code>hardware</code>; jeśli chcesz, mogę wydzielić taki komponent do osobnego pliku-biblioteki.</p>
+
+<h2 id="6-co-jeszcze-ustalic">6. Co jeszcze warto ustalić przed zamówieniem</h2>
+<ul class="tight">
+<li><strong>Czy na szafce będzie umywalka?</strong> Jeśli tak, potrzebny jest blat (np. konglomerat, ceramika, lakierowana płyta) z otworem na baterię i syfon; modelowa góra 18 mm nie jest projektem blatu.</li>
+<li><strong>Wysokość pralki:</strong> zmierz swoją pralkę (zwykle 850–900 mm). Model ma 900 mm; przy nóżkach wykręconych do 165 mm rośnie do 915 mm.</li>
+<li><strong>Uchwyty:</strong> 500 mm obejmuje drzwi, bez uchwytów. Wybierz płaskie uchwyty krawędziowe, wpuszczane lub push-to-open, jeśli szafka ma nie wystawać poza 500 mm.</li>
+<li><strong>Strona zawiasów:</strong> w modelu drzwi są tylko płytami na tagach; zawiasy, ich liczbę i stronę montażu (lewe/prawe) dobierz do konkretnego typu (np. zawiasy puszkowe 35 mm z push-to-open).</li>
+<li><strong>Materiał do łazienki:</strong> płyta wodooodporna, uszczelnione krawędzie, nóżki metalowe/aluminiowe i kątowniki mocujące szafkę do ściany.</li>
+</ul>
+    </article>
+    <nav class="pagenav" aria-label="Kolejne strony"><a class="pn prev" href="07-zrodla.html">← Źródła</a><a class="pn next" href="../index.html">Wróć do Szafy →</a></nav>
+    <footer>Szafa — programy do projektu i rozkroju · stan analizy: 27 grudnia 2026 r.</footer>
+  </div>
+</body>
+</html>
