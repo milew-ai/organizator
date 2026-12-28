@@ -1,5 +1,5 @@
 {
-  "name": "Szafka łazienkowa 600 × 500 × 900 mm - jeden front, blat 28 mm, kosz kratowy na prowadnicach",
+  "name": "Szafka łazienkowa 600 × 500 × 900 mm - front wysuwany z koszem REJS 60, blat 28 mm, uchwyt poziomy",
   "units": "mm",
   "kerf": 3,
   "materials": [
@@ -99,7 +99,7 @@
     },
     {
       "id": "handle",
-      "name": "Uchwyt czarny 300 mm",
+      "name": "Uchwyt czarny poziomy 300 mm",
       "kind": "hardware",
       "color": [
         30,
@@ -109,7 +109,7 @@
     },
     {
       "id": "runners",
-      "name": "Prowadnice teleskopowe 450 mm",
+      "name": "Prowadnice dolne 450 mm z cichym domykiem (REJS 60)",
       "kind": "hardware",
       "color": [
         78,
@@ -118,13 +118,23 @@
       ]
     },
     {
-      "id": "basket",
-      "name": "Kosz kratowy metalowy",
+      "id": "mount",
+      "name": "Mocowania frontu do kosza (REJS 60)",
       "kind": "hardware",
       "color": [
-        108,
-        112,
-        118
+        126,
+        130,
+        136
+      ]
+    },
+    {
+      "id": "basket",
+      "name": "Kosz kratowy stalowy biały (REJS 60)",
+      "kind": "hardware",
+      "color": [
+        222,
+        224,
+        228
       ]
     }
   ],
@@ -226,55 +236,55 @@
       "width": "x"
     },
     {
-      "name": "U1 Uchwyt - drążek 300 mm",
+      "name": "U1 Uchwyt poziomy - drążek 300 mm",
       "material": "handle",
-      "hardware": "Uchwyt czarny 300 mm",
+      "hardware": "Uchwyt czarny poziomy 300 mm",
       "size": [
         300,
         14,
         14
       ],
       "at": [
-        552,
+        150,
         -34,
-        500
+        752
+      ],
+      "length": "x",
+      "width": "y"
+    },
+    {
+      "name": "U2 Uchwyt - dystans lewy",
+      "material": "handle",
+      "hardware": "Uchwyt czarny poziomy 300 mm (dystans)",
+      "size": [
+        16,
+        20,
+        20
+      ],
+      "at": [
+        169,
+        -20,
+        751
       ],
       "length": "z",
       "width": "x"
     },
     {
-      "name": "U2 Uchwyt - dystans dolny",
+      "name": "U3 Uchwyt - dystans prawy",
       "material": "handle",
-      "hardware": "Uchwyt czarny 300 mm (dystans)",
+      "hardware": "Uchwyt czarny poziomy 300 mm (dystans)",
       "size": [
+        16,
         20,
-        20,
-        16
+        20
       ],
       "at": [
-        549,
+        411,
         -20,
-        540
+        751
       ],
-      "length": "x",
-      "width": "y"
-    },
-    {
-      "name": "U3 Uchwyt - dystans górny",
-      "material": "handle",
-      "hardware": "Uchwyt czarny 300 mm (dystans)",
-      "size": [
-        20,
-        20,
-        16
-      ],
-      "at": [
-        549,
-        -20,
-        744
-      ],
-      "length": "x",
-      "width": "y"
+      "length": "z",
+      "width": "x"
     },
     {
       "name": "L1 Nóżka przednia lewa",
@@ -349,10 +359,10 @@
       "width": "x"
     },
     {
-      "name": "P1 Prowadnica lewa 450 mm",
-      "called": "P1 Prowadnica 450 mm",
+      "name": "P1 Prowadnica dolna lewa 450 mm",
+      "called": "P1 Prowadnica dolna 450 mm",
       "material": "runners",
-      "hardware": "Prowadnica teleskopowa 450 mm (para)",
+      "hardware": "Prowadnica dolna 450 mm z cichym domykiem (para, REJS 60)",
       "size": [
         450,
         18,
@@ -361,16 +371,16 @@
       "at": [
         20,
         35,
-        180
+        168
       ],
       "length": "y",
       "width": "x"
     },
     {
-      "name": "P2 Prowadnica prawa 450 mm",
-      "called": "P1 Prowadnica 450 mm",
+      "name": "P2 Prowadnica dolna prawa 450 mm",
+      "called": "P1 Prowadnica dolna 450 mm",
       "material": "runners",
-      "hardware": "Prowadnica teleskopowa 450 mm (para)",
+      "hardware": "Prowadnica dolna 450 mm z cichym domykiem (para, REJS 60)",
       "size": [
         450,
         18,
@@ -379,1486 +389,1594 @@
       "at": [
         562,
         35,
-        180
+        168
       ],
       "length": "y",
+      "width": "x"
+    },
+    {
+      "name": "M1 Mocowanie frontu lewe",
+      "called": "M1 Mocowanie frontu",
+      "material": "mount",
+      "hardware": "Mocowanie frontu do kosza (2 szt. w zestawie REJS 60)",
+      "size": [
+        455,
+        20,
+        27
+      ],
+      "at": [
+        46,
+        18,
+        218
+      ],
+      "length": "z",
+      "width": "x"
+    },
+    {
+      "name": "M2 Mocowanie frontu prawe",
+      "called": "M1 Mocowanie frontu",
+      "material": "mount",
+      "hardware": "Mocowanie frontu do kosza (2 szt. w zestawie REJS 60)",
+      "size": [
+        455,
+        20,
+        27
+      ],
+      "at": [
+        534,
+        18,
+        218
+      ],
+      "length": "z",
       "width": "x"
     },
     {
       "name": "K01 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        55,
-        225
+        38,
+        45,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K02 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        469,
-        225
+        38,
+        474,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K03 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        35,
-        61,
-        225
+        38,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K04 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        559,
-        61,
-        225
+        556,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K05 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        55,
-        355
+        38,
+        45,
+        308
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K06 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        469,
-        355
+        38,
+        474,
+        308
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K07 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        35,
-        61,
-        355
+        38,
+        51,
+        308
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K08 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        559,
-        61,
-        355
+        556,
+        51,
+        308
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K09 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        55,
-        485
+        38,
+        45,
+        398
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K10 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        469,
-        485
+        38,
+        474,
+        398
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K11 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        35,
-        61,
-        485
+        38,
+        51,
+        398
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K12 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        559,
-        61,
-        485
+        556,
+        51,
+        398
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K13 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        55,
-        615
+        38,
+        45,
+        488
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K14 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        469,
-        615
+        38,
+        474,
+        488
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K15 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        35,
-        61,
-        615
+        38,
+        51,
+        488
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K16 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        559,
-        61,
-        615
+        556,
+        51,
+        488
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K17 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        55,
-        739
+        38,
+        45,
+        578
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K18 Kosz kratowy",
       "material": "basket",
       "size": [
-        530,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        469,
-        739
+        38,
+        474,
+        578
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K19 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        35,
-        61,
-        739
+        38,
+        51,
+        578
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K20 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        559,
-        61,
-        739
+        556,
+        51,
+        578
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K21 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        55,
-        231
+        38,
+        45,
+        667
       ],
-      "length": "z",
-      "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K22 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        524,
         6,
         6
       ],
       "at": [
-        35,
-        469,
-        231
+        38,
+        474,
+        667
       ],
-      "length": "z",
-      "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K23 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        423,
         6,
         6
       ],
       "at": [
-        75.3076923076923,
-        55,
-        231
+        38,
+        51,
+        667
       ],
-      "length": "z",
+      "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K24 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        423,
         6,
         6
       ],
       "at": [
-        75.3076923076923,
-        469,
-        231
+        556,
+        51,
+        667
       ],
-      "length": "z",
+      "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K25 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        115.61538461538461,
-        55,
-        231
+        38,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K26 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        115.61538461538461,
-        469,
-        231
+        38,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K27 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        155.9230769230769,
-        55,
-        231
+        77.84615384615384,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K28 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        155.9230769230769,
-        469,
-        231
+        77.84615384615384,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K29 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        196.23076923076923,
-        55,
-        231
+        117.6923076923077,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K30 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        196.23076923076923,
-        469,
-        231
+        117.6923076923077,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K31 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        236.53846153846155,
-        55,
-        231
+        157.53846153846155,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K32 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        236.53846153846155,
-        469,
-        231
+        157.53846153846155,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K33 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        276.8461538461538,
-        55,
-        231
+        197.3846153846154,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K34 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        276.8461538461538,
-        469,
-        231
+        197.3846153846154,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K35 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        317.15384615384613,
-        55,
-        231
+        237.23076923076923,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K36 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        317.15384615384613,
-        469,
-        231
+        237.23076923076923,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K37 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        357.46153846153845,
-        55,
-        231
+        277.0769230769231,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K38 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        357.46153846153845,
-        469,
-        231
+        277.0769230769231,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K39 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        397.7692307692308,
-        55,
-        231
+        316.9230769230769,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K40 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        397.7692307692308,
-        469,
-        231
+        316.9230769230769,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K41 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        438.0769230769231,
-        55,
-        231
+        356.7692307692308,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K42 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        438.0769230769231,
-        469,
-        231
+        356.7692307692308,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K43 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        478.38461538461536,
-        55,
-        231
+        396.61538461538464,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K44 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        478.38461538461536,
-        469,
-        231
+        396.61538461538464,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K45 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        518.6923076923076,
-        55,
-        231
+        436.46153846153845,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K46 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        518.6923076923076,
-        469,
-        231
+        436.46153846153845,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K47 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        101,
-        231
+        476.3076923076923,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K48 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        101,
-        231
+        476.3076923076923,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K49 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        147,
-        231
+        516.1538461538462,
+        45,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K50 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        147,
-        231
+        516.1538461538462,
+        474,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K51 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        193,
-        231
+        38,
+        92.66666666666666,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K52 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        193,
-        231
+        556,
+        92.66666666666666,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K53 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        239,
-        231
+        38,
+        140.33333333333331,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K54 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        239,
-        231
+        556,
+        140.33333333333331,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K55 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        285,
-        231
+        38,
+        188,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K56 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        285,
-        231
+        556,
+        188,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K57 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        331,
-        231
+        38,
+        235.66666666666666,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K58 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        331,
-        231
+        556,
+        235.66666666666666,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K59 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        377,
-        231
+        38,
+        283.3333333333333,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K60 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        377,
-        231
+        556,
+        283.3333333333333,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K61 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        35,
-        423,
-        231
+        38,
+        331,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K62 Kosz kratowy",
       "material": "basket",
       "size": [
-        508,
+        443,
         6,
         6
       ],
       "at": [
-        559,
-        423,
-        231
+        556,
+        331,
+        224
       ],
       "length": "z",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K63 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        443,
         6,
         6
       ],
       "at": [
-        41,
-        80.66666666666667,
-        225
+        38,
+        378.66666666666663,
+        224
       ],
-      "length": "x",
-      "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K64 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        443,
         6,
         6
       ],
       "at": [
-        41,
-        126,
-        225
+        556,
+        378.66666666666663,
+        224
       ],
-      "length": "x",
-      "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K65 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        443,
         6,
         6
       ],
       "at": [
-        41,
-        171.33333333333331,
-        225
+        38,
+        426.3333333333333,
+        224
       ],
-      "length": "x",
-      "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K66 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        443,
         6,
         6
       ],
       "at": [
-        41,
-        216.66666666666666,
-        225
+        556,
+        426.3333333333333,
+        224
       ],
-      "length": "x",
-      "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "z",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K67 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        512,
         6,
         6
       ],
       "at": [
-        41,
-        262,
-        225
+        44,
+        71.5,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K68 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        512,
         6,
         6
       ],
       "at": [
-        41,
-        307.33333333333337,
-        225
+        44,
+        118.5,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K69 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        512,
         6,
         6
       ],
       "at": [
-        41,
-        352.6666666666667,
-        225
+        44,
+        165.5,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K70 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        512,
         6,
         6
       ],
       "at": [
-        41,
-        398,
-        225
+        44,
+        212.5,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K71 Kosz kratowy",
       "material": "basket",
       "size": [
-        518,
+        512,
         6,
         6
       ],
       "at": [
-        41,
-        443.3333333333333,
-        225
+        44,
+        259.5,
+        218
       ],
       "length": "x",
       "width": "y",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K72 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        512,
         6,
         6
       ],
       "at": [
-        61.54545454545455,
-        61,
-        225
+        44,
+        306.5,
+        218
       ],
-      "length": "y",
-      "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K73 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        512,
         6,
         6
       ],
       "at": [
-        108.63636363636364,
-        61,
-        225
+        44,
+        353.5,
+        218
       ],
-      "length": "y",
-      "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K74 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        512,
         6,
         6
       ],
       "at": [
-        155.72727272727275,
-        61,
-        225
+        44,
+        400.5,
+        218
       ],
-      "length": "y",
-      "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K75 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        512,
         6,
         6
       ],
       "at": [
-        202.8181818181818,
-        61,
-        225
+        44,
+        447.5,
+        218
       ],
-      "length": "y",
-      "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "length": "x",
+      "width": "y",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K76 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        249.9090909090909,
-        61,
-        225
+        64.27272727272728,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K77 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        297,
-        61,
-        225
+        110.81818181818181,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K78 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        344.09090909090907,
-        61,
-        225
+        157.36363636363637,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K79 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        391.1818181818182,
-        61,
-        225
+        203.9090909090909,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K80 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        438.27272727272725,
-        61,
-        225
+        250.45454545454547,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K81 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        485.3636363636364,
-        61,
-        225
+        297,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     },
     {
       "name": "K82 Kosz kratowy",
       "material": "basket",
       "size": [
-        408,
+        423,
         6,
         6
       ],
       "at": [
-        532.4545454545455,
-        61,
-        225
+        343.54545454545456,
+        51,
+        218
       ],
       "length": "y",
       "width": "x",
-      "called": "Kosz kratowy 530 × 420 × 520",
-      "hardware": "Pręt kosza kratowego 6 mm (82 szt. = 1 kosz)"
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
+    },
+    {
+      "name": "K83 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        423,
+        6,
+        6
+      ],
+      "at": [
+        390.09090909090907,
+        51,
+        218
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
+    },
+    {
+      "name": "K84 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        423,
+        6,
+        6
+      ],
+      "at": [
+        436.6363636363636,
+        51,
+        218
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
+    },
+    {
+      "name": "K85 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        423,
+        6,
+        6
+      ],
+      "at": [
+        483.1818181818182,
+        51,
+        218
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
+    },
+    {
+      "name": "K86 Kosz kratowy",
+      "material": "basket",
+      "size": [
+        423,
+        6,
+        6
+      ],
+      "at": [
+        529.7272727272727,
+        51,
+        218
+      ],
+      "length": "y",
+      "width": "x",
+      "called": "Kosz kratowy REJS 60 524 × 435 × 455",
+      "hardware": "Pręt kosza kratowego REJS 60 6 mm (86 szt. = 1 kosz)"
     }
   ],
   "joints": [
@@ -1885,12 +2003,7 @@
   ],
   "tags": [
     {
-      "name": "Drzwi",
-      "folder": true
-    },
-    {
-      "name": "Front",
-      "inside": "Drzwi"
+      "name": "Front"
     },
     {
       "name": "Blat"
@@ -1926,9 +2039,11 @@
       "name": "Front",
       "parts": [
         "F1 Front",
-        "U1 Uchwyt - drążek 300 mm",
-        "U2 Uchwyt - dystans dolny",
-        "U3 Uchwyt - dystans górny"
+        "U1 Uchwyt poziomy - drążek 300 mm",
+        "U2 Uchwyt - dystans lewy",
+        "U3 Uchwyt - dystans prawy",
+        "M1 Mocowanie frontu lewe",
+        "M2 Mocowanie frontu prawe"
       ],
       "moves": true,
       "tag": "Front"
@@ -1946,8 +2061,8 @@
     {
       "name": "Prowadnice",
       "parts": [
-        "P1 Prowadnica lewa 450 mm",
-        "P2 Prowadnica prawa 450 mm"
+        "P1 Prowadnica dolna lewa 450 mm",
+        "P2 Prowadnica dolna prawa 450 mm"
       ],
       "tag": "Prowadnice"
     },
@@ -2035,8 +2150,13 @@
         "K79 Kosz kratowy",
         "K80 Kosz kratowy",
         "K81 Kosz kratowy",
-        "K82 Kosz kratowy"
+        "K82 Kosz kratowy",
+        "K83 Kosz kratowy",
+        "K84 Kosz kratowy",
+        "K85 Kosz kratowy",
+        "K86 Kosz kratowy"
       ],
+      "moves": true,
       "tag": "Kosz"
     }
   ]
